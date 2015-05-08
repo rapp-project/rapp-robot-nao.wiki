@@ -1,6 +1,6 @@
 Base: [Nao tutorials](https://github.com/rapp-project/rapp-robot-nao/wiki/Nao-Tutorials)
-Prev: []()
-Next: []()
+Prev: [Running core agent](https://github.com/rapp-project/rapp-robot-nao/wiki/Running-core-agent)
+Next: [Structure of RAPP project repository on github](https://github.com/rapp-project/rapp-robot-nao/wiki/Structure-of-RAPP-project-repository-on-github)
 
 # Running dynamic agent
 It is necessary to launch all nodes given in a previous [tutorial]().
