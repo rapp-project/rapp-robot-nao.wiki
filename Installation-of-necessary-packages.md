@@ -1,6 +1,6 @@
 Base: [Nao tutorials](https://github.com/rapp-project/rapp-robot-nao/wiki/Nao-Tutorials)
-Prev: []()
-Next: []()
+Prev: [Structure of virtual machine](https://github.com/rapp-project/rapp-robot-nao/wiki/Structure-of-virtual-machine)
+Next: * [Download and compilation of dynamic and core agent](https://github.com/rapp-project/rapp-robot-nao/wiki/Download-and-compilation-of-dynamic-and-core-agent)
 
 # Installation of necessary packages
 
@@ -24,7 +24,7 @@ The following packages/programs are needed to be downloaded and installed:
    * rosbridge_suite
 
 ## If you downloaded vm that is ready to work
-Go to the next tutorial
+Go to the [next tutorial](https://github.com/rapp-project/rapp-robot-nao/wiki/Download-and-compilation-of-dynamic-and-core-agent)
 
 ## Else use the following scripts to prepare VM
 To get a virtual machine ready to work just from clean virtual machine (described tutorial before) do the following steps:
