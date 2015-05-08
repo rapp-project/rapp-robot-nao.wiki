@@ -1,10 +1,10 @@
-Base: [[RAPPNaoTutorials][Nao Tutorials]]
-Next: [[RAPPRepositoryAgentRunning][Running and configuring repository agent]]
+Base: <a href="">Nao Tutorials</a>
+Next: 
 
----+ Preparation of repository agent
+# Header 1 Preparation of repository agent
 Probably you will need to install <a href="ftp://ftp.gnu.org/gnu/automake/automake-1.9.6.tar.gz">automake</a>.
 
----++ Install Bigloo
+## Header 2 Install Bigloo
 Bigloo is an implementation of the Scheme programming language.
 
 Follow the instructions:
@@ -16,7 +16,8 @@ make
 sudo make install
 make clean 
 </verbatim>
----++ Install HOP server
+
+## Header 2 Install HOP server
 
 The HOP framework is used for downloading RApps, communication between dynamic agent and cloud agent and invoking services provided by the repository agent. HOP requires installation of Bigloo.
 
