@@ -1,6 +1,6 @@
-Base: [[RAPPNaoTutorials][Nao Tutorials]]
-Prev: [[RAPPRepositoryAgentRunning][Running and configuring repository agent]]
-Next: [[RAPPVirtualMachineStructure][Structure of necessary virtual machine]]
+Base: [Nao tutorials](https://github.com/rapp-project/rapp-robot-nao/wiki/Nao-Tutorials)
+Prev: []()
+Next: []()
 
 # Installation of virtual machine
 
