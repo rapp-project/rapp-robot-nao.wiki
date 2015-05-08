@@ -1,6 +1,5 @@
 Base: [Nao tutorials](https://github.com/rapp-project/rapp-robot-nao/wiki/Nao-Tutorials)
-Prev: []()
-Next: []()
+Prev: [Rapp API functions](https://github.com/rapp-project/rapp-robot-nao/wiki/Rapp-API-functions)
 
 # Adding new task to NAO commands
 The main task of <a href="https://github.com/rapp-project/rapp-robot-nao/tree/master/rapp_core_agent">rapp_core_agent</a> package is:
