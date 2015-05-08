@@ -3,13 +3,13 @@ Prev: []()
 Next: []()
 
 # Running core agent
-## Running rapp_robot_agent
+## Running rapp_ros_naoqi_wrappings
 Launches launch file from rapp_robot_agent package which delivers ROS services needed to control Nao robot.
 ```
 bash /home/nao/ws_rapp_nao/src/rapp-robot-nao/scripts/nao_scripts/nao_launch_wrappings_node.sh
 ```
 
-## Running rapp
+## Running rapp_core_agent
 Launches launch file from rapp package which controls the whole Nao robot. It also asks user for a name of package which will be downloaded from RAPP Store and launched.
 ```
 bash /home/nao/ws_rapp_nao/src/rapp-robot-nao/scripts/nao_scripts/nao_launch_core_agent_node.sh
