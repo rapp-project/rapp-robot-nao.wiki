@@ -2,12 +2,13 @@ Base: [Nao tutorials](https://github.com/rapp-project/rapp-robot-nao/wiki/Nao-Tu
 Prev: []()
 Next: []()
 
-
-If you have done a previous <a href=https://robotyka.ia.pw.edu.pl/twiki/bin/view/Robots/RAPPVirtualMachineDownloadAndCompilationOfAcoreAdyn">tutorial</a> then your package was build and the file structure is in the correct order. Now you are ready to generate automatically - RApps - Rapp Applications.  
----++ Remember to edit script
+# Creating the hz package
+If you have done a previous [tutorial]() then your package was build and the file structure is in the correct order. Now you are ready to generate automatically - RApps - Rapp Applications. 
+ 
+## Remember to edit script
 Edit script <a href="https://github.com/rapp-project/rapp-applications/blob/master/nao/hz_packages/template_package/run">run</a> which will be invoked by core agent - control subsystem - rapp_core_agent package. Edit PACKAGE_NAME in line number 7, give the name of dynamic package. Generator will create PACKAGE_NAME-1.0.0.hz package.
 
----++ Generating Rapp Application from vm
+## Generating Rapp Application from vm
 Invoke script that will generate hz package:
    * usage: <b>bash ~/scripts/rapp_create_hz.sh PACKAGE_NAME FLAG</b>
       * PACKAGE_NAME  - package name
@@ -15,22 +16,22 @@ Invoke script that will generate hz package:
          * 0 - to generate hz without building ws_rapp_applications_nao workspace
          * 1 - building ws_rapp_applications_nao workspace
 To compile whole ws_rapp_applications_nao workspace and then generate package e.g. helloworld-1.0.0.hz from helloworld package type:
-<verbatim>
+```
 bash ~/ws_rapp_applications/rapp-applications/nao/scripts/rapp_create_hz.sh helloworld 1
-</verbatim>
+```
 
 To generate package e.g. voicemail-1.0.0.hz from voicemail package type:
-<verbatim>
+```
 bash ~/ws_rapp_applications/rapp-applications/nao/scripts/rapp_create_hz.sh voicemail 0
-</verbatim>
+```
 
 You will find hz files (RApps) in the following folder:
-<verbatim>
+```
 cd /ws_rapp_applications/rapp-applications/nao/hz_packages/hz
 ls
 # You will get:
 # helloworld-1.0.0.hz  voicemail-1.0.0.hz
-</verbatim>
+```
 
 
 ---++ Remotely generating hz package using virtual machine 
