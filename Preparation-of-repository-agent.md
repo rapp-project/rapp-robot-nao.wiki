@@ -12,11 +12,8 @@ Follow the instructions:
    * Install Bigloo:
 
 `./configure
-
 make
-
 sudo make install
-
 make clean`
 
 ## Install HOP server
