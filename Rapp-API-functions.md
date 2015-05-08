@@ -10,6 +10,7 @@ Rapp API functions are functions which can be used for implementation of dynamic
    * Communication Functions
    * Vision Functions
    * Navigation Functions
+
 -------
 -------
 ### Communication Functions
