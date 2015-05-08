@@ -3,4 +3,4 @@ Prev: [Running ROS and HOP on NAO](https://github.com/rapp-project/rapp-robot-na
 Next: [Running core agent](https://github.com/rapp-project/rapp-robot-nao/wiki/Running-core-agent)
 
 # Preparation of core agent
-Go back to []() tutorial. Run scripts to send core agent to Nao robot.
+Go back to [Configuration and copying libraries on NAO robot](https://github.com/rapp-project/rapp-robot-nao/wiki/Configuration-and-copying-libraries-on-NAO-robot) tutorial. Run scripts to send core agent to Nao robot.
