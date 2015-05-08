@@ -34,7 +34,7 @@ mkdir src
 ```
 
 ### Write you program
-While writting source code for your task use [RAPP Api functions](https://robotyka.ia.pw.edu.pl/twiki/bin/view/Robots/RAPPRappApiFunctions)
+While writting source code for your task use [RAPP Api functions](https://github.com/rapp-project/rapp-robot-nao/wiki/Rapp-API-functions)
 
 
 ### Edit CMakeLists.txt and packages.xml files.
