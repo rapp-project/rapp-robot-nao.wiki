@@ -1,1 +1,1 @@
-Welcome to the rapp-robot-nao wiki!
+Go to [Nao tutorials](https://github.com/rapp-project/rapp-robot-nao/wiki/Nao-Tutorials)
