@@ -1,0 +1,107 @@
+Base: [Nao tutorials](https://github.com/rapp-project/rapp-robot-nao/wiki/Nao-Tutorials)
+Prev: []()
+Next: []()
+
+# Implementation of dynamic agent
+
+## Dynamic agent dependencies
+Dynamic agent includes the following libraries:
+   * <a href="https://robotyka.ia.pw.edu.pl/twiki/bin/view/Robots/RAPPRappApiFunctions">rapp_api</a>/NaoCommunication - library that contains functions (textToSpeech, wordSpotting, captureAudio, sendEmail)
+   * <a href="https://robotyka.ia.pw.edu.pl/twiki/bin/view/Robots/RAPPRappApiFunctions">rapp_api</a>/NaoVision
+   * <a href="https://robotyka.ia.pw.edu.pl/twiki/bin/view/Robots/RAPPRappApiFunctions">rapp_api</a>/NaoNavigation
+
+## Structure of dynamic agent
+Dynamic agent is a ROS package that contains:
+   * launch - folder with launch files
+   * src - folder with src
+   * CMakeLists.txt
+   * package.xml
+
+## Create your dynamic agent package
+### Create package
+Create new ROS package in workspace ws_rapp_applications_nao
+```
+cd ~/ws_rapp_applications_nao/src
+catkin_create_pkg <name_of_your_package> rapp_api <other_ros_packages>
+```
+
+### Prepare package
+Create launch and src folders
+```
+cd ~/ws_rapp_applications_nao/src/<name_of_your_package>
+mkdir launch
+mkdir src
+```
+
+### Write you program
+While writting source code for your task use [RAPP Api functions](https://robotyka.ia.pw.edu.pl/twiki/bin/view/Robots/RAPPRappApiFunctions)
+
+
+### Edit CMakeLists.txt and packages.xml files.
+You have to add to CMakeLists information about the path to your launch files and information to specify an executable target that must be built.
+
+## Examplary package - [helloworld](https://github.com/rapp-project/rapp-applications/tree/master/nao/src/helloworld)
+### launch/dynamic_agent.launch
+```
+<launch>
+   <node pkg="helloworld" name="helloworld" type="helloworld" output="screen"/> 
+</launch>
+```
+
+
+### src/helloworld.cpp
+```
+#include <rapp_api/NaoCommunication.h>
+... - standard includes
+
+main(int argc, char **argv)
+{
+   NaoCommunication Nao_comm(argc,argv);
+   // Robots says Hello world
+   Nao_comm.speak("Hello world");
+   return 0;
+}
+```
+
+
+### CMakeLists.txt
+```
+cmake_minimum_required(VERSION 2.8.3)
+project(helloworld)
+
+find_package(catkin REQUIRED COMPONENTS
+  rapp_api
+)
+
+find_package(vmime)
+
+catkin_package(
+CATKIN_DEPENDS roscpp rapp_api)
+
+include_directories(${catkin_INCLUDE_DIRS})
+
+add_executable(helloworld src/helloworld.cpp)
+
+target_link_libraries(helloworld ${catkin_LIBRARIES} /home/nao/ws_ros_additional_packages/install_isolated/lib/libvmime.so)
+
+add_dependencies(helloworld ${catkin_EXPORTED_TARGETS})
+install(TARGETS helloworld
+  RUNTIME DESTINATION ${CATKIN_PACKAGE_BIN_DESTINATION}
+)
+install(DIRECTORY launch/
+  DESTINATION ${CATKIN_PACKAGE_SHARE_DESTINATION}/launch
+  PATTERN ".svn" EXCLUDE)
+```
+
+### package.xml
+```
+<?xml version="1.0"?>
+<package>
+  <name>helloworld</name>
+  <version>0.0.1</version>
+  <description>The helloworld package</description>
+  <buildtool_depend>catkin</buildtool_depend>
+  <build_depend>rapp_api</build_depend>
+  <run_depend>rapp_api</run_depend>
+</package>
+```
