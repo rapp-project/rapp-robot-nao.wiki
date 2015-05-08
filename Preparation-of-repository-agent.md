@@ -10,9 +10,13 @@ Bigloo is an implementation of the Scheme programming language.
 Follow the instructions:
    * Get latest version of Bigloo, <a href="ftp://ftp-sop.inria.fr/indes/fp/Bigloo/bigloo4.2a-alpha22Apr15.tar.gz">download bigloo4.2a-alpha22Apr15.tar.gz</a>
    * Install Bigloo:
+
 `./configure
+
 make
+
 sudo make install
+
 make clean`
 
 ## Install HOP server
