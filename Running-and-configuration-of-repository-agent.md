@@ -1,6 +1,6 @@
-Base: [[RAPPNaoTutorials][Nao Tutorials]]
-Prev: [[RAPPRepositoryAgentPreparation][Preparation of repository agent]]
-Next: [[RAPPVirtualMachineInstallation][Installation of virtual machine]]
+Base: [Nao tutorials](https://github.com/rapp-project/rapp-robot-nao/wiki/Nao-Tutorials)
+Prev: []()
+Next: []()
 
 # Running and configuration of repository agent
 ## Running and testing server
