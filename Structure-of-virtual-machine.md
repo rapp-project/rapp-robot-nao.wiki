@@ -4,7 +4,7 @@ Next: []()
 
 # Structure of virtual machine
 Virtual machine ready to work should contain:
-### Five workspaces 
+## Five workspaces 
    * ws_ros
    * ws_ros_additional_packages
    * ws_rapp_nao
