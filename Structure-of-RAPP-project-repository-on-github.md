@@ -11,7 +11,7 @@ Next: []()
    * rapp_ros_naoqi_wrappings - package that wrapps naoqi libraries and delivers services to rapp_api
    * scripts - scripts that are invoked on Nao, VM and RappStore
 
-## [rapp_applications](https://github.com/rapp-project/rapp-applications/tree/master/nao)
+## [rapp_applications/nao](https://github.com/rapp-project/rapp-applications/tree/master/nao)
    * data - folder with data needed for dynamic agents (e.g. recorded file sound, etc)
    * hz_packages:
       * hz - folder where hz packages will be created
