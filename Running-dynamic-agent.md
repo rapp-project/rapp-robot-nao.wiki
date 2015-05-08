@@ -1,0 +1,11 @@
+Base: [Nao tutorials](https://github.com/rapp-project/rapp-robot-nao/wiki/Nao-Tutorials)
+Prev: []()
+Next: []()
+
+# Running dynamic agent
+It is necessary to launch all nodes given in a previous [tutorial]().
+Dynamic agent is launched when user says a command (name of a package from RAPP Store). If a command was not recognized then user is asked to repeat it. 
+
+## List of commands accepted by core agent
+   * hello - downloading helloworld-1.0.0.hz package from RAPP Store and launching helloworld dynamic agent package
+   * email - downloading voicemail-1.0.0.hz package from RAPP Store and launching voicemail dynamic agent package
