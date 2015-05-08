@@ -1,0 +1,19 @@
+Base: [Nao tutorials](https://github.com/rapp-project/rapp-robot-nao/wiki/Nao-Tutorials)
+Prev: []()
+Next: []()
+
+## Download dynamic and core agent
+To create correct vm structure and download dynamic and core agents invoke the following script:
+```
+bash ~/scripts/vm_preparation_to_build_packages.sh 1
+```
+
+Script used above is the same as <a href="https://github.com/rapp-project/rapp-robot-nao/blob/master/scripts/vm_scripts/vm_preparation_to_build_packages.sh">script</a>
+
+## Compilation of dynamic and core agent
+To compile core and dynamic agents invoke the following script:
+```
+bash ~/scripts/vm_compile_rapp_workspaces.sh
+```
+
+Script used above is the same as <a href="https://github.com/rapp-project/rapp-robot-nao/blob/master/scripts/vm_scripts/vm_compile_rapp_workspaces.sh">script</a>
