@@ -1,0 +1,176 @@
+Base: [Nao tutorials](https://github.com/rapp-project/rapp-robot-nao/wiki/Nao-Tutorials)
+Prev: []()
+Next: []()
+
+
+# Rapp API functions
+Rapp API functions are functions which can be used for implementation of dynamic agent. They deliver core agent services.
+
+## List of RAPP API functions
+-------
+-------
+### Communication Functions
+-------
+#### textToSpeech(std::string text);
+   * <b>Input</b>: string: text
+
+   * <b>Output</b>: success on speak request
+
+   * <b>Description</b>: Given a text message, the robot says the specified string of characters while using speakers. Uses the default language.
+
+-------
+#### textToSpeech(std::string text, std::string language);
+   * <b>Input</b>: string: text, string: language
+
+   * <b>Output</b>: success on speak request
+
+   * <b>Description</b>: Given a text message with language flag, the robot says the specified string of characters while using speakers. Uses the given language.
+
+-------
+#### wordSpotting(dictionary, size_of_dictionary)
+
+   * <b>Input</b>: 
+      * std::string dictionary[] - database of recognized words
+      * int size_of_dictionary - size of the dictionary
+
+   * <b>Output</b>: Detected word
+
+   * <b>Description</b>: Given small database of recognized words (for example: [Alarm, E-mail, Hazard, Exit] ). It recognizes the words included in the database and returns the word, which was detected with the highest probability. 
+
+   * <b>Note</b>: User should speak clearly into the microphone located on the front of the robot head. It works for a small dictionary of words.
+
+-------
+#### microphoneEnergy(std::string name);
+   * <b>Input</b>:
+      * std::string name - selected microphone ("front", "left", "right")
+
+   * <b>Output</b>: 
+      * int energy - detected energy level
+
+   * <b>Description</b>: This function returns the detected energy by the selected microphone.
+   * <b>Note</b>: Needed for the captureAudio(std::string file_path, float waiting_time, int microphone_energy).
+
+-------
+#### captureAudio (int time)
+   * <b>Input</b>: recording time duration
+
+   * <b>Output</b>: std::string audioUrl (audio file path and name)
+
+   * <b>Description</b>: Given time duration of the recording and the destination file path, it records the sound from the NAO microphones by the desired time, and saves the file in the ogg extension.
+
+   Example of the audio file path: "/home/nao/ws_rapp_applications_nao/nao/data/mail/sounds/rapp_email.ogg"
+
+<b>Note</b>: Required by the ”email sending” behavior. 
+
+-------
+#### captureAudio(std::string file_path, float waiting_time, int microphone_energy);
+   * <b>Input</b>: 
+      * std::string file_path
+      * float waiting_time
+      * int microphone_energy
+
+   * <b>Output</b>: std::string audioUrl (audio file path and name)
+
+   * <b>Description</b>: This function records the audio message. Recording stops after a specified time (waiting_time in [s]), if sound with a sufficient energy level (microphone_energy) was not detected during this time (microphone_energy should be > 1700 (noise)). It saves the file in the ogg extension.
+
+   Example of the audio file path: "/home/nao/ws_rapp_applications_nao/nao/data/mail/sounds/rapp_email.ogg"
+
+-------
+#### voiceRecord(bool startRecording, std::vector<unsigned char> &audio_buffer_vector);
+   * <b>Input</b>: 
+      * bool startRecording - For starting or stopping the recording of audio message to the buffer
+      * std::vector<unsigned char> &audio_buffer_vector - audio buffer
+
+   * <b>Output</b>: audio_buffer_vector
+
+   * <b>Description</b>: Records the audio message to the buffer until the startRecording parameter was set to false.
+   * <b>Note</b>: The buffer vector may be released after sending.
+
+-------
+#### sendEmail (owner_email, owner_password, to_email)
+   * <b>Input</b>: 
+      * owner_email - email address from a message will be send
+      * owner_password - password to an email given in owner_email
+      * to_email - destination email address
+
+   * <b>Description</b>: Sends a recorded audio file "/home/nao/ws_rapp_applications_nao/nao/data/mail/sounds/rapp_email.ogg" from owner_email to to_email.
+
+-------
+-------
+### Vision Functions
+-------
+#### captureImage(std::string cameraId, int cameraResolution);
+   * <b>Input</b>: 
+      * std::string cameraId - selects the camera: "top", "bottom"
+      * int cameraResolution - sets the camera resolution: 3->4VGA,2->VGA,1->QVGA
+   * <b>Output</b>: 
+      * sensor_msgs::Image
+
+   * <b>Description</b>: This function captures the frame from the robot’s camera. The resolution of the captured image is set to given cameraResolution (3->4VGA,2->VGA,1->QVGA). The color space is set to kBGRColorSpace.
+   * <b>Note</b>: Required by other functions that uses image from NAO camera.
+
+-------
+#### setCameraParams(int cameraId, int cameraParameterId, int newValue );	
+   * <b>Input</b>:
+      * int cameraId - Camera ID: 0-top, 1-bottom
+      * int cameraParameterId - Camera Parameter ID, see <a href="http://doc.aldebaran.com/2-1/family/robots/video_robot.html#cameraparameter-mt9m114">Camera parameters</a>
+      * int newValue - new parameter value
+
+   * <b>Output</b>: success on setCameraParams request
+
+   * <b>Description</b>: Modifies camera internal parameter.
+
+-------
+#### getTransform(std::string chainName, int space);
+   * <b>Input</b>:
+      * std::string chainName - Name of the item. Could be: any joint or chain or sensor (Use ALMotionProxy::getSensorNames() for the list of sensors supported on your robot).
+      * int space - Task frame {FRAME_TORSO = 0, FRAME_WORLD = 1, FRAME_ROBOT = 2}.
+
+   * <b>Output</b>: 
+      * cv::Mat robotToCameraMatrix - Transposition matrix from one frame to another frame
+   
+   * <b>Description</b>: This function computes the transposition matrix from one frame to another (e.g. from camera frame to robot frame).
+
+-------
+#### qrCodeDetection(sensor_msgs::Image &image, zbar::ImageScanner &set_zbar, cv::Mat &robotToCameraMatrix);
+   * <b>Input</b>:
+      * sensor_msgs::Image &image - the RGB image
+      * zbar::ImageScanner &set_zbar - a pointer to external function (e.g. in the ZBar library)
+      * cv::Mat &robotToCameraMatrix - Transposition matrix from camera frame to robot frame
+
+   * <b>Output</b>:
+```
+struct QRcodeDetection
+{
+   bool isQRcodeFound;// success if QR-code was found;
+   int numberOfQRcodes;// number of detected QRcodes
+   std::vector< cv::Mat > LandmarkInCameraCoordinate;//Transformation matrix from camera to Landmark
+   std::vector< cv::Mat > LandmarkInRobotCoordinate;//Transformation matrix from camera to robot
+   std::vector<std::string> QRmessage; //vector for messages from QRcodes
+}
+```
+
+   * <b>Description</b>: Detects the QR-codes with the matrix computation and message decoding.
+
+-------
+#### openDoorDetection(std::vector<cv::Mat> &LandmarkInRobotCoordinate, std::vector<std::string> &QRmessage);
+   * <b>Input</b>:
+      * std::vector<cv::Mat> &LandmarkInRobotCoordinate - Matrix of QR-code in the robot frame
+      * std::vector<std::string> &QRmessage - QR-code message
+
+   * <b>Output</b>:
+```
+struct QRcodeHazardDetection
+{
+   bool isHazardFound;// success if hazard was found;
+   std::vector<double> hazardPosition_x; // in robot coordinate system - x-axis is directed to the front
+   std::vector<double> hazardPosition_y; // in robot coordinate system - y-axis is directed to the left
+   std::vector<std::string> openedObject; //message from QRcode of an open object
+}
+```
+
+   * <b>Description</b>: Detects the hazard of an open door, while using QR-codes.
+
+-------
+-------
+### Navigation Functions
