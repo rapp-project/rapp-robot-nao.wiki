@@ -25,9 +25,10 @@ The HOP framework is used for downloading RApps, communication between dynamic a
 Follow the instructions:
    * Get latest version of HOP, <a href="ftp://ftp-sop.inria.fr/indes/fp/Hop/hop-3.0.0-pre14.tar.gz">download hop-3.0.0-pre14.tar.gz</a>
    * Install HOP:
-<verbatim>
+
+```
 ./configure
 make
 sudo make install
 make clean 
-</verbatim>
+```
