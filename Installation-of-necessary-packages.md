@@ -13,7 +13,6 @@ In the above tutorial you should have created my_workspace workspace. There will
 The following packages/programs are needed to be downloaded and installed:
    <!--* hop (hop-3.0.0-pre14.tar.gz)-->
    <!--* bigloo (bigloo4.2a-alpha22Apr15.tar.gz)-->
-   * rosbridge (rosapi, rosbridge_library, rosbridge_server, rosbridge_suite)
    * vmime
    * gsasl
    * yaml-cpp
