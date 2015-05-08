@@ -33,8 +33,7 @@ ls
 # helloworld-1.0.0.hz  voicemail-1.0.0.hz
 ```
 
-
----++ Remotely generating hz package using virtual machine 
+## Remotely generating hz package using virtual machine 
 Modify in script rappstore_generate_and_get_hz.sh value of PATH_TO_SCRIPTS. Script requires four parameters:
    * usage: <b>bash rappstore_generate_and_get_hz.sh VM_IP_ADDRESS PACKAGE_NAME FLAG1 FLAG2</b>
       * VM_IP_ADDRESS
@@ -47,10 +46,10 @@ Modify in script rappstore_generate_and_get_hz.sh value of PATH_TO_SCRIPTS. Scri
          * 1 - with compilation
 
 The following script remotely generates voicemail-1.0.0.hz and copies it into the rappstore machine:
-<verbatim>
+```
 bash ~/path_to_rappstore_scripts/rappstore_generate_and_get_hz.sh 192.168.1.5 voicemail 0 0
 ls
 # You will get:
 # helloworld-1.0.0.hz  voicemail-1.0.0.hz
-</verbatim>
+```
  
