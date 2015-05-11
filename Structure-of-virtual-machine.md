@@ -10,6 +10,7 @@ Virtual machine ready to work should contain:
    * ws_rapp_nao
    * ws_rapp_applications
    * ws_rapp_applications_nao
+
 ### ws_ros
 Workspace with core ROS packages. In ws_ros/src you can find source codes of ROS core packages.
 
