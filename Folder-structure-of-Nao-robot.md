@@ -9,6 +9,7 @@ Nao robot ready to work should contain:
    * ws_ros_additional_packages
    * ws_rapp_nao
    * ws_rapp_applications_nao
+
 ### ws_ros
 Workspace with compiled ROS core packages. In <b>~ws_ros/install_isolated</b> you can find compiled ROS core packages.
 
