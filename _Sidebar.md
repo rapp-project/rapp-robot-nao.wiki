@@ -14,6 +14,7 @@ Working on virtual machine
    * [Creating the hz package](https://github.com/rapp-project/rapp-robot-nao/wiki/Creating-the-hz-package)
 
 Preparation of NAO robot
+   * [Folder structure of Nao robot] (https://github.com/rapp-project/rapp-robot-nao/wiki/Folder-structure-of-Nao-robot)
    * [Configuration and copying libraries on NAO robot](https://github.com/rapp-project/rapp-robot-nao/wiki/Configuration-and-copying-libraries-on-NAO-robot)
    * [Running ROS and HOP on NAO](https://github.com/rapp-project/rapp-robot-nao/wiki/Running-ROS-and-HOP-on-NAO)
    * [Preparation of core agent](https://github.com/rapp-project/rapp-robot-nao/wiki/Preparation-of-core-agent)
