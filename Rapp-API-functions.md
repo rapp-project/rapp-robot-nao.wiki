@@ -180,7 +180,7 @@ struct QRcodeHazardDetection
 ### Navigation Functions
 
 -------
----++++ MoveTo(float x, float y, float theta);
+#### MoveTo(float x, float y, float theta);
    * <b>Input</b>:
       * x - x-element of the end position in reference to the start position [m]
       * y - y-element of the end position in reference to the start position [m]
@@ -188,7 +188,7 @@ struct QRcodeHazardDetection
 
    * <b>Description</b>: Move of an increment value.
 -------
----++++ MoveVel(float x, float y, float theta);
+#### MoveVel(float x, float y, float theta);
    * <b>Input</b>:
       * x – velocity along X-axis. Use negative values for backward motion [m/s],
       * y – velocity along Y-axis. Use positive values to go to the left [m/s],
@@ -196,7 +196,7 @@ struct QRcodeHazardDetection
 
    * <b>Description</b>: Start move with specified velocity.
 -------
----++++ MoveHead(float yaw, float pitch);
+#### MoveHead(float yaw, float pitch);
    * <b>Input</b>:
       * yaw - Head end position in yaw direction [rad]
       * pitch -Head end position in pitch direction [rad]
@@ -204,26 +204,23 @@ struct QRcodeHazardDetection
 
    * <b>Description</b>: Move Nao head to new position.
 
-\\ Head motion scope:
-
- |HeadYaw|HeadPitch Min|HeadPitch Max|HeadYaw|HeadPitch Min|HeadPitch Max|
- |       |<b>(degrees)</b>|          |	     |<b>(radians)</b>|          |
- |-119.52|-25.73|18.91|	-2.086017 |-0.449073|0.330041  |
-|-87.49|-18.91|11.46|-1.526988|-0.330041|0.200015|
-|-62.45|-24.64|17.19|-1.089958|-0.430049|0.300022|
-|-51.74|-27.50|18.91|-0.903033|-0.479965|0.330041|
-|-43.32|-31.40|21.20|-0.756077|-0.548033|0.370010|
-|-27.85|-38.50|24.18|-0.486074|-0.671951|0.422021|
- | 0.0|-38.50|29.51| 0.000000|-0.671951|0.515047|
- | 27.85|-38.50|24.18| 0.486074|-0.671951|0.422021|
- | 43.32|-31.40|21.20| 0.756077|-0.548033|0.370010|
- | 51.74|-27.50|18.91| 0.903033|-0.479965|0.330041|
- | 62.45|-24.64|17.19| 1.089958|-0.430049|0.300022|
- | 87.49|-18.91|11.46| 1.526988|-0.330041|0.200015|
- | 119.52|-25.73|18.91| 2.086017|-0.449073|0.330041|
-
+// HeadYaw	 HeadPitch Min	HeadPitch Max	 	HeadYaw	  HeadPitch Min  	HeadPitch Max
+// 	         (degrees)						      		(radians)
+// -119.52		-25.73			18.91			-2.086017	-0.449073		0.330041
+// -87.49		-18.91			11.46			-1.526988	-0.330041		0.200015
+// -62.45		-24.64			17.19			-1.089958	-0.430049		0.300022
+// -51.74		-27.50			18.91			-0.903033	-0.479965		0.330041
+// -43.32		-31.40			21.20			-0.756077	-0.548033		0.370010
+// -27.85		-38.50			24.18			-0.486074	-0.671951		0.422021
+//   0.0		-38.50			29.51			 0.000000	-0.671951		0.515047
+//  27.85		-38.50			24.18			 0.486074	-0.671951		0.422021
+//  43.32		-31.40			21.20			 0.756077	-0.548033		0.370010
+//  51.74		-27.50			18.91			 0.903033	-0.479965		0.330041
+//  62.45		-24.64			17.19			 1.089958	-0.430049		0.300022
+//  87.49		-18.91			11.46			 1.526988	-0.330041		0.200015
+//  119.52		-25.73			18.91			 2.086017	-0.449073		0.330041
 -------
----++++ MoveStop();
+#### MoveStop();
 
 
    * <b>Description</b>: Stop Nao move.
