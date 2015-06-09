@@ -22,14 +22,22 @@ bash /home/nao/ws_rapp_nao/src/rapp-robot-nao/scripts/vm_scripts/send_packages_n
 
 
 ## Preparation on NAO
-Download and install hop and bigloo. Invoke a <a href="https://github.com/rapp-project/rapp-robot-nao/blob/master/scripts/nao_scripts/nao_install_hop.sh">script</a>.
+As the first step extract scripts that were send onto NAO. 
+
 ```
 # Invoke on NAO
-bash /path_to_script/nao_install_hop.sh
+cd /home/scripts/
+tar xf ../nao_scripts.tar.gz
 ```
 
-Create the needed workspaces, extract downloaded files and remove archived files. Invoke a <a href="https://github.com/rapp-project/rapp-robot-nao/blob/master/scripts/nao_scripts/nao_extract_workspaces.sh">script</a>. 
+Next you should create the needed workspaces, extract downloaded files and remove archived files. Invoke a <a href="https://github.com/rapp-project/rapp-robot-nao/blob/master/scripts/nao_scripts/nao_extract_workspaces.sh">script</a>. 
 ```
 # Invoke on NAO
 bash /path_to_script/nao_extract_workspaces.sh
+```
+
+On Nao robot you also need to download and install hop and bigloo. Invoke a <a href="https://github.com/rapp-project/rapp-robot-nao/blob/master/scripts/nao_scripts/nao_install_hop.sh">script</a>.
+```
+# Invoke on NAO
+bash /path_to_script/nao_install_hop.sh
 ```
