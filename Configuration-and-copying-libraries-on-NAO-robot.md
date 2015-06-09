@@ -30,7 +30,7 @@ cd /home/scripts/
 tar xf ../nao_scripts.tar.gz
 ```
 
-Next you should create the needed workspaces, extract downloaded files and remove archived files. Invoke a <a href="https://github.com/rapp-project/rapp-robot-nao/blob/master/scripts/nao_scripts/nao_extract_workspaces.sh">script</a>. 
+Next you should create needed workspaces, extract downloaded files and remove archived files. Invoke a <a href="https://github.com/rapp-project/rapp-robot-nao/blob/master/scripts/nao_scripts/nao_extract_workspaces.sh">script</a>. 
 ```
 # Invoke on NAO
 bash /home/nao/scripts/nao_scripts/nao_extract_workspaces.sh
