@@ -9,7 +9,9 @@ Run script <b>send_packages_nao.sh</b> to archive workspaces:
    * ws_ros
    * ws_ros_additional_packages
    * ws_rapp_nao 
-And sends all archived files to NAO robot with a given ip address. Files will be copied to /home/nao/ folder.
+Additionally script archive scripts that are needed on Nao robot:
+   * nao_scripts
+Script sends all archived files to NAO robot with a given ip address. Files will be copied to /home/nao/ folder.
    * usage: <b>bash send_packages_nao.sh NAO_IP_ADDRESS</b>
       * NAO_IP_ADDRESS - ip address of Nao robot
 
