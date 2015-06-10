@@ -118,21 +118,19 @@ Rapp API functions are functions which can be used for implementation of dynamic
    * <b>Input</b>:
       * int cameraId - Camera ID: 0-top, 1-bottom
       * int cameraParameterId - Camera Parameter ID, see <a href="http://doc.aldebaran.com/2-1/family/robots/video_robot.html#cameraparameter-mt9m114">Camera parameters</a>
+   * <b>Input</b>:
       * int newValue - new parameter value
-
    * <b>Output</b>: success on setCameraParams request
-
    * <b>Description</b>: Modifies camera internal parameter.
 
 -------
 #### getTransform(std::string chainName, int space);
    * <b>Input</b>:
       * std::string chainName - Name of the item. Could be: any joint or chain or sensor (Use ALMotionProxy::getSensorNames() for the list of sensors supported on your robot).
+   * <b>Input</b>:
       * int space - Task frame {FRAME_TORSO = 0, FRAME_WORLD = 1, FRAME_ROBOT = 2}.
-
    * <b>Output</b>: 
       * cv::Mat robotToCameraMatrix - Transposition matrix from one frame to another frame
-   
    * <b>Description</b>: This function computes the transposition matrix from one frame to another (e.g. from camera frame to robot frame).
 
 -------
@@ -141,7 +139,6 @@ Rapp API functions are functions which can be used for implementation of dynamic
       * sensor_msgs::Image &image - the RGB image
       * zbar::ImageScanner &set_zbar - a pointer to external function (e.g. in the ZBar library)
       * cv::Mat &robotToCameraMatrix - Transposition matrix from camera frame to robot frame
-
    * <b>Output</b>:
 ```
 struct QRcodeDetection
@@ -153,7 +150,6 @@ struct QRcodeDetection
    std::vector<std::string> QRmessage; //vector for messages from QRcodes
 }
 ```
-
    * <b>Description</b>: Detects the QR-codes with the matrix computation and message decoding.
 
 -------
@@ -161,7 +157,6 @@ struct QRcodeDetection
    * <b>Input</b>:
       * std::vector<cv::Mat> &LandmarkInRobotCoordinate - Matrix of QR-code in the robot frame
       * std::vector<std::string> &QRmessage - QR-code message
-
    * <b>Output</b>:
 ```
 struct QRcodeHazardDetection
@@ -172,7 +167,6 @@ struct QRcodeHazardDetection
    std::vector<std::string> openedObject; //message from QRcode of an open object
 }
 ```
-
    * <b>Description</b>: Detects the hazard of an open door, while using QR-codes.
 
 -------
@@ -185,7 +179,6 @@ struct QRcodeHazardDetection
       * x - x-element of the end position in reference to the start position [m]
       * y - y-element of the end position in reference to the start position [m]
       * theta - Angle of the end position in reference to the start position [rad]
-
    * <b>Description</b>: Move of an increment value.
 -------
 #### MoveVel(float x, float y, float theta);
