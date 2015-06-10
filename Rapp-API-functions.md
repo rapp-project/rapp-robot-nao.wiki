@@ -181,6 +181,7 @@ struct QRcodeHazardDetection
       * theta - Angle of the end position in reference to the start position [rad]
 
    * <b>Description</b>: Move of an increment value.
+
 -------
 #### MoveVel(float x, float y, float theta);
    * <b>Input</b>:
