@@ -39,7 +39,7 @@ ls
 # helloworld-1.0.0.hz  voicemail-1.0.0.hz
 ```
 
-In folder ~/ws_rapp_applications/rapp-applications/nao/hz_packages/packages you can find hz packages ready to tar manually. If you forgot to edit run file, modify run script that is in the folder associated with your dynamic agent package. To archive it into hz package type manually:
+In folder ~/ws_rapp_applications/rapp-applications/nao/hz_packages/packages you can find dynamic agent packages ready to be archived in form of hz packages. <b>If you forgot</b> to edit run file, modify run script that is in the folder associated with your dynamic agent package. To archive it into hz package type manually:
 ```
 tar czvf <name_of_your_package>-1.0.0.hz /home/nao/ws_rapp_applications/rapp-applications/nao/hz_packages/packages/<name_of_your_package>
 ```
