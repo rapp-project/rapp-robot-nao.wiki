@@ -4,7 +4,7 @@ Next: [Creating the hz package](https://github.com/rapp-project/rapp-robot-nao/w
 
 # Download and compilation of dynamic and core agent
 ## Download dynamic and core agent
-To create correct vm structure and download dynamic and core agents invoke the following script:
+To create correct vm structure and download dynamic and core agents invoke the following script (if you have done a previous tutorial <a href="https://github.com/rapp-project/rapp-robot-nao/wiki/Installation-of-necessary-packages">Installation of necessary packages</a> skip this and go to compilation of dynamic and core agent):
 ```
 bash ~/scripts/vm_preparation_to_build_packages.sh 1
 ```
