@@ -6,7 +6,9 @@ Next: [Folder structure of Nao robot] (https://github.com/rapp-project/rapp-robo
 If you have done a previous [tutorial](https://github.com/rapp-project/rapp-robot-nao/wiki/Download-and-compilation-of-dynamic-and-core-agent) then your dynamic agent package was downloaded and built. The file structure is in the correct order. Now you are ready to generate automatically - RApps - Rapp Applications.
  
 ## Remember to edit script
-Edit script <a href="https://github.com/rapp-project/rapp-applications/blob/master/nao/hz_packages/template_package/run">/home/nao/ws_rapp_applications/rapp-applications/nao/hz_packages/template_package/run</a> which will be invoked by core agent - control subsystem - rapp_core_agent package. Edit PACKAGE_NAME in line number 7, give the name of dynamic package. Generator will create hz package with the name as follows: PACKAGE_NAME-1.0.0.hz
+Edit script <a href="https://github.com/rapp-project/rapp-applications/blob/master/nao/hz_packages/template_package/run">/home/nao/ws_rapp_applications/rapp-applications/nao/hz_packages/template_package/run</a> which will be invoked by core agent - control subsystem - rapp_core_agent package. Edit PACKAGE_NAME in line number 7, give the name of dynamic package. Generator will create hz package with the name as follows: PACKAGE_NAME-1.0.0.hz.
+
+You can also add other commands into run script. But remember to keep the structure.
 
 ```
 nano /home/nao/ws_rapp_applications/rapp-applications/nao/hz_packages/template_package/run
