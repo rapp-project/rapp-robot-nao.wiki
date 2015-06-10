@@ -3,7 +3,7 @@ Prev: [Download and compilation of dynamic and core agent](https://github.com/ra
 Next: [Folder structure of Nao robot] (https://github.com/rapp-project/rapp-robot-nao/wiki/Folder-structure-of-Nao-robot)
 
 # Creating the hz package
-If you have done a previous [tutorial](https://github.com/rapp-project/rapp-robot-nao/wiki/Download-and-compilation-of-dynamic-and-core-agent) then your dynamic agent package was downloaded and built thus the file structure is in the correct order. Now you are ready to generate automatically - RApps - Rapp Applications. 
+If you have done a previous [tutorial](https://github.com/rapp-project/rapp-robot-nao/wiki/Download-and-compilation-of-dynamic-and-core-agent) then your dynamic agent package was downloaded and built. The file structure is in the correct order. Now you are ready to generate automatically - RApps - Rapp Applications.
  
 ## Remember to edit script
 Edit script <a href="https://github.com/rapp-project/rapp-applications/blob/master/nao/hz_packages/template_package/run">run</a> which will be invoked by core agent - control subsystem - rapp_core_agent package. Edit PACKAGE_NAME in line number 7, give the name of dynamic package. Generator will create PACKAGE_NAME-1.0.0.hz package.
