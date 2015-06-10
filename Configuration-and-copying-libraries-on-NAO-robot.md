@@ -17,7 +17,7 @@ Script sends all archived files to NAO robot with a given ip address. Files will
 
 ```
 # Invoke on VM
-bash /home/nao/ws_rapp_nao/src/rapp-robot-nao/scripts/vm_scripts/send_packages_nao.sh <NAO_IP_ADDRESS>
+bash /home/nao/ws_rapp_nao/src/rapp-robot-nao/scripts/vm_scripts/vm_send_packages_nao.sh <NAO_IP_ADDRESS>
 ```
 
 
