@@ -223,6 +223,4 @@ HeadYaw|HeadPitch Min|HeadPitch Max|HeadYaw|HeadPitch Min|HeadPitch Max
 
 -------
 #### MoveStop();
-
-
    * <b>Description</b>: Stop Nao move.
