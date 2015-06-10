@@ -9,8 +9,12 @@ Before installation of ROS Indigo onto NAO robot it is needed to download and co
  
 ## Installation of additional packages/programs
 The following packages/programs are needed to be downloaded and installed:
-   <!--- * hop (hop-3.0.0-pre14.tar.gz)-->
-   <!--- * bigloo (bigloo4.2a-alpha22Apr15.tar.gz)-->
+   <!--- 
+* hop (hop-3.0.0-pre14.tar.gz)
+-->
+   <!--- 
+* bigloo (bigloo4.2a-alpha22Apr15.tar.gz)
+-->
    * vmime
    * gsasl
    * yaml-cpp
