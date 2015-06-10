@@ -20,4 +20,4 @@ Workspace with compiled additional ROS packages and external libraries. You can 
 Workspace with compiled core agent packages downloaded from github repository <a href="https://github.com/rapp-project/rapp-robot-nao">rapp-robot-nao</a>. You can find compiled core agent packages in <b>~/ws_rapp_nao/install_isolated</b> folder.
 
 ### ws_rapp_applications_nao
-Workspace where downloaded hz packages will be extracted. Compiled dynamic agent packages will be held in <b>~/ws_rapp_applications_nao/install_isolated</b> folder. Data needed by some tasks (e.g voicemail) can be held in ~/ws_rapp_applications_nao/data folder. 
+Workspace where downloaded hz packages will be extracted. Compiled dynamic agent packages will be held in <b>~/ws_rapp_applications_nao/install_isolated</b> folder.
