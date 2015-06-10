@@ -20,13 +20,13 @@ The following packages/programs are needed to be downloaded and installed:
    * rosbridge_suite
 
 ## If you downloaded vm that is ready to work
-If you download - "Ready virtual machine" then go to the next tutorial.
+If you download - "Ready virtual machine" you can skip the following tutorial and go to the next. But it is better (just in case) to update repositories from github (go to "Run script to generate rapp structure") 
 
 ## Else use the following scripts to prepare VM
 To get a virtual machine ready to work just from clean virtual machine (described tutorial before) do the following steps:
 
 ### Run script to generate rapp structure
-You will be asked to enter your github login and password in order to clone two rapp repositories: rapp-applications and rapp-robot-nao.
+Script downloads actual version of github repositories. You will be asked to enter your github login and password in order to clone two rapp repositories: rapp-applications and rapp-robot-nao.
 ```
 bash ~/scripts/vm_preparation_to_build_packages.sh 1
 ```
