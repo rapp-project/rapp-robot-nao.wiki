@@ -5,9 +5,7 @@ Next: [Download and compilation of dynamic and core agent](https://github.com/ra
 # Installation of necessary packages
 
 ## Installation of ROS indigo on VM
-Before installation of ROS Indigo onto NAO robot it is needed to download and compile source codes on virtual machine. Then compiled files are copied from virtual machine to NAO robot. Follow two sections [1-2] from a given <a href="http://wiki.ros.org/nao/Tutorials/Installation/compileFromVirtualNao">tutorial</a>.
-
-In the above tutorial you should have created my_workspace workspace. There will be held the whole ROS structure and the other necessary compiled files.
+Before installation of ROS Indigo onto NAO robot it is needed to download and compile source codes on virtual machine. Then compiled files are copied from virtual machine to NAO robot. Given (<a href="https://github.com/rapp-project/rapp-robot-nao/wiki/Installation-of-virtual-machine">VM images</a>) contain source files of ROS core packages/dependencies from a given <a href="http://wiki.ros.org/nao/Tutorials/Installation/compileFromVirtualNao">tutorial</a>.
  
 ## Installation of additional packages/programs
 The following packages/programs are needed to be downloaded and installed:
