@@ -21,12 +21,12 @@ Invoke script that will generate hz package:
          * 0 - to generate hz without building ws_rapp_applications_nao workspace
          * 1 - building ws_rapp_applications_nao workspace
 
-To compile whole ws_rapp_applications_nao workspace and then generate package e.g. helloworld-1.0.0.hz from helloworld package type:
+To compile ws_rapp_applications_nao workspace and then generate package (e.g. helloworld-1.0.0.hz from helloworld package) type:
 ```
 bash ~/ws_rapp_applications/rapp-applications/nao/scripts/rapp_create_hz.sh helloworld 1
 ```
 
-To generate package e.g. voicemail-1.0.0.hz from voicemail package type:
+To generate package (e.g. voicemail-1.0.0.hz from voicemail package) without building again ws_rapp_applications_nao workspace type:
 ```
 bash ~/ws_rapp_applications/rapp-applications/nao/scripts/rapp_create_hz.sh voicemail 0
 ```
