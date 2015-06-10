@@ -33,10 +33,15 @@ bash ~/ws_rapp_applications/rapp-applications/nao/scripts/rapp_create_hz.sh voic
 
 You will find hz files (RApps) in the following folder:
 ```
-cd /ws_rapp_applications/rapp-applications/nao/hz_packages/hz
+cd ~/ws_rapp_applications/rapp-applications/nao/hz_packages/hz
 ls
 # You will get:
 # helloworld-1.0.0.hz  voicemail-1.0.0.hz
+```
+
+In folder ~/ws_rapp_applications/rapp-applications/nao/hz_packages/packages you can find hz packages ready to tar manually. If you forgot to edit run file, modify run script that is in the folder associated with your dynamic agent package. To archive it into hz package type manually:
+```
+tar czvf <name_of_your_package>-1.0.0.hz /home/nao/ws_rapp_applications/rapp-applications/nao/hz_packages/packages/<name_of_your_package>
 ```
 
 ## Remotely generating hz package using virtual machine 
