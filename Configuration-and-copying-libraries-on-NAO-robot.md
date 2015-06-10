@@ -5,7 +5,7 @@ Next: [Running ROS and HOP on NAO](https://github.com/rapp-project/rapp-robot-na
 # Configuration and copying libraries on NAO robot
 
 ## Preparation on virtual machine
-Run script <b>send_packages_nao.sh</b> to archive workspaces:
+Run script <b>send_packages_nao.sh</b> to archive workspaces, send them to Nao robot, extract on Nao and prepare the needed file structure:
    * ws_ros
    * ws_ros_additional_packages
    * ws_rapp_nao 
