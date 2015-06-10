@@ -179,6 +179,7 @@ struct QRcodeHazardDetection
       * x - x-element of the end position in reference to the start position [m]
       * y - y-element of the end position in reference to the start position [m]
       * theta - Angle of the end position in reference to the start position [rad]
+
    * <b>Description</b>: Move of an increment value.
 -------
 #### MoveVel(float x, float y, float theta);
@@ -186,6 +187,7 @@ struct QRcodeHazardDetection
       * x – velocity along X-axis. Use negative values for backward motion [m/s],
       * y – velocity along Y-axis. Use positive values to go to the left [m/s],
       * theta – velocity around Z-axis. Use negative values to turn clockwise [rad].
+
    * <b>Description</b>: Start move with specified velocity.
 -------
 #### MoveHead(float yaw, float pitch);
