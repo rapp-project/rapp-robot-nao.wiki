@@ -6,7 +6,7 @@ Next: [Preparation of core agent](https://github.com/rapp-project/rapp-robot-nao
 ## Running rosbridge
 Run the following script
 ```
-bash /home/nao/ws_rapp_nao/src/rapp-robot-nao/scripts/nao_scripts/nao_launch_bridge.sh
+bash /home/nao/scripts/nao_scripts/nao_launch_bridge.sh
 ```
 
 ## Running Hop server
@@ -24,5 +24,5 @@ RAPPStoreURL is a path to a hz packages stored in RAPP Store. Edit file store_in
 ### Run hop server
 ```
 # invoke on NAO
-bash /home/nao/ws_rapp_nao/src/rapp-robot-nao/scripts/nao_scripts/nao_launch_hop_client.sh
+bash /home/nao/scripts/nao_scripts/nao_launch_hop_client.sh
 ```
