@@ -34,8 +34,12 @@ bash ~/scripts/vm_preparation_to_build_packages.sh 1
 Here you can find the above described <a href="https://github.com/rapp-project/rapp-robot-nao/blob/master/scripts/vm_scripts/vm_preparation_to_build_packages.sh">script</a>
 
 ### Run script to download and compile additional ROS packages and external libraries
+
+Script builds packages from ws_ros workspace (if not compiled). Downloads external libraries (gsasl, vmime), needed ROS packages (bond_core, cmake_modules, image_common, nodelet_core, vision_opencv, rosbridge_suite) and installs/builds them into /home/nao/ws_ros_additional_packages/install_isolated/
 ```
 bash ~/scripts/vm_compile_additional_packages.sh
 ```
+
+
 
 Here you can find the above described <a href="https://github.com/rapp-project/rapp-robot-nao/blob/master/scripts/vm_scripts/vm_compile_additional_packages.sh">script</a>
