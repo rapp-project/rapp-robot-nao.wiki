@@ -12,7 +12,7 @@ bash ~/scripts/vm_preparation_to_build_packages.sh 1
 Script used above is the same as <a href="https://github.com/rapp-project/rapp-robot-nao/blob/master/scripts/vm_scripts/vm_preparation_to_build_packages.sh">script</a>
 
 ## Compilation of dynamic and core agent
-To compile core and dynamic agents invoke the following script:
+To ws_rapp_nao and ws_rapp_applications_nao workspaces invoke the following script:
 ```
 bash ~/scripts/vm_compile_rapp_workspaces.sh
 ```
