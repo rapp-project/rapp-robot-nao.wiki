@@ -13,7 +13,7 @@ Oracle VM Virtual Box allows to run multiple and different operating systems on 
 ## Download virtual machine
 There are two virtual machines:
    * Clean virtual machine with ros source files ready to compile and three scripts that set whole rapp structure on virtual machine, download actual github source codes and compile them <a href="https://www.dropbox.com/s/xt7pn4d8hmxswlx/vm_nao_ros_clean_v1.2.ova?dl=0">download</a> - (RECOMMENDED)
-   * Ready virtual machine - (NOT yet RECOMMENDED - because structure is not final) - You get an image of virtual machine with ROS installed with other required libraries. You get a correct file structure of virtual machine. If you want to test helloworld or voicemail dynamic agent tasks then generate hz packages and prepare you Nao robot. You also can write your dynamic agent task and compile/build it and generate hz package.
+   * Ready virtual machine - (NOT yet RECOMMENDED - because structure is not final) - You get an image of virtual machine with ROS installed with other required libraries. You get a correct file structure of virtual machine. If you want to test helloworld or voicemail dynamic agent tasks then generate hz packages and prepare you Nao robot. You also can write your dynamic agent task and compile/build it and generate hz package. You can download an image of vm_nao_ros_ready_v1.6.ova from <a href="">here</a>
 
 
 ## Import ova file into Oracle VM Virtual Box
