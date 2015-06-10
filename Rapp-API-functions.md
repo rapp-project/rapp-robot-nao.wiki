@@ -193,15 +193,12 @@ struct QRcodeHazardDetection
       * x – velocity along X-axis. Use negative values for backward motion [m/s],
       * y – velocity along Y-axis. Use positive values to go to the left [m/s],
       * theta – velocity around Z-axis. Use negative values to turn clockwise [rad].
-
    * <b>Description</b>: Start move with specified velocity.
 -------
 #### MoveHead(float yaw, float pitch);
    * <b>Input</b>:
       * yaw - Head end position in yaw direction [rad]
       * pitch -Head end position in pitch direction [rad]
-
-
    * <b>Description</b>: Move Nao head to new position.
 
 HeadYaw|HeadPitch Min|HeadPitch Max|HeadYaw|HeadPitch Min|HeadPitch Max
