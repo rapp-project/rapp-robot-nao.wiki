@@ -15,9 +15,9 @@ bash /home/nao/scripts/nao_scripts/nao_launch_bridge.sh
 
 ### Edit store_interaction.js file
 RAPPStoreURL is a path to a hz packages stored in RAPP Store. Edit file store_interaction.js to set a correct path. RAPPStoreURL contains:
-      * RAPPSTORE_IP_ADDREES
-      * PORT
-      * PATH_TO_HZ_PACKAGES
+   * RAPPSTORE_IP_ADDREES
+   * PORT
+   * PATH_TO_HZ_PACKAGES
    * exemplary path:
       * RAPPStoreURL = "http://192.168.0.117:9999/home/max/rapp/hz_packages/hz/"
 
