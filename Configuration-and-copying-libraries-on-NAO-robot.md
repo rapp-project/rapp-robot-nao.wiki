@@ -19,3 +19,4 @@ Script sends all archived files to NAO robot with a given ip address. Files will
 # Invoke on VM
 bash /home/nao/scripts/vm_send_packages_nao.sh <NAO_IP_ADDRESS>
 ```
+Note that if you can't find the above mentioned script then you probably didn't "execute" vm_preparation_to_build_packages.sh script. Go back then to <a href="https://github.com/rapp-project/rapp-robot-nao/wiki/Installation-of-necessary-packages">Installation of necessary packages</a> tutorial.
