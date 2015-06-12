@@ -11,9 +11,9 @@ bash /home/nao/scripts/nao_scripts/nao_launch_rosbridge.sh
 
 ## Running Hop server
    
-### Get store_interaction.js file from <a href="https://github.com/rapp-project/rapp-applications/blob/master/nao/hz_packages/store_interaction.js">repository</a>
-
 ### Edit store_interaction.js file
+The store_interaction.js file should be in /home/nao/ws_rapp_applications_nao/rapp-applications/nao/hz_packages folder.
+
 RAPPStoreURL is a path to a hz packages stored in RAPP Store. Edit file store_interaction.js to set a correct path. RAPPStoreURL contains:
    * RAPPSTORE_IP_ADDREES
    * PORT
