@@ -10,8 +10,9 @@ Run script <b>send_packages_nao.sh</b> to archive workspaces, send them to Nao r
    * ws_ros_additional_packages
    * ws_rapp_nao 
 
-Additionally script archive scripts that are needed on Nao robot:
-   * nao_scripts
+Additionally script archive scripts that are needed on Nao robot and data needed e.g for connecting with Rapp Store:
+   * nao_scripts - is copied into /home/nao/scripts/ folder
+   * data - is copied into /home/nao/ws_rapp_applications_nao/nao/ folder
 
 Script sends all archived files to NAO robot with a given ip address. Files will be copied to /home/nao/ folder. It also remotely installs hop and bigloo on NAO in /home/nao/programs folder.
    * usage: <b>bash send_packages_nao.sh NAO_IP_ADDRESS</b>
