@@ -6,7 +6,7 @@ Next: [Preparation of core agent](https://github.com/rapp-project/rapp-robot-nao
 ## Running rosbridge
 Run the following script
 ```
-bash /home/nao/scripts/nao_scripts/nao_launch_bridge.sh
+bash /home/nao/scripts/nao_scripts/nao_launch_rosbridge.sh
 ```
 
 ## Running Hop server
