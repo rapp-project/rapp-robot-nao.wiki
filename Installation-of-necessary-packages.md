@@ -33,6 +33,8 @@ To get a virtual machine ready to work just from clean virtual machine (describe
 
 ### Run script to generate rapp structure
 Script downloads actual version of github repositories. You will be asked to enter your github login and password in order to clone two rapp repositories: rapp-applications and rapp-robot-nao.
+
+Remember to connect your virtual machine to the internet before you "execute" the following script.
 ```
 bash ~/scripts/vm_preparation_to_build_packages.sh 1
 ```
