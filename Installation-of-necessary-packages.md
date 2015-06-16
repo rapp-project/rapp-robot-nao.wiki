@@ -24,6 +24,9 @@ The following packages/programs are needed to be downloaded and installed:
    * cmake_modules
    * vision_opencv
    * rosbridge_suite
+   * openssl
+   * bigloo
+   * hop
 
 ## If you downloaded vm that is ready to work
 If you download - "Ready virtual machine" you can skip the following tutorial and go to the next. But it is better (just in case) to update repositories from github (go to "Run script to generate rapp structure") 
