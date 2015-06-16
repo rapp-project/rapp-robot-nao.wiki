@@ -14,7 +14,7 @@ Additionally script archive scripts that are needed on Nao robot and data needed
    * nao_scripts - is copied into /home/nao/scripts/ folder
    * data - is copied into /home/nao/ws_rapp_applications_nao/nao/ folder
 
-Script sends all archived files to NAO robot with a given ip address. Files will be copied to /home/nao/ folder. It also remotely installs hop and bigloo on NAO in /home/nao/programs folder.
+Script sends all archived files to NAO robot with a given ip address. Files will be copied to /home/nao/ folder.
    * usage: <b>bash send_packages_nao.sh NAO_IP_ADDRESS</b>
       * NAO_IP_ADDRESS - ip address of Nao robot
 
