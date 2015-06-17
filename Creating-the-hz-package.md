@@ -35,7 +35,7 @@ bash /home/nao/scripts/rapp_create_hz.sh voicemail 0
 
 You will find hz files (RApps) in the following folder:
 ```
-cd /home/nao/hz_packages
+cd /home/nao/hz_packages/hz
 ls
 # You will get:
 # helloworld-1.0.0.hz  voicemail-1.0.0.hz
@@ -44,18 +44,18 @@ ls
 ## Copy hz package to Rapp Store
 Now you are ready to copy generated hz package to Rapp Store, e.g helloworld-1.0.0.hz:
 ```
-scp /home/nao/hz_packages/helloworld-1.0.0.hz <RAPP_STORE_NAME>@<IP_ADDRESS>:<PATH>
+scp /home/nao/hz_packages/hz/helloworld-1.0.0.hz <RAPP_STORE_NAME>@<IP_ADDRESS>:<PATH>
 ```
 
 If you can't copy a package from your virtual machine to your machine that launches virtual machine then type:
 ```
 cd <YOUR_HZ_RAPP_STORE_PATH>
-scp nao@<YOUR_VM_IP_ADDRESS>:/home/nao/hz_packages/helloworld-1.0.0.hz .
+scp nao@<YOUR_VM_IP_ADDRESS>:/home/nao/hz_packages/hz/helloworld-1.0.0.hz .
 ```
 
-In folder ~/ws_rapp_applications/rapp-applications/nao/hz_packages/packages you can find dynamic agent packages ready to be archived in form of hz packages. <b>If you forgot</b> to edit run file, modify run script that is in the folder associated with your dynamic agent package. To archive it as hz package type manually:
+In folder /home/nao/hz_packages/packages you can find dynamic agent packages ready to be archived in form of hz packages. <b>If you forgot</b> to edit run file, modify run script that is in the folder associated with your dynamic agent package. To archive it as hz package type manually:
 ```
-tar czvf <name_of_your_package>-1.0.0.hz /home/nao/ws_rapp_applications/rapp-applications/nao/hz_packages/packages/<name_of_your_package>
+tar czvf <name_of_your_package>-1.0.0.hz /home/nao/hz_packages/packages/<name_of_your_package>
 ```
 
 ## Remotely generating hz package using virtual machine 
@@ -72,9 +72,9 @@ Modify in script rappstore_generate_and_get_hz.sh value of PATH_TO_SCRIPTS. Scri
 
 The following script remotely generates voicemail-1.0.0.hz and copies it into the rappstore machine:
 ```
-bash ~/path_to_rappstore_scripts/rappstore_generate_and_get_hz.sh 192.168.1.5 voicemail 0 0
+bash ~/path_to_rappstore_scripts/rappstore_generate_and_get_hz.sh <VM_IP_ADDRESS> voicemail 0 0
 ls
 # You will get:
-# helloworld-1.0.0.hz  voicemail-1.0.0.hz
+# voicemail-1.0.0.hz
 ```
  
