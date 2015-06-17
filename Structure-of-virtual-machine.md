@@ -4,12 +4,14 @@ Next: [Installation of necessary packages](https://github.com/rapp-project/rapp-
 
 # Structure of virtual machine
 Virtual machine ready to work should contain:
-## Five workspaces 
    * ws_ros
    * ws_ros_additional_packages
    * ws_rapp_nao
    * ws_rapp_applications
    * ws_rapp_applications_nao
+   * scripts
+   * programs
+   * hz_packages
 
 ### ws_ros
 Workspace with core ROS packages. In ws_ros/src you can find source codes of ROS core packages.
@@ -37,3 +39,12 @@ It contains:
 
 ### ws_rapp_applications_nao
 Workspace which contains dynamic agent packages. There were copied from ws_rapp_applications workspace/src/.
+
+### scripts
+Folder with scripts for configuring virtual machine and creating hz packages
+
+### programs
+Temporary folder where programs are downloaded
+
+### hz_packages
+Folder with hz packages ready to be sent to Rapp Store
