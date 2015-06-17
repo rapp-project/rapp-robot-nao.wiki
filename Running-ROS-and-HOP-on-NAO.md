@@ -24,7 +24,8 @@ RAPPStoreURL is a path to a hz packages stored in RAPP Store. Edit file store_in
 ### Run hop server
 Remove hop folder within /home/nao/.config folder:
 ```
-rm /home/nao/.config/hop -rf
+rm /home/nao/.config/hop/weblets/* -rf
+rm /home/nao/.config/hop/hz/download/* -rf
 ```
 
 Launch hop service:
