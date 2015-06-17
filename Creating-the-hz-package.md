@@ -35,7 +35,7 @@ bash ~/ws_rapp_applications/rapp-applications/nao/scripts/rapp_create_hz.sh voic
 
 You will find hz files (RApps) in the following folder:
 ```
-cd ~/ws_rapp_applications/rapp-applications/nao/hz_packages/hz
+cd /home/nao/hz_packages
 ls
 # You will get:
 # helloworld-1.0.0.hz  voicemail-1.0.0.hz
@@ -44,13 +44,13 @@ ls
 ## Copy hz package to Rapp Store
 Now you are ready to copy generated hz package to Rapp Store, e.g helloworld-1.0.0.hz:
 ```
-scp /home/nao/ws_rapp_applications/rapp-applications/nao/hz_packages/hz/helloworld-1.0.0.hz <RAPP_STORE_NAME>@<IP_ADDRESS>:<PATH>
+scp /home/nao/hz_packages/helloworld-1.0.0.hz <RAPP_STORE_NAME>@<IP_ADDRESS>:<PATH>
 ```
 
 If you can't copy a package from your virtual machine to your machine that launches virtual machine then type:
 ```
 cd <YOUR_HZ_RAPP_STORE_PATH>
-scp nao@<YOUR_VM_IP_ADDRESS>:/home/nao/ws_rapp_applications/rapp-applications/nao/hz_packages/hz/helloworld-1.0.0.hz .
+scp nao@<YOUR_VM_IP_ADDRESS>:/home/nao/hz_packages/helloworld-1.0.0.hz .
 ```
 
 In folder ~/ws_rapp_applications/rapp-applications/nao/hz_packages/packages you can find dynamic agent packages ready to be archived in form of hz packages. <b>If you forgot</b> to edit run file, modify run script that is in the folder associated with your dynamic agent package. To archive it as hz package type manually:
