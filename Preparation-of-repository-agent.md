@@ -8,7 +8,7 @@ Probably you will need to install <a href="ftp://ftp.gnu.org/gnu/automake/automa
 Bigloo is an implementation of the Scheme programming language.
 
 Follow the instructions:
-   * Get latest version of Bigloo, <a href="ftp://ftp-sop.inria.fr/indes/fp/Bigloo/bigloo4.2a-alpha22Apr15.tar.gz">download bigloo4.2a-alpha22Apr15.tar.gz</a>
+   * Get latest version of Bigloo, <a href="ftp://ftp-sop.inria.fr/indes/rapp/hop/2015-05-07/bigloo4.2a.tar.gz">download</a>
    * Install Bigloo:
 
 ```
@@ -23,7 +23,7 @@ make clean
 The HOP framework is used for downloading RApps, communication between dynamic agent and cloud agent and invoking services provided by the repository agent. HOP requires installation of Bigloo.
 
 Follow the instructions:
-   * Get latest version of HOP, <a href="ftp://ftp-sop.inria.fr/indes/fp/Hop/hop-3.0.0-pre14.tar.gz">download hop-3.0.0-pre14.tar.gz</a>
+   * Get latest version of HOP, <a href="ftp://ftp-sop.inria.fr/indes/rapp/hop/2015-05-07/hop-3.0.0-pre14.tar.gz">download</a>
    * Install HOP:
 
 ```
