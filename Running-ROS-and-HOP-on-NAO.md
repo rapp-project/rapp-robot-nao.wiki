@@ -22,7 +22,7 @@ RAPPStoreURL is a path to a hz packages stored in RAPP Store. Edit file store_in
       * RAPPStoreURL = "http://192.168.0.117:9999/home/max/rapp/hz_packages/hz/"
 
 ### Run hop server
-Remove hop folder within /home/nao/.config folder:
+Clean weblets and hz/download folders in /home/nao/.config/hop folder:
 ```
 rm /home/nao/.config/hop/weblets/* -rf
 rm /home/nao/.config/hop/hz/download/* -rf
