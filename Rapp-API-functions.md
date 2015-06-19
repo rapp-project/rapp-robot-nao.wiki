@@ -7,9 +7,9 @@ Next: [Adding new task to NAO commands](https://github.com/rapp-project/rapp-rob
 Rapp API functions are functions which can be used for implementation of dynamic agent. They deliver core agent services.
 
 ## List of RAPP API functions
-   * Communication Functions
-   * Vision Functions
-   * Navigation Functions
+   * [Communication Functions](#communication-functions)
+   * [Vision Functions](#vision-functions)
+   * [Navigation Functions](#navigation-functions)
 
 -------
 -------
