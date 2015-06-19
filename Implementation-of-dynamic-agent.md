@@ -40,6 +40,8 @@ While writting source code for your task use [RAPP Api functions](https://github
 ### Edit CMakeLists.txt and packages.xml files.
 You have to add to CMakeLists information about the path to your launch files and information to specify an executable target that must be built.
 
+Remember that each dynamic agent that you have created should have launch file of name: dynamic_agent.launch
+
 ## Examplary package - [helloworld](https://github.com/rapp-project/rapp-applications/tree/master/nao/src/helloworld)
 ### launch/dynamic_agent.launch
 ```
