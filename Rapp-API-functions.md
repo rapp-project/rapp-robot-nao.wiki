@@ -37,7 +37,7 @@ Rapp API functions are functions which can be used for implementation of dynamic
       * std::string dictionary[] - database of recognized words
       * int size_of_dictionary - size of the dictionary
 
-   * <b>Output</b>: Detected word
+   * <b>Output</b>: Detected word or if word was not detected then it returns "Empty"
 
    * <b>Description</b>: Given small database of recognized words (for example: [Alarm, E-mail, Hazard, Exit] ). It recognizes the words included in the database and returns the word, which was detected with the highest probability. 
 
