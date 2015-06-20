@@ -103,14 +103,22 @@ Rapp API functions are functions which can be used for implementation of dynamic
 -------
 ### Vision Functions
 -------
-#### captureImage(std::string cameraId, int cameraResolution);
+#### cv::Mat captureImage(std::string cameraId, int cameraResolution);
    * <b>Input</b>: 
-      * std::string cameraId - selects the camera: "top", "bottom"
-      * int cameraResolution - sets the camera resolution: 3->4VGA,2->VGA,1->QVGA
+      * cameraId - selects the camera: "top", "bottom"
+      * cameraResolution - sets the camera resolution: 3->4VGA,2->VGA,1->QVGA
    * <b>Output</b>: 
-      * cv::Mat
+      * captured image or cv::Mat() if capture failed
+   * <b>Description</b>: This function captures the frame from the robots camera. The resolution of the captured image is set to given cameraResolution. The color space is set to kBGRColorSpace.
 
-   * <b>Description</b>: This function captures the frame from the robot’s camera. The resolution of the captured image is set to given cameraResolution (3->4VGA,2->VGA,1->QVGA). The color space is set to kBGRColorSpace.
+| val |  res  | width | height |
+|:---:|:-----:|:-----:|:------:|
+|  0  | QQVGA |  160  |   120  |
+|  1  |  QVGA |  320  |   240  |
+|  2  |  VGA  |  640  |   480  |
+|  3  |  4VGA |  1280 |   960  |
+
+
    * <b>Note</b>: Required by other functions that uses image from NAO camera.
 
 -------
