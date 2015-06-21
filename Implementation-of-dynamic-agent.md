@@ -156,20 +156,29 @@ Edit your launch file. It should contain name of package that we are creating ``
 
 <b>Remember that each dynamic agent that you have created should have launch file of name: dynamic_agent.launch</b>
 
+### Write source code for your program
+While writting source code for your task you can use [RAPP Api functions](https://github.com/rapp-project/rapp-robot-nao/wiki/Rapp-API-functions)
 
-Moreover, remember to edit in packages.xml a description and a version of your package. These information are used to generate files needed for hz generation.
-### Write your program
-While writting source code for your task use [RAPP Api functions](https://github.com/rapp-project/rapp-robot-nao/wiki/Rapp-API-functions)
+   * Include NaoCommunication nad DAInit libraries from rapp_api package:
+```
+#include <rapp_api/NaoCommunication.h>
+#include <rapp_api/DAInit.h>
+```
 
-Remember that each dynamic agent that you have created should have launch file of name: dynamic_agent.launch
+   * You need to create two instances of classes. The first one is used for sending actual status of dynamic agent to core agent. As an object ```da_init``` is initialized, core agent receives the "Init" status of dynamic agent. The second one allows using communication functions from Rapp API:
+``` 
+DAInit da_init(argc,argv);
+NaoCommunication Nao_comm(argc,argv);
+```
 
-Moreover, remember to edit in packages.xml a description and a version of your package. These information are used to generate files needed for hz generation.
+   * Set ```My new test package``` as the text to be said by Nao robot:
+```
+Nao_comm.textToSpeech("My new test package");
+```
 
-## Examplary package - [helloworld](https://github.com/rapp-project/rapp-applications/tree/master/nao/src/helloworld)
+While main function ends, the ```da_init``` destructor sends to core agent a dynamic agent status ```Finished```. Dynamic agent ends its work and core agent is ready to ask for other commands.
 
-
-
-### src/helloworld.cpp
+#### The whole source code src/test.cpp
 ```
 #include <rapp_api/NaoCommunication.h>
 #include <rapp_api/DAInit.h>
@@ -196,4 +205,3 @@ main(int argc, char **argv)
 	return 0;
 }
 ```
-
