@@ -23,3 +23,9 @@ Script sends all archived files to NAO robot with a given ip address. Files will
 bash /home/nao/scripts/vm_send_packages_nao.sh <NAO_IP_ADDRESS>
 ```
 Note that if you can't find the above mentioned script then you probably didn't "execute" vm_preparation_to_build_packages.sh script. Go back then to <a href="https://github.com/rapp-project/rapp-robot-nao/wiki/Installation-of-necessary-packages">Installation of necessary packages</a> tutorial.
+
+## Update of NAO file structure
+If source code on github was changed, your virtual machine and Nao robot need update of file structure, call just the following script ```vm_update_structure.sh```. It downloads source code from github, compiles rapp packages and synchronizes files between virtual machine and Nao robot. Nao robot will be ready for work. Invoke the following script:
+```
+bash /home/nao/script/vm_update_structure.sh <NAO_IP_ADDRESS>
+```
