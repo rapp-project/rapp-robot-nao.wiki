@@ -11,4 +11,4 @@ Next: [Installation of virtual machine](https://github.com/rapp-project/rapp-rob
    * Test if server is working, <a href="http://localhost:9999/hop">test</a>
 
 ## Create account
-   * Follow instructions given by <a href="http://localhost:9999/hop">hop server</a> 
+   * Follow the instructions given by <a href="http://localhost:9999/hop">a hop server</a> 
