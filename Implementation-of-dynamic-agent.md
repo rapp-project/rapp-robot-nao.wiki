@@ -137,6 +137,23 @@ Edit your packages.xml file following the instructions.
 </package>
 ```
 
+### Create your launch file
+Each dynamic package requires a launch file with a given name ```dynamic_agent.launch```. It will be necessary for dynamically launching a dynamic agent. Let's create an above given launch file:
+
+```
+cd ~/ws_rapp_applications_nao/src/test/launch
+touch dynamic_agent.launch
+```
+
+Edit your launch file. It should contain name of package that we are creating ```test```, name of node that will be created ```test_node``` and a node type, which must be a corresponding executable with the same name ```test```:
+
+```
+<launch>
+    <node pkg="test" name="test_node" type="test" output="screen"/> 
+</launch>
+```
+
+
 Remember that each dynamic agent that you have created should have launch file of name: dynamic_agent.launch
 
 Moreover, remember to edit in packages.xml a description and a version of your package. These information are used to generate files needed for hz generation.
@@ -148,12 +165,7 @@ Remember that each dynamic agent that you have created should have launch file o
 Moreover, remember to edit in packages.xml a description and a version of your package. These information are used to generate files needed for hz generation.
 
 ## Examplary package - [helloworld](https://github.com/rapp-project/rapp-applications/tree/master/nao/src/helloworld)
-### launch/dynamic_agent.launch
-```
-<launch>
-   <node pkg="helloworld" name="helloworld" type="helloworld" output="screen"/> 
-</launch>
-```
+
 
 
 ### src/helloworld.cpp
@@ -184,35 +196,3 @@ main(int argc, char **argv)
 }
 ```
 
-
-### CMakeLists.txt
-```
-cmake_minimum_required(VERSION 2.8.3)
-project(helloworld)
-
-find_package(catkin REQUIRED COMPONENTS
-  rapp_api
-)
-
-find_package(vmime)
-
-catkin_package(
-CATKIN_DEPENDS roscpp rapp_api)
-
-include_directories(${catkin_INCLUDE_DIRS})
-
-add_executable(helloworld src/helloworld.cpp)
-
-target_link_libraries(helloworld ${catkin_LIBRARIES}  ${vmime_LIBRARIES} /home/nao/ws_ros_additional_packages/install_isolated/lib/libvmime.so )
-
-add_dependencies(helloworld ${catkin_EXPORTED_TARGETS})
-
-install(TARGETS helloworld
-  RUNTIME DESTINATION ${CATKIN_PACKAGE_BIN_DESTINATION}
-)
-
-install(DIRECTORY launch/
-  DESTINATION ${CATKIN_PACKAGE_SHARE_DESTINATION}/launch
-  PATTERN ".svn" EXCLUDE)
-
-```
