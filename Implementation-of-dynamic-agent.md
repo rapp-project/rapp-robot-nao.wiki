@@ -18,28 +18,98 @@ Dynamic agent is a ROS package that contains:
    * package.xml
 
 ## Create your dynamic agent package
-### Create package
-Create new ROS package in workspace ws_rapp_applications_nao
+### Let's create your first exemplary dynamic agent package
+Let's create a new ROS package in workspace ws_rapp_applications_nao. Let assume that an exemplary package that will make that robot will say "My new test package".
+
+Let's create a package with name ```test```. It requires rapp_api package as a dependence.
 ```
 cd /home/nao/ws_rapp_applications_nao/src
 source /home/nao/ws_ros/install_isolated/setup.bash
-catkin_create_pkg <name_of_your_package> rapp_api <other_ros_packages>
+catkin_create_pkg test rapp_api
 ```
 
 ### Prepare package
-Create launch and src folders
+Test package requires two new folders:
+   * launch - where launch files will be held for dynamic agent
+   * src - where source code will be held
+
+Create then a launch and a src folders
 ```
-cd ~/ws_rapp_applications_nao/src/<name_of_your_package>
+cd ~/ws_rapp_applications_nao/src/test
 mkdir launch
 mkdir src
 ```
 
+### Edit CMakeLists.txt and packages.xml files.
+Before you write your program you have to modify your ```CMakeLists.txt``` file. Add there an information about the path to your launch files and information to specify an executable target that must be built.
+
+Remember that each dynamic agent that you have created should have launch file of name: dynamic_agent.launch
+
+Moreover, remember to edit in packages.xml a description and a version of your package. These information are used to generate files needed for hz generation.
 ### Write your program
 While writting source code for your task use [RAPP Api functions](https://github.com/rapp-project/rapp-robot-nao/wiki/Rapp-API-functions)
 
 
 ### Edit CMakeLists.txt and packages.xml files.
-You have to add to CMakeLists an information about the path to your launch files and information to specify an executable target that must be built.
+Edit your CMakelists.txt file following the instructions.
+
+   * Give the name of for source file, e.g: test.cpp. Specify the name of binary file that will be build from a test.cpp file.
+```
+add_executable(test src/test.cpp)
+```
+
+   * Specify libraries that will be linked to a given target:
+```
+target_link_libraries(test ${catkin_LIBRARIES})
+```
+
+   * Add dependencies to a given target:
+```
+add_dependencies(test ${catkin_EXPORTED_TARGETS})
+```
+   * install targets. It will result in the emergence of required files in /home/nao/ws_rapp_applications_nao/install_isolated folder:
+```
+install(TARGETS test
+  RUNTIME DESTINATION ${CATKIN_PACKAGE_BIN_DESTINATION}
+)
+```
+
+   * Add to CMakeLists an information about the path to your launch files:
+``` 
+install(DIRECTORY launch/
+  DESTINATION ${CATKIN_PACKAGE_SHARE_DESTINATION}/launch
+  PATTERN ".svn" EXCLUDE)
+```
+
+#### The whole CMakeLists.txt file:
+```
+cmake_minimum_required(VERSION 2.8.3)
+project(helloworld)
+
+find_package(catkin REQUIRED COMPONENTS
+  rapp_api
+)
+
+find_package(vmime)
+
+catkin_package(
+CATKIN_DEPENDS roscpp rapp_api)
+
+include_directories(${catkin_INCLUDE_DIRS})
+
+add_executable(helloworld src/helloworld.cpp)
+
+target_link_libraries(helloworld ${catkin_LIBRARIES}  ${vmime_LIBRARIES} /home/nao/ws_ros_additional_packages/install_isolated/lib/libvmime.so )
+
+add_dependencies(helloworld ${catkin_EXPORTED_TARGETS})
+
+install(TARGETS helloworld
+  RUNTIME DESTINATION ${CATKIN_PACKAGE_BIN_DESTINATION}
+)
+install(DIRECTORY launch/
+  DESTINATION ${CATKIN_PACKAGE_SHARE_DESTINATION}/launch
+  PATTERN ".svn" EXCLUDE)
+```
 
 Remember that each dynamic agent that you have created should have launch file of name: dynamic_agent.launch
 
