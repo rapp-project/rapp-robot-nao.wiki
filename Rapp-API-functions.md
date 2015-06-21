@@ -10,7 +10,7 @@ Rapp API functions are functions which can be used for implementation of dynamic
    * [Communication Functions](#communication-functions)
    * [Vision Functions](#vision-functions)
    * [Navigation Functions](#navigation-functions)
-   * [DA Status Functions](#da-status)
+   * [DA Status Functions](#da-status-functions)
 
 -------
 -------
@@ -229,5 +229,6 @@ HeadYaw|HeadPitch Min|HeadPitch Max|HeadYaw|HeadPitch Min|HeadPitch Max
 #### MoveStop();
    * <b>Description</b>: Stop Nao move.
 
+-------
 -------
 ## DA Status Functions
