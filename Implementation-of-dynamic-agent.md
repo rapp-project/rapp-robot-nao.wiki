@@ -67,11 +67,15 @@ Moreover, remember to edit in packages.xml a description and a version of your p
 
 main(int argc, char **argv)
 {
-	cout<<"Nao Communication - dynamic agent test"<<endl;
+        // Constructor for communication library.
 	NaoCommunication Nao_comm(argc,argv);
+        // Constructor of class which is used to share an information about a core agent status. It sends to core agent an "Init" status.
    	DAInit da_init(argc,argv);
+        // It sends to core agent a "Working" status.
  	da_init.sendDAStatus("Working");
+        // Setting a "Hello world" string to be spoken by Nao robot.
 	string str = "Hello world";
+        // Calling a RAPP Api function from communication library. Robot says the given string.
 	Nao_comm.textToSpeech(str);
    
 	return 0;
