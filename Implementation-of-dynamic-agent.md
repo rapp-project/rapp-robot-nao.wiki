@@ -43,7 +43,7 @@ You have to add to CMakeLists an information about the path to your launch files
 
 Remember that each dynamic agent that you have created should have launch file of name: dynamic_agent.launch
 
-Moreover, remember to edit in packages.xml a description and a version of your package. These information is used to generate files needed for hz generation.
+Moreover, remember to edit in packages.xml a description and a version of your package. These information are used to generate files needed for hz generation.
 
 ## Examplary package - [helloworld](https://github.com/rapp-project/rapp-applications/tree/master/nao/src/helloworld)
 ### launch/dynamic_agent.launch
