@@ -63,7 +63,7 @@ Rapp API functions are functions which can be used for implementation of dynamic
 
    * <b>Description</b>: Given time duration of the recording and the destination file path, it records the sound from the NAO microphones by the desired time, and saves the file in the ogg extension.
 
-   Example of the audio file path: "/home/nao/ws_rapp_applications_nao/nao/data/mail/sounds/rapp_email.ogg"
+  Audio file is recorded as a file: "/home/nao/ws_rapp_applications_nao/nao/data/mail/sounds/rapp_email.ogg"
 
 <b>Note</b>: Required by the ”email sending” behavior. 
 
