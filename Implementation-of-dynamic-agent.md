@@ -21,7 +21,8 @@ Dynamic agent is a ROS package that contains:
 ### Create package
 Create new ROS package in workspace ws_rapp_applications_nao
 ```
-cd ~/ws_rapp_applications_nao/src
+cd /home/nao/ws_rapp_applications_nao/src
+source /home/nao/ws_ros/install_isolated/setup.bash
 catkin_create_pkg <name_of_your_package> rapp_api <other_ros_packages>
 ```
 
