@@ -100,6 +100,12 @@ Rapp API functions are functions which can be used for implementation of dynamic
 
    * <b>Description</b>: Sends a recorded audio file "/home/nao/ws_rapp_applications_nao/nao/data/mail/sounds/rapp_email.ogg" from owner_email to to_email.
 
+#### T getParameter(std::string name)
+   * <b>Input</b>: 
+      * name - it is a name of a parameter from ros parameter server 
+
+   * <b>Description</b>: Gets a parameter called ```name``` from a ros parameter server.
+ 
 -------
 -------
 ### Vision Functions
@@ -231,4 +237,22 @@ HeadYaw|HeadPitch Min|HeadPitch Max|HeadYaw|HeadPitch Min|HeadPitch Max
 
 -------
 -------
-## DA Status Functions
+### DA Status Functions
+
+-------
+#### DAInit (int argc, char ** argv)
+   * <b>Input</b>:
+      * argc – parameter needed for node initialization
+      * argv – parameter required for node initialization
+
+   * <b>Description</b>: Constructor of class which sends status from dynamic agent to core agent. Constructor after node initialization sends to core agent "Init" as an information of dynamic agent initialization.
+
+#### sendDAStatus (std::string str)
+   * <b>Input</b>:
+      * str – a information of an actual dynamic agent status
+
+   * <b>Description</b>: Sends to core agent an actual status of dynamic agent. It receives as a response to dynamic agent status a core agent status. It updates a class field called ca_status.
+
+
+#### getCAStatus ()
+   * <b>Description</b>: Returns the value of core agent status field called ca_status.
