@@ -154,7 +154,8 @@ Edit your launch file. It should contain name of package that we are creating ``
 ```
 
 
-Remember that each dynamic agent that you have created should have launch file of name: dynamic_agent.launch
+<b>Remember that each dynamic agent that you have created should have launch file of name: dynamic_agent.launch</b>
+
 
 Moreover, remember to edit in packages.xml a description and a version of your package. These information are used to generate files needed for hz generation.
 ### Write your program
