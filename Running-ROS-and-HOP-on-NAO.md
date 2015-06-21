@@ -33,3 +33,7 @@ Launch hop service:
 # invoke on NAO
 bash /home/nao/scripts/nao_scripts/nao_launch_hop_client.sh
 ```
+
+### Configure hop
+If you haven't already configured hop server on Nao then open on your computer a web page:
+<NAO_IP_ADDRESS>:9999/hop and follow instructions given by hop server.
