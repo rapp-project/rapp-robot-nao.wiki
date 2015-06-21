@@ -40,17 +40,7 @@ mkdir launch
 mkdir src
 ```
 
-### Edit CMakeLists.txt and packages.xml files.
-Before you write your program you have to modify your ```CMakeLists.txt``` file. Add there an information about the path to your launch files and information to specify an executable target that must be built.
-
-Remember that each dynamic agent that you have created should have launch file of name: dynamic_agent.launch
-
-Moreover, remember to edit in packages.xml a description and a version of your package. These information are used to generate files needed for hz generation.
-### Write your program
-While writting source code for your task use [RAPP Api functions](https://github.com/rapp-project/rapp-robot-nao/wiki/Rapp-API-functions)
-
-
-### Edit CMakeLists.txt and packages.xml files.
+### Edit CMakeLists.txt file
 Edit your CMakelists.txt file following the instructions.
 
    * Give the name of for source file, e.g: test.cpp. Specify the name of binary file that will be build from a test.cpp file.
@@ -110,6 +100,48 @@ install(DIRECTORY launch/
   DESTINATION ${CATKIN_PACKAGE_SHARE_DESTINATION}/launch
   PATTERN ".svn" EXCLUDE)
 ```
+
+### Edit your packages.xml file
+Edit your packages.xml file following the instructions.
+
+   * Edit version of your package:
+```
+<version>0.0.1</version>
+```
+
+   * Modify the description of test package:
+```
+<description>This is a test package, from rapp tutorial</description>
+```
+
+   * Add necessary dependencies:
+```
+<build_depend>rapp_api</build_depend>
+<run_depend>rapp_api</run_depend>
+```
+
+#### The whole package.xml file:
+```
+<?xml version="1.0"?>
+<package>
+  <name>helloworld</name>
+  <version>0.0.1</version>
+  <description>Description of helloworld</description>
+  <license>TODO</license>
+  <buildtool_depend>catkin</buildtool_depend>
+  <build_depend>roscpp</build_depend>
+  <build_depend>rapp_api</build_depend>
+
+  <run_depend>rapp_api</run_depend>
+  <run_depend>roscpp</run_depend>
+</package>
+```
+
+Remember that each dynamic agent that you have created should have launch file of name: dynamic_agent.launch
+
+Moreover, remember to edit in packages.xml a description and a version of your package. These information are used to generate files needed for hz generation.
+### Write your program
+While writting source code for your task use [RAPP Api functions](https://github.com/rapp-project/rapp-robot-nao/wiki/Rapp-API-functions)
 
 Remember that each dynamic agent that you have created should have launch file of name: dynamic_agent.launch
 
@@ -183,22 +215,4 @@ install(DIRECTORY launch/
   DESTINATION ${CATKIN_PACKAGE_SHARE_DESTINATION}/launch
   PATTERN ".svn" EXCLUDE)
 
-```
-
-### package.xml
-```
-<?xml version="1.0"?>
-<package>
-  <name>helloworld</name>
-  <version>0.0.1</version>
-  <description>Description of helloworld</description>
-  <license>TODO</license>
-  <buildtool_depend>catkin</buildtool_depend>
-  <build_depend>roscpp</build_depend>
-  <build_depend>rapp_api</build_depend>
-
-  <run_depend>rapp_api</run_depend>
-  <run_depend>roscpp</run_depend>
-
-</package>
 ```
