@@ -1,5 +1,5 @@
 Base: [Nao tutorials](https://github.com/rapp-project/rapp-robot-nao/wiki/Nao-Tutorials)
-Prev: [Running ROS and HOP on NAO](https://github.com/rapp-project/rapp-robot-nao/wiki/Running-ROS-and-HOP-on-NAO)
+Prev: [Launching HOP on NAO](https://github.com/rapp-project/rapp-robot-nao/wiki/Launching-HOP-on-NAO)
 Next: [Running core agent](https://github.com/rapp-project/rapp-robot-nao/wiki/Running-core-agent)
 
 # Preparation of core agent
