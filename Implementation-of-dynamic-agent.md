@@ -34,7 +34,7 @@ mkdir launch
 mkdir src
 ```
 
-### Write you program
+### Write your program
 While writting source code for your task use [RAPP Api functions](https://github.com/rapp-project/rapp-robot-nao/wiki/Rapp-API-functions)
 
 
@@ -55,14 +55,24 @@ Remember that each dynamic agent that you have created should have launch file o
 ### src/helloworld.cpp
 ```
 #include <rapp_api/NaoCommunication.h>
-... - standard includes
+#include <rapp_api/DAInit.h>
+#include <sstream>
+
+#include <signal.h>
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
 
 main(int argc, char **argv)
 {
-   NaoCommunication Nao_comm(argc,argv);
-   // Robots says Hello world
-   Nao_comm.speak("Hello world");
-   return 0;
+	cout<<"Nao Communication - dynamic agent test"<<endl;
+	NaoCommunication Nao_comm(argc,argv);
+   	DAInit da_init(argc,argv);
+ 	da_init.sendDAStatus("Working");
+	string str = "Hello world";
+	Nao_comm.textToSpeech(str);
+   
+	return 0;
 }
 ```
 
@@ -85,15 +95,18 @@ include_directories(${catkin_INCLUDE_DIRS})
 
 add_executable(helloworld src/helloworld.cpp)
 
-target_link_libraries(helloworld ${catkin_LIBRARIES} /home/nao/ws_ros_additional_packages/install_isolated/lib/libvmime.so)
+target_link_libraries(helloworld ${catkin_LIBRARIES}  ${vmime_LIBRARIES} /home/nao/ws_ros_additional_packages/install_isolated/lib/libvmime.so )
 
 add_dependencies(helloworld ${catkin_EXPORTED_TARGETS})
+
 install(TARGETS helloworld
   RUNTIME DESTINATION ${CATKIN_PACKAGE_BIN_DESTINATION}
 )
+
 install(DIRECTORY launch/
   DESTINATION ${CATKIN_PACKAGE_SHARE_DESTINATION}/launch
   PATTERN ".svn" EXCLUDE)
+
 ```
 
 ### package.xml
@@ -102,9 +115,14 @@ install(DIRECTORY launch/
 <package>
   <name>helloworld</name>
   <version>0.0.1</version>
-  <description>The helloworld package</description>
+  <description>Description of helloworld</description>
+  <license>TODO</license>
   <buildtool_depend>catkin</buildtool_depend>
+  <build_depend>roscpp</build_depend>
   <build_depend>rapp_api</build_depend>
+
   <run_depend>rapp_api</run_depend>
+  <run_depend>roscpp</run_depend>
+
 </package>
 ```
