@@ -7,5 +7,5 @@ It is necessary to launch all nodes given in a previous [tutorial](https://githu
 Dynamic agent is launched when user says a command (name of a package from RAPP Store). If a command was not recognized then user is asked to repeat it. 
 
 ## List of commands accepted by core agent
-   * hello - downloading helloworld-1.0.0.hz package from RAPP Store and launching helloworld dynamic agent package
-   * email - downloading voicemail-1.0.0.hz package from RAPP Store and launching voicemail dynamic agent package
+   * hello - downloading helloworld-1.0.0.hz package from RAPP Store and launching a helloworld - dynamic agent package
+   * email - downloading voicemail-1.0.0.hz package from RAPP Store and launching a voicemail - dynamic agent package
