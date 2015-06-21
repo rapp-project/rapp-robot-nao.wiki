@@ -29,12 +29,12 @@ The following packages/programs are needed to be downloaded and installed:
    * hop
 
 ## If you downloaded vm that is ready to work
-If you download - "Ready virtual machine" you can skip the following tutorial and go to the next. But it is better (just in case) to update repositories from github (go to "Run script to generate rapp structure") 
+If you download - "Ready virtual machine" you can skip the following tutorial and go to the next. But it is better (just in case) to update repositories from github (go to "Call script to generate rapp structure") 
 
 ## Else use the following scripts to prepare VM
 To get a virtual machine ready to work just from clean virtual machine (described tutorial before) do the following steps:
 
-### Run script to generate rapp structure
+### Call script to generate rapp structure
 Script downloads actual version of github repositories. You will be asked to enter your github login and password in order to clone two rapp repositories: rapp-applications and rapp-robot-nao.
 
 Remember to connect your virtual machine to the internet before you "execute" the following script.
@@ -44,7 +44,7 @@ bash ~/scripts/vm_preparation_to_build_packages.sh 1
 
 Here you can find the above described <a href="https://github.com/rapp-project/rapp-robot-nao/blob/master/scripts/vm_scripts/vm_preparation_to_build_packages.sh">script</a>
 
-### Run script to download and compile additional ROS packages and external libraries
+### Call script to download and compile additional ROS packages and external libraries
 
 Script builds packages from ws_ros workspace (if not compiled). Downloads external libraries (gsasl, vmime, hop, bigloo, openssl), needed ROS packages (bond_core, cmake_modules, image_common, nodelet_core, vision_opencv, rosbridge_suite) and installs/builds them into /home/nao/ws_ros_additional_packages/install_isolated/
 ```
