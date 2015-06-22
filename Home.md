@@ -12,6 +12,8 @@ More information of the general structure of RAPP system can be found in [here..
 # Preparation of hardware for RAPP development
 Tutaj wstawić rysunek z chmurą/github, VM i robotem NAO oraz walnąć trzy słowa komentarza co oznaczają strzałki.
 
+   * [Structure of RAPP project repositories on github](https://github.com/rapp-project/rapp-robot-nao/wiki/Structure-of-RAPP-project-repository-on-github)
+
 ## Preparation of virtual machine
 _Required system on virtual machine: Gentoo (the same as on Nao robot!)_
 
@@ -29,37 +31,42 @@ _Required system on Nao robot: Aldebaran RT (based on Gentoo)_
 After preparation of the OpenNAO Virtual Machine you must perform analogous operations of the NAO robot itself.
    * [Folder structure of Nao robot] (https://github.com/rapp-project/rapp-robot-nao/wiki/Folder-structure-of-Nao-robot)
    * [Configuration and copying libraries on NAO robot](https://github.com/rapp-project/rapp-robot-nao/wiki/Configuration-and-copying-libraries-on-NAO-robot)
+
+# Running of the RAPP system
+
+## Preparation of core agent
+   * [Download and compilation of core agent on Virtual Machine](https://github.com/rapp-project/rapp-robot-nao/wiki/Download-and-compilation-of-core-agent)
+
+   * [Upload of core agent from Virtual Machine to NAO](https://github.com/rapp-project/rapp-robot-nao/wiki/Upload-of-core-agent-to-NAO-robot)
+
+## Running core agent on NAO
    * [Running ROS and HOP on NAO](https://github.com/rapp-project/rapp-robot-nao/wiki/Running-ROS-and-HOP-on-NAO)
-
-
-
-
-# Preparation of RAPP system for operation
-Virtual machine enables you to prepare 
-   * [Download and compilation of core agent](https://github.com/rapp-project/rapp-robot-nao/wiki/Download-and-compilation-of-core-agent)
-
-   * [Download and compilation of dynamic agents](https://github.com/rapp-project/rapp-robot-nao/wiki/Download-and-compilation-of-dynamic-agents)
-   * [Creation of hz packages](https://github.com/rapp-project/rapp-robot-nao/wiki/Creating-the-hz-package)
-
-
-
-   * [Preparation of core agent](https://github.com/rapp-project/rapp-robot-nao/wiki/Preparation-of-core-agent)
    * [Running core agent](https://github.com/rapp-project/rapp-robot-nao/wiki/Running-core-agent)
 
-# Running dynamic agent
-  * [Running dynamic agent](https://github.com/rapp-project/rapp-robot-nao/wiki/Running-dynamic-agent)
+## Preparation of dynamic agents
+   * [Download and compilation of dynamic agents on Virtual Machine](https://github.com/rapp-project/rapp-robot-nao/wiki/Download-and-compilation-of-dynamic-agents)
+   * [Creation of hz packages on Virtual Machine](https://github.com/rapp-project/rapp-robot-nao/wiki/Creating-the-hz-package)
 
-# Writting dynamic agent (virtual machine)
-   * [Structure of RAPP project repository on github](https://github.com/rapp-project/rapp-robot-nao/wiki/Structure-of-RAPP-project-repository-on-github)
-   * [Implementation of dynamic agent](https://github.com/rapp-project/rapp-robot-nao/wiki/Implementation-of-dynamic-agent)
-   * [Rapp API functions](https://github.com/rapp-project/rapp-robot-nao/wiki/Rapp-API-functions)
-   * [Adding new task to NAO commands](https://github.com/rapp-project/rapp-robot-nao/wiki/Adding-new-task-to-NAO-commands)
-
-If dynamic agent was written then it should be compiled and archived as a hz package in repository. Follow tutorials described in section <b>Working on virtual machine</b>
-
-# Preparation of PC to work as a repository
+## Preparation of PC to work as a Repository
 _Required system: Ubuntu 14.04_
-   * [Preparation of repository agent](https://github.com/rapp-project/rapp-robot-nao/wiki/Preparation-of-repository-agent)
-   * [Running and configuration of repository agent](https://github.com/rapp-project/rapp-robot-nao/wiki/Running-and-configuration-of-repository-agent)
+
+The RApps (Dynamic Agents) can be downloaded from the RAPP store (`a_rep`) or from your own PC emulating the RAPP store. 
+   * [Preparation of repository agent on PC](https://github.com/rapp-project/rapp-robot-nao/wiki/Preparation-of-repository-agent)
+   * [Running and configuration of repository agent on PC](https://github.com/rapp-project/rapp-robot-nao/wiki/Running-and-configuration-of-repository-agent)
+   * [Sending hz packages from Virtual Machine to Repository](https://github.com/rapp-project/rapp-robot-nao/wiki/sending-hz-to-repository)
+
+## Running RApps (dynamic agents)
+  * [Running dynamic agents](https://github.com/rapp-project/rapp-robot-nao/wiki/Running-dynamic-agent)
+
+
+# Development of new RApps (dynamic agents)
+The dynamic agent is implemented with the use of API provided by RAPP core developers.
+
+   * [Rapp API functions](https://github.com/rapp-project/rapp-robot-nao/wiki/Rapp-API-functions) - list of functions constituting the RAPP API.
+   * [Implementation of exemplary dynamic agent](https://github.com/rapp-project/rapp-robot-nao/wiki/Implementation-of-dynamic-agent) - a tutorial explaining how to implement your own dynamic agent
+   * [Adding new task to NAO commands](https://github.com/rapp-project/rapp-robot-nao/wiki/Adding-new-task-to-NAO-commands) - 
+If dynamic agent was written then it should be compiled and archived as a hz package in repository. 
+
+
 
 
