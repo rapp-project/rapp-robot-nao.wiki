@@ -1,6 +1,7 @@
 # Installation of necessary packages
 
 ## How to log into Nao virtual machine
+After running the Virtual Machine 
 ```
 login: nao
 password: nao
