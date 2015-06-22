@@ -3,7 +3,8 @@ Prev: [Installation of virtual machine](https://github.com/rapp-project/rapp-rob
 Next: [Installation of necessary packages](https://github.com/rapp-project/rapp-robot-nao/wiki/Installation-of-necessary-packages)
 
 # Structure of virtual machine
-Virtual machine ready to work should contain:
+Virtual machine
+The structure of the /home/nao ready to work should contain:
    * ws_ros
    * ws_ros_additional_packages
    * ws_rapp_nao
