@@ -11,7 +11,7 @@ More information of the general structure of RAPP system can be found in [here..
 
 # Preparation of hardware for RAPP development
 
-## Preparation of virtual machine for RAPP development
+## Preparation of virtual machine
 _Required system on virtual machine: Gentoo (the same as on Nao robot!)_
 
 The virtual machine is required for development, compilation and installation of Core and Dynamic Agents for Nao robot.
