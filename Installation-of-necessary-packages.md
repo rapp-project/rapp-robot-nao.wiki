@@ -16,6 +16,7 @@ ROS-independent software packages:
    * openssl
    * bigloo
    * hop
+
 ROS-dependent software packages:
    * nodelet_core
    * bond_core
