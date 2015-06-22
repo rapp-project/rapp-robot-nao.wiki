@@ -10,6 +10,7 @@ RApps are composed of a single dynamic agent `a_dyn` executed on a robot and mig
 More information of the general structure of RAPP system can be found in [here...](https://github.com/rapp-project/rapp-robot-nao/wiki/General-structure-of-RAPP-system)
 
 # Preparation of hardware for RAPP development
+Tutaj wstawić rysunek z chmurą/github, VM i robotem NAO oraz walnąć trzy słowa komentarza co oznaczają strzałki.
 
 ## Preparation of virtual machine
 _Required system on virtual machine: Gentoo (the same as on Nao robot!)_
