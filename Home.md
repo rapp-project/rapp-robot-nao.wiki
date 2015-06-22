@@ -23,7 +23,7 @@ For this reason it depends on many different libraries and tools.
 
    * [Installation of virtual machine](https://github.com/rapp-project/rapp-robot-nao/wiki/Installation-of-virtual-machine) - contains instructions regarding installation of Oracle VM Virtual Box along with image of OpenNAO Virtual Machine
 
-   * [Installation of necessary packages](https://github.com/rapp-project/rapp-robot-nao/wiki/Installation-of-necessary-packages)
+   * [Installation of necessary packages](https://github.com/rapp-project/rapp-robot-nao/wiki/Installation-of-necessary-packages) - explains 
 
 # Working on virtual machine
    * [Download and compilation of dynamic and core agent](https://github.com/rapp-project/rapp-robot-nao/wiki/Download-and-compilation-of-dynamic-and-core-agent)
@@ -49,7 +49,7 @@ Required system on Nao robot: Aldebaran RT (based on Gentoo)
 If dynamic agent was written then it should be compiled and archived as a hz package in repository. Follow tutorials described in section <b>Working on virtual machine</b>
 
 # Preparation of PC to work as a repository
-Required system: Ubuntu 14.04
+_Required system: Ubuntu 14.04_
    * [Preparation of repository agent](https://github.com/rapp-project/rapp-robot-nao/wiki/Preparation-of-repository-agent)
    * [Running and configuration of repository agent](https://github.com/rapp-project/rapp-robot-nao/wiki/Running-and-configuration-of-repository-agent)
 
