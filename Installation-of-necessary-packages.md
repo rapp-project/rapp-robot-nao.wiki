@@ -36,7 +36,7 @@ Script downloads actual version of github repositories. You will be asked to ent
 
 Remember to connect your virtual machine to the internet before you "execute" the following script.
 ```
-bash ~/scripts/vm_preparation_to_build_packages.sh 1
+bash vm_preparation_to_build_packages.sh 1
 ```
 
 Here you can find the above described <a href="https://github.com/rapp-project/rapp-robot-nao/blob/master/scripts/vm_scripts/vm_preparation_to_build_packages.sh">script</a>
@@ -45,7 +45,7 @@ Here you can find the above described <a href="https://github.com/rapp-project/r
 
 Script builds packages from ws_ros workspace (if not compiled). Downloads external libraries (gsasl, vmime, hop, bigloo, openssl), needed ROS packages (bond_core, cmake_modules, image_common, nodelet_core, vision_opencv, rosbridge_suite) and installs/builds them into /home/nao/ws_ros_additional_packages/install_isolated/
 ```
-bash ~/scripts/vm_compile_additional_packages.sh
+bash vm_compile_additional_packages.sh
 ```
 
 
