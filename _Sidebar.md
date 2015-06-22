@@ -8,8 +8,9 @@ Preparation of virtual machine
    * [Installation of necessary packages](https://github.com/rapp-project/rapp-robot-nao/wiki/Installation-of-necessary-packages)
 
 Working on virtual machine
-   * [Download and compilation of dynamic and core agent](https://github.com/rapp-project/rapp-robot-nao/wiki/Download-and-compilation-of-dynamic-and-core-agent)
-   * [Creating the hz package](https://github.com/rapp-project/rapp-robot-nao/wiki/Creating-the-hz-package)
+   * [Download and compilation of core agent](https://github.com/rapp-project/rapp-robot-nao/wiki/Download-and-compilation-of-core-agent)
+   * [Download and compilation of dynamic agents](https://github.com/rapp-project/rapp-robot-nao/wiki/Download-and-compilation-of-dynamic-agents)
+   * [Creation of hz packages](https://github.com/rapp-project/rapp-robot-nao/wiki/Creating-the-hz-package)
 
 Preparation of NAO robot
    * [Folder structure of Nao robot] (https://github.com/rapp-project/rapp-robot-nao/wiki/Folder-structure-of-Nao-robot)
