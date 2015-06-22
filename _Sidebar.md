@@ -1,4 +1,4 @@
-General structure of RAPP system
+[General structure of RAPP system](https://github.com/rapp-project/rapp-robot-nao/wiki)
 
 Preparation of virtual machine
    * [Structure of virtual machine](https://github.com/rapp-project/rapp-robot-nao/wiki/Structure-of-virtual-machine)
