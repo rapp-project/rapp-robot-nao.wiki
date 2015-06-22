@@ -1,8 +1,3 @@
-# Preparation of PC to work as a repository
-Required system: Ubuntu 14.04
-   * [Preparation of repository agent](https://github.com/rapp-project/rapp-robot-nao/wiki/Preparation-of-repository-agent)
-   * [Running and configuration of repository agent](https://github.com/rapp-project/rapp-robot-nao/wiki/Running-and-configuration-of-repository-agent)
-
 # Preparation of virtual machine for RAPP development
 _Required system on virtual machine: Gentoo (the same as on Nao robot!)_
 
@@ -36,3 +31,10 @@ Required system on Nao robot: Aldebaran RT (based on Gentoo)
    * [Adding new task to NAO commands](https://github.com/rapp-project/rapp-robot-nao/wiki/Adding-new-task-to-NAO-commands)
 
 If dynamic agent was written then it should be compiled and archived as a hz package in repository. Follow tutorials described in section <b>Working on virtual machine</b>
+
+# Preparation of PC to work as a repository
+Required system: Ubuntu 14.04
+   * [Preparation of repository agent](https://github.com/rapp-project/rapp-robot-nao/wiki/Preparation-of-repository-agent)
+   * [Running and configuration of repository agent](https://github.com/rapp-project/rapp-robot-nao/wiki/Running-and-configuration-of-repository-agent)
+
+
