@@ -1,12 +1,12 @@
 # Installation of necessary packages
 
-## How to log into Nao virtual machine
+## Logging into Nao virtual machine
 After running the Oracle VM Virtual Box you must activate the OpenNAO Virtual Machine and login on the basic nao account:
 ```
 login: nao
 password: nao
 ```
-
+You can use SSH to work on the virtual machine.
 
 ## Generation of required structure of directories on VM
 The <a href="https://github.com/rapp-project/rapp-robot-nao/blob/master/scripts/vm_scripts/vm_preparation_to_build_packages.sh">`vm_preparation_to_build_packages`</a> script downloads the actual version of github repositories and prepares the required directory structure. 
