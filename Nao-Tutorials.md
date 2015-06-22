@@ -4,9 +4,9 @@ Required system: Ubuntu 14.04
    * [Running and configuration of repository agent](https://github.com/rapp-project/rapp-robot-nao/wiki/Running-and-configuration-of-repository-agent)
 
 # Preparation of virtual machine for RAPP development
-Required system on virtual machine: Gentoo (the same as on Nao robot!)
+_Required system on virtual machine: Gentoo (the same as on Nao robot!)_
 
-The virtual machine is required for development, compilation and installation of Core an Dynamic Agents for Nao robot.
+The virtual machine is required for development, compilation and installation of Core and Dynamic Agents for Nao robot.
 For this reason it depends on many different libraries and tools.
    * [Structure of virtual machine](https://github.com/rapp-project/rapp-robot-nao/wiki/Structure-of-virtual-machine) - describes the general structure  of directories and dependencies of Virtual Maching
 
