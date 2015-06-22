@@ -4,7 +4,7 @@ Next: [Installation of necessary packages](https://github.com/rapp-project/rapp-
 
 # Structure of virtual machine
 Virtual machine
-The structure of the /home/nao ready to work should contain:
+The  /home/nao directory should contain the following subfolders:
    * ws_ros
    * ws_ros_additional_packages
    * ws_rapp_nao
