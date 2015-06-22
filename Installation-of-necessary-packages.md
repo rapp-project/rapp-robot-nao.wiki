@@ -36,7 +36,7 @@ Script downloads actual version of github repositories. You will be asked to ent
 
 Remember to connect your virtual machine to the internet before you "execute" the following script.
 ```
-vm_preparation_to_build_packages.sh 1
+vm_preparation_to_build_packages.sh
 ```
 
 Here you can find the above described <a href="https://github.com/rapp-project/rapp-robot-nao/blob/master/scripts/vm_scripts/vm_preparation_to_build_packages.sh">script</a>
