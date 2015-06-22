@@ -1,3 +1,8 @@
+# General structure of RAPP system
+
+
+
+
 # Preparation of virtual machine for RAPP development
 _Required system on virtual machine: Gentoo (the same as on Nao robot!)_
 
