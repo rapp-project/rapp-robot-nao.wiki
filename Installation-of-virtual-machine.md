@@ -7,10 +7,11 @@ Oracle VM Virtual Box allows to run multiple and different operating systems on 
 <a href="http://www.oracle.com/technetwork/server-storage/virtualbox/downloads/index.html">Download</a> the latest version of Oracle VM Virtual Box for Ubuntu.
 
 ## Download virtual machine
-There are two virtual machines:
+<!--There are two virtual machines:-->
    * Clean virtual machine with ros source files ready to compile and three scripts that set whole rapp structure on virtual machine, download actual github source codes and compile them <a href="https://www.dropbox.com/s/0qvjsifhqet0fs0/vm_nao_ros_clean_v1.8.ova?dl=0">download</a> - (RECOMMENDED)
+<!--
    * Ready virtual machine - You get an image of virtual machine with ROS installed with other required libraries. You get a correct file structure of virtual machine. If you want to test helloworld or voicemail dynamic agent tasks then generate hz packages and prepare you Nao robot. You also can write your dynamic agent task and compile/build it and generate hz package. <a href="https://www.dropbox.com/s/kpzlx8qurok6qnq/vm_nao_ros_ready_v1.9.ova?dl=0">Download</a> an image of vm_nao_ros_ready_v1.7.ova
-
+-->
 
 ## Import of image (ova file) into Oracle VM Virtual Box
 Open Oracle VM Virtual Box. Select File -> Import Appliance -> Choose downloaded file -> Next -> Import
