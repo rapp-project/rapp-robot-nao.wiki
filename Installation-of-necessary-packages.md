@@ -7,31 +7,28 @@ login: nao
 password: nao
 ```
 
-## Installation of ROS indigo on VM
-Before installation of ROS Indigo onto NAO robot it is needed to download and compile source codes on virtual machine.
-
-Then compiled files are copied from virtual machine to NAO robot. Given (<a href="https://github.com/rapp-project/rapp-robot-nao/wiki/Installation-of-virtual-machine">VM images</a>) contain source files of ROS core packages/dependencies from a given <a href="http://wiki.ros.org/nao/Tutorials/Installation/compileFromVirtualNao">tutorial</a>.
- 
 ## Installation of additional packages/programs
-The following packages/programs are needed to be downloaded and installed:
+Aside of ROS Indigo, there are several packages that need to be downloaded and installed on Virtual Machine.
+ROS-independent software packages:
    * vmime
    * gsasl
    * yaml-cpp
-   * image_common
-   * nodelet_core
-   * bond_core
-   * cmake_modules
-   * vision_opencv
-   * rosbridge_suite
    * openssl
    * bigloo
    * hop
+ROS-dependent software packages:
+   * nodelet_core
+   * bond_core
+   * cmake_modules
+   * image_common
+   * vision_opencv
+   * rosbridge_suite
 
-## If you downloaded vm that is ready to work...
+<!--## If you downloaded vm that is ready to work...
 If you download - "Ready virtual machine" you can skip the following tutorial and go to the next. But it is better (just in case) to update repositories from github (go to "Call script to generate rapp structure") 
 
-## ... Otherwise use the following scripts to prepare VM
-To get a virtual machine ready to work just from clean virtual machine (described tutorial before) do the following steps:
+## ... Otherwise use the following scripts to prepare VM-->
+To get a virtual machine ready to work from clean virtual machine (described tutorial before) do the following steps:
 
 ### Call script to generate rapp structure
 Script downloads actual version of github repositories. You will be asked to enter your github login and password in order to clone two rapp repositories: rapp-applications and rapp-robot-nao.
