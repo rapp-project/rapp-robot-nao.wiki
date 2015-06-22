@@ -4,7 +4,7 @@ Next: [Installation of necessary packages](https://github.com/rapp-project/rapp-
 
 # Structure of virtual machine
 Virtual machine
-The  /home/nao directory should contain the following subfolders:
+The  /home/nao directory should contain the following subdirectories:
    * ws_ros
    * ws_ros_additional_packages
    * ws_rapp_nao
@@ -13,6 +13,9 @@ The  /home/nao directory should contain the following subfolders:
    * scripts
    * programs
    * hz_packages
+
+The first five of them (containing the ws prefix) constitute workspaces downloaded from adequate repositories (from github).
+The scripts containg 
 
 ### ws_ros
 Workspace with core ROS packages. In ws_ros/src you can find source codes of ROS core packages.
