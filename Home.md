@@ -7,7 +7,7 @@ The cloud part of the system contains a repository agent `a_rep` (repository sto
 Each robot contains a specific core agent `a_core`, which governs both NAO effectors and receptors.
 RApps are composed of a single dynamic agent `a_dyn` executed on a robot and might be supplemented with agents running in the cloud.
 
-More information of the general structure of RAPP system can be [found in here...](https://github.com/rapp-project/rapp-robot-nao/wiki/General-structure-of-RAPP-system)
+More information of the general structure of RAPP system can be found in [here...](https://github.com/rapp-project/rapp-robot-nao/wiki/General-structure-of-RAPP-system)
 
 
 
