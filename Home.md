@@ -9,10 +9,9 @@ RApps are composed of a single dynamic agent `a_dyn` executed on a robot and mig
 
 More information of the general structure of RAPP system can be found in [here...](https://github.com/rapp-project/rapp-robot-nao/wiki/General-structure-of-RAPP-system)
 
+# Preparation of hardware for RAPP development
 
-
-
-# Preparation of virtual machine for RAPP development
+## Preparation of virtual machine for RAPP development
 _Required system on virtual machine: Gentoo (the same as on Nao robot!)_
 
 The virtual machine is required for development, compilation and installation of Core and Dynamic Agents for Nao robot.
@@ -23,15 +22,26 @@ For this reason it depends on many different libraries and tools.
 
    * [Installation of necessary packages](https://github.com/rapp-project/rapp-robot-nao/wiki/Installation-of-necessary-packages) - explains how to download, compile and install required ROS packages and libraries
 
-# Working on virtual machine
-   * [Download and compilation of dynamic and core agent](https://github.com/rapp-project/rapp-robot-nao/wiki/Download-and-compilation-of-dynamic-and-core-agent)
-   * [Creating the hz package](https://github.com/rapp-project/rapp-robot-nao/wiki/Creating-the-hz-package)
+## Preparation of NAO robot
+_Required system on Nao robot: Aldebaran RT (based on Gentoo)_
 
-# Preparation of NAO robot
-Required system on Nao robot: Aldebaran RT (based on Gentoo)
+After preparation of the OpenNAO Virtual Machine you must perform analogous operations of the NAO robot itself.
    * [Folder structure of Nao robot] (https://github.com/rapp-project/rapp-robot-nao/wiki/Folder-structure-of-Nao-robot)
    * [Configuration and copying libraries on NAO robot](https://github.com/rapp-project/rapp-robot-nao/wiki/Configuration-and-copying-libraries-on-NAO-robot)
    * [Running ROS and HOP on NAO](https://github.com/rapp-project/rapp-robot-nao/wiki/Running-ROS-and-HOP-on-NAO)
+
+
+
+
+# Preparation of RAPP system for operation
+Virtual machine enables you to prepare 
+   * [Download and compilation of core agent](https://github.com/rapp-project/rapp-robot-nao/wiki/Download-and-compilation-of-core-agent)
+
+   * [Download and compilation of dynamic agents](https://github.com/rapp-project/rapp-robot-nao/wiki/Download-and-compilation-of-dynamic-agents)
+   * [Creation of hz packages](https://github.com/rapp-project/rapp-robot-nao/wiki/Creating-the-hz-package)
+
+
+
    * [Preparation of core agent](https://github.com/rapp-project/rapp-robot-nao/wiki/Preparation-of-core-agent)
    * [Running core agent](https://github.com/rapp-project/rapp-robot-nao/wiki/Running-core-agent)
 
