@@ -1,7 +1,7 @@
 # Installation of necessary packages
 
 ## How to log into Nao virtual machine
-After running the Virtual Machine 
+After running the Oracle VM Virtual Box you must activate the OpenNAO Virtual Machine and login to the base nao account:
 ```
 login: nao
 password: nao
