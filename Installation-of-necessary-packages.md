@@ -7,9 +7,7 @@ login: nao
 password: nao
 ```
 
-## ROS indigo on VM
-Be
-
+## Installation of ROS indigo on VM
 Before installation of ROS Indigo onto NAO robot it is needed to download and compile source codes on virtual machine.
 
 Then compiled files are copied from virtual machine to NAO robot. Given (<a href="https://github.com/rapp-project/rapp-robot-nao/wiki/Installation-of-virtual-machine">VM images</a>) contain source files of ROS core packages/dependencies from a given <a href="http://wiki.ros.org/nao/Tutorials/Installation/compileFromVirtualNao">tutorial</a>.
