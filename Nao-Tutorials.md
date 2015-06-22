@@ -3,10 +3,15 @@ Required system: Ubuntu 14.04
    * [Preparation of repository agent](https://github.com/rapp-project/rapp-robot-nao/wiki/Preparation-of-repository-agent)
    * [Running and configuration of repository agent](https://github.com/rapp-project/rapp-robot-nao/wiki/Running-and-configuration-of-repository-agent)
 
-# Preparation of virtual machine
+# Preparation of virtual machine for RAPP development
 Required system on virtual machine: Gentoo (the same as on Nao robot!)
-   * [Installation of virtual machine](https://github.com/rapp-project/rapp-robot-nao/wiki/Installation-of-virtual-machine)
-   * [Structure of virtual machine](https://github.com/rapp-project/rapp-robot-nao/wiki/Structure-of-virtual-machine)
+
+The virtual machine is required for development, compilation and installation of Core an Dynamic Agents for Nao robot.
+For this reason it depends on many different libraries and tools.
+   * [Structure of virtual machine](https://github.com/rapp-project/rapp-robot-nao/wiki/Structure-of-virtual-machine) - describes the general structure  of directories and dependencies of Virtual Maching
+
+   * [Installation of virtual machine](https://github.com/rapp-project/rapp-robot-nao/wiki/Installation-of-virtual-machine) - 
+
    * [Installation of necessary packages](https://github.com/rapp-project/rapp-robot-nao/wiki/Installation-of-necessary-packages)
 
 # Working on virtual machine
@@ -14,7 +19,7 @@ Required system on virtual machine: Gentoo (the same as on Nao robot!)
    * [Creating the hz package](https://github.com/rapp-project/rapp-robot-nao/wiki/Creating-the-hz-package)
 
 # Preparation of NAO robot
-Required system on Nao robot: Gentoo
+Required system on Nao robot: Aldebaran RT (based on Gentoo)
    * [Folder structure of Nao robot] (https://github.com/rapp-project/rapp-robot-nao/wiki/Folder-structure-of-Nao-robot)
    * [Configuration and copying libraries on NAO robot](https://github.com/rapp-project/rapp-robot-nao/wiki/Configuration-and-copying-libraries-on-NAO-robot)
    * [Running ROS and HOP on NAO](https://github.com/rapp-project/rapp-robot-nao/wiki/Running-ROS-and-HOP-on-NAO)
