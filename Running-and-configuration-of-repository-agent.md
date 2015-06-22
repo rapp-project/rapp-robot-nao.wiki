@@ -12,3 +12,6 @@ Next: [Installation of virtual machine](https://github.com/rapp-project/rapp-rob
 
 ## Create account
    * Follow the instructions given by <a href="http://localhost:9999/hop">a hop server</a> 
+
+Należy zmienić uprawnienia użytkownika anonymous tak by miał dostęp do wszystkich serwisów.
+``` wyedytować plik wizard.hop -> :services (quote*)```
