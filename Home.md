@@ -64,7 +64,12 @@ The dynamic agent is implemented with the use of API provided by RAPP core devel
 
    * [Rapp API functions](https://github.com/rapp-project/rapp-robot-nao/wiki/Rapp-API-functions) - list of functions constituting the RAPP API.
    * [Implementation of exemplary dynamic agent](https://github.com/rapp-project/rapp-robot-nao/wiki/Implementation-of-dynamic-agent) - a tutorial explaining how to implement your own dynamic agent
-   * [Adding new task to NAO commands](https://github.com/rapp-project/rapp-robot-nao/wiki/Adding-new-task-to-NAO-commands) - 
+
+   * [Creation of hz packages on Virtual Machine](https://github.com/rapp-project/rapp-robot-nao/wiki/Creating-the-hz-package)
+
+   * [Sending hz packages from Virtual Machine to Repository](https://github.com/rapp-project/rapp-robot-nao/wiki/sending-hz-to-repository)
+
+   * [Adding new RApp to NAO](https://github.com/rapp-project/rapp-robot-nao/wiki/Adding-new-task-to-NAO-commands) - 
 If dynamic agent was written then it should be compiled and archived as a hz package in repository. 
 
 
