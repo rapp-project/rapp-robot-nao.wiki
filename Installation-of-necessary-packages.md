@@ -25,10 +25,10 @@ The following packages/programs are needed to be downloaded and installed:
    * bigloo
    * hop
 
-## If you downloaded vm that is ready to work
+## If you downloaded vm that is ready to work...
 If you download - "Ready virtual machine" you can skip the following tutorial and go to the next. But it is better (just in case) to update repositories from github (go to "Call script to generate rapp structure") 
 
-## Else use the following scripts to prepare VM
+## ... Otherwise use the following scripts to prepare VM
 To get a virtual machine ready to work just from clean virtual machine (described tutorial before) do the following steps:
 
 ### Call script to generate rapp structure
