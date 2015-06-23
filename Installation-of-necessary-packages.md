@@ -12,6 +12,9 @@ Remember to connect your virtual machine to the internet before you "execute" th
 ```
 sudo bash vm_preparation_to_build_packages.sh
 ```
+
+Restart your virtual machine.
+
 Warning: Please be aware that you will be asked to enter your github login and password in order to clone two rapp repositories: rapp-applications and rapp-robot-nao.
 
 ## Download, compilation and installation of ROS and required external libraries
