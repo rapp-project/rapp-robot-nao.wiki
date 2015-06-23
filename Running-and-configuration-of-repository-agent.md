@@ -8,7 +8,7 @@
 ## Create account
    * Follow the instructions given by <a href="http://localhost:9999/hop">a hop server</a> 
 
-jakie konto? konto hopowe? o co w ogóle chodzi? 
+TK: jakie konto? konto hopowe? o co w ogóle chodzi? 
 
 Należy zmienić uprawnienia użytkownika anonymous tak by miał dostęp do wszystkich serwisów.
 ``` wyedytować plik wizard.hop -> :services (quote*)```
