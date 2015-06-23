@@ -10,8 +10,8 @@ RApps are composed of a single dynamic agent `a_dyn` executed on a robot and mig
 More information of the general structure of RAPP system can be found in [here...](https://github.com/rapp-project/rapp-robot-nao/wiki/General-structure-of-RAPP-system)
 
 # 2. Preparation of hardware for RAPP development
-![](https://github.com/rapp-project/rapp-robot-nao/blob/wiki_images/rapp_files_flow.png)
-Figure 1: Flow of files in RAPP development
+[[https://github.com/rapp-project/rapp-robot-nao/blob/wiki_images/rapp_files_flow.png|width=600px]]
+Figure 1: Files flow in RAPP system development
 
    * [Structure of RAPP project repositories on github](https://github.com/rapp-project/rapp-robot-nao/wiki/Structure-of-RAPP-project-repository-on-github) - short explanation of the most important RAPP- and NAO-related repositories.
 
@@ -78,7 +78,6 @@ The dynamic agent is implemented with the use of API provided by RAPP core devel
    * [Sending hz packages from Virtual Machine to Repository](https://github.com/rapp-project/rapp-robot-nao/wiki/sending-hz-to-repository) - explain methods and scripts for copying hz packages from Virtual Machine to PC-based RAPP repository emulator.
 
    * [Adding new RApp to NAO](https://github.com/rapp-project/rapp-robot-nao/wiki/Adding-new-task-to-NAO-commands) - explains the method of adding new RApp (hz package) to the repository, so it can be recognized, downloaded and executed by Core Agent running on NAO robot.
-
 
 
 
