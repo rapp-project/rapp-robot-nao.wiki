@@ -62,8 +62,8 @@ The RApps (Dynamic Agents) can be downloaded from the RAPP store (`a_rep`) or fr
    * [Sending hz packages from Virtual Machine to Repository](https://github.com/rapp-project/rapp-robot-nao/wiki/sending-hz-to-repository) - explain methods and scripts for copying hz packages from Virtual Machine to PC-based RAPP repository emulator.
 
 ## Running RApps (dynamic agents)
-The following tutorial explains how to activate RApp (execute one of the hz packages uploaded to the repository).
-  * [Running dynamic agents](https://github.com/rapp-project/rapp-robot-nao/wiki/Running-dynamic-agent)
+  * [Running dynamic agents](https://github.com/rapp-project/rapp-robot-nao/wiki/Running-dynamic-agent) - this tutorial explains how to activate RApp (execute one of the hz packages uploaded to the repository).
+
 
 
 # 4. Development of new RApps
