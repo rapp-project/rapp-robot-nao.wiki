@@ -62,6 +62,7 @@ The RApps (Dynamic Agents) can be downloaded from the RAPP store (`a_rep`) or fr
    * [Sending hz packages from Virtual Machine to Repository](https://github.com/rapp-project/rapp-robot-nao/wiki/sending-hz-to-repository) - explain methods and scripts for copying hz packages from Virtual Machine to PC-based RAPP repository emulator.
 
 ## Running RApps (dynamic agents)
+The following tutorial explains how to activate RApp (execute one of the hz packages uploaded to the repository).
   * [Running dynamic agents](https://github.com/rapp-project/rapp-robot-nao/wiki/Running-dynamic-agent)
 
 
@@ -71,12 +72,11 @@ The dynamic agent is implemented with the use of API provided by RAPP core devel
    * [Rapp API functions](https://github.com/rapp-project/rapp-robot-nao/wiki/Rapp-API-functions) - list of functions constituting the RAPP API.
    * [Implementation of exemplary dynamic agent](https://github.com/rapp-project/rapp-robot-nao/wiki/Implementation-of-dynamic-agent) - a tutorial explaining how to implement your own dynamic agent
 
-   * [Creation of hz packages on Virtual Machine](https://github.com/rapp-project/rapp-robot-nao/wiki/Creating-the-hz-package)
+   * [Creation of hz packages on Virtual Machine](https://github.com/rapp-project/rapp-robot-nao/wiki/Creation-of-hz-packages) - explains how to pack the binaries of dynamic agents into hz files.
 
-   * [Sending hz packages from Virtual Machine to Repository](https://github.com/rapp-project/rapp-robot-nao/wiki/sending-hz-to-repository)
+   * [Sending hz packages from Virtual Machine to Repository](https://github.com/rapp-project/rapp-robot-nao/wiki/sending-hz-to-repository) - explain methods and scripts for copying hz packages from Virtual Machine to PC-based RAPP repository emulator.
 
-   * [Adding new RApp to NAO](https://github.com/rapp-project/rapp-robot-nao/wiki/Adding-new-task-to-NAO-commands) - 
-If dynamic agent was written then it should be compiled and archived as a hz package in repository. 
+   * [Adding new RApp to NAO](https://github.com/rapp-project/rapp-robot-nao/wiki/Adding-new-task-to-NAO-commands) - explains the method of adding new RApp (hz package) to the repository, so it can be recognized, downloaded and executed by Core Agent running on NAO robot.
 
 
 
