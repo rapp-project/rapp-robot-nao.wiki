@@ -11,7 +11,15 @@ More information of the general structure of RAPP system can be found in [here..
 
 # 2. Preparation of hardware for RAPP development
 [[https://github.com/rapp-project/rapp-robot-nao/blob/wiki_images/rapp_files_flow.png|width=700px]]
-Figure 1: Files flow in RAPP system development
+Figure 2: Files flow in RAPP system development
+
+To prepare hardware for RAPP development virtual machine requires source code for ROS. It is downloaded to ```ws_ros/src folder```. Additionally it is required to download ROS dependent software packages to ```ws_ros_additional_packages/src``` folder and ROS independent software packages (such as hop, bigloo, etc.) to ```ws_ros_additional_packages/programs``` folder.
+
+
+
+Square lines with arrows on Figure 2 represent installation process in each of workspaces. Libraries and ROS packages are installed in workspace's ```install_isolated``` folders.
+
+Each ```install_isolated``` folder from a given virtual machine workspace is copied to Nao corresponding workspace.
 
    * [Structure of RAPP project repositories on github](https://github.com/rapp-project/rapp-robot-nao/wiki/Structure-of-RAPP-project-repositories-on-github) - short explanation of the most important RAPP- and NAO-related repositories.
 
