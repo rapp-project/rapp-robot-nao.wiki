@@ -3,7 +3,7 @@
 ```
 /PATH_TO_HOP/hop -p 9999
 ```
-   * Test if server is working, <a href="http://localhost:9999/hop">test</a>
+   * Test if server is working, press <a href="http://localhost:9999/hop">here</a> to test it!
 
 ## Create account
    * Follow the instructions given by <a href="http://localhost:9999/hop">a hop server</a> 
