@@ -13,7 +13,7 @@ More information of the general structure of RAPP system can be found in [here..
 [[https://github.com/rapp-project/rapp-robot-nao/blob/wiki_images/rapp_files_flow.png|width=700px]]
 Figure 2: Files flow in RAPP system development
 
-To prepare hardware for RAPP development virtual machine requires source code for ROS. It is downloaded to ```ws_ros/src folder```. Additionally it is required to download ROS dependent software packages to ```ws_ros_additional_packages/src``` folder and ROS independent software packages (such as hop, bigloo, etc.) to ```ws_ros_additional_packages/programs``` folder.
+Preparation of hardware for RAPP development requires on virtual machine download of source code for ROS. It is downloaded to ```ws_ros/src folder```. Additionally it is required to download ROS dependent software packages to ```ws_ros_additional_packages/src``` folder and ROS independent software packages (such as hop, bigloo, etc.) to ```ws_ros_additional_packages/programs``` folder.
 
 
 
@@ -86,6 +86,5 @@ The dynamic agent is implemented with the use of API provided by RAPP core devel
    * [Sending hz packages from Virtual Machine to Repository](https://github.com/rapp-project/rapp-robot-nao/wiki/sending-hz-to-repository) - explain methods and scripts for copying hz packages from Virtual Machine to PC-based RAPP repository emulator.
 
    * [Adding new RApp to NAO](https://github.com/rapp-project/rapp-robot-nao/wiki/Adding-new-task-to-NAO-commands) - explains the method of adding new RApp (hz package) to the repository, so it can be recognized, downloaded and executed by Core Agent running on NAO robot.
-
 
 
