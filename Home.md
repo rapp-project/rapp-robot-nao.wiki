@@ -12,7 +12,7 @@ More information of the general structure of RAPP system can be found in [here..
 # 2. Preparation of hardware for RAPP development
 Tutaj wstawić rysunek z chmurą/github, VM i robotem NAO oraz walnąć trzy słowa komentarza co oznaczają strzałki.
 
-   * [Structure of RAPP project repositories on github](https://github.com/rapp-project/rapp-robot-nao/wiki/Structure-of-RAPP-project-repository-on-github)
+   * [Structure of RAPP project repositories on github](https://github.com/rapp-project/rapp-robot-nao/wiki/Structure-of-RAPP-project-repository-on-github) - short explanation of the most important RAPP- and NAO-related repositories.
 
 ## Preparation of virtual machine
 _Required system on virtual machine: Gentoo (the same as on Nao robot!)_
@@ -21,41 +21,42 @@ The virtual machine is required for development, compilation and installation of
 For this reason it depends on many different libraries and tools that must be installed beforehand.
 The following tutorials explain how to prepare your own virtual machine.
 
-   * [Structure of virtual machine](https://github.com/rapp-project/rapp-robot-nao/wiki/Structure-of-virtual-machine) - describes the general structure  of directories and dependencies of Virtual Maching
+   * [Structure of virtual machine](https://github.com/rapp-project/rapp-robot-nao/wiki/Structure-of-virtual-machine) - describes the general structure  of directories and dependencies of Virtual Machine
 
-   * [Installation of virtual machine](https://github.com/rapp-project/rapp-robot-nao/wiki/Installation-of-virtual-machine) - contains instructions regarding installation of Oracle VM Virtual Box along with image of OpenNAO Virtual Machine
+   * [Installation of virtual machine](https://github.com/rapp-project/rapp-robot-nao/wiki/Installation-of-virtual-machine) - contains instructions regarding installation of Oracle VM Virtual Box along with image of OpenNAO Virtual Machine.
 
-   * [Installation of necessary packages](https://github.com/rapp-project/rapp-robot-nao/wiki/Installation-of-necessary-packages) - explains how to download, compile and install required ROS packages and libraries
+   * [Installation of necessary packages](https://github.com/rapp-project/rapp-robot-nao/wiki/Installation-of-necessary-packages) - explains how to download, compile and install required ROS packages and libraries.
 
 ## Preparation of NAO robot
 _Required system on Nao robot: Aldebaran RT (based on Gentoo)_
 
 After preparation of the OpenNAO Virtual Machine you must perform analogous operations of the NAO robot itself. The following tutorials explain how to do it.
 
-   * [Structure of directories on Nao robot] (https://github.com/rapp-project/rapp-robot-nao/wiki/Structure-of-directories-on-Nao-robot)
+   * [Structure of directories on Nao robot] (https://github.com/rapp-project/rapp-robot-nao/wiki/Structure-of-directories-on-Nao-robot) - description of the most important directories on NAO robot.
 
-   * [Configuration and copying libraries on NAO robot](https://github.com/rapp-project/rapp-robot-nao/wiki/Configuration-and-copying-libraries-on-NAO-robot)
+   * [Configuration and copying libraries on NAO robot](https://github.com/rapp-project/rapp-robot-nao/wiki/Configuration-and-copying-libraries-on-NAO-robot) - contains list of the libraries that must be installed on NAO and explains how to configure and install them.
 
 # 3. Running of the RAPP system
 As the RAPP system is a multi-agent distributed system, it is required to start its subsystems/agents in a proper order. Please follow the tutorials below in order to compile, upload and run Core, prepare your PC to work as a local RApp rapository and, finally, how to execute dynamic agent (RApps).
 
 ## Preparation of core agent
-   * [Download and compilation of core agent on Virtual Machine](https://github.com/rapp-project/rapp-robot-nao/wiki/Download-and-compilation-of-core-agent)
+   * [Download and compilation of core agent on Virtual Machine](https://github.com/rapp-project/rapp-robot-nao/wiki/Download-and-compilation-of-core-agent) - explains how to compile the core agent
 
-   * [Upload of core agent from Virtual Machine to NAO](https://github.com/rapp-project/rapp-robot-nao/wiki/Upload-of-core-agent-to-NAO-robot)
+   * [Upload of core agent from Virtual Machine to NAO](https://github.com/rapp-project/rapp-robot-nao/wiki/Upload-of-core-agent-to-NAO-robot) - explains how to upload the core agehnt-related binaries from Virtual Machine to NAO.
 
 ## Running core agent on NAO
-   * [Running ROS and HOP on NAO](https://github.com/rapp-project/rapp-robot-nao/wiki/Running-ROS-and-HOP-on-NAO)
-   * [Running core agent](https://github.com/rapp-project/rapp-robot-nao/wiki/Running-core-agent)
+   * [Running ROS and HOP on NAO](https://github.com/rapp-project/rapp-robot-nao/wiki/Running-ROS-and-HOP-on-NAO) - Describes the method of running required libraries (including most important ROS and HOP) on NAO.
+   * [Running Core Agent](https://github.com/rapp-project/rapp-robot-nao/wiki/Running-core-agent) - explains how to start the Core Agent.
 
-## Preparation of dynamic agents
-   * [Download and compilation of dynamic agents on Virtual Machine](https://github.com/rapp-project/rapp-robot-nao/wiki/Download-and-compilation-of-dynamic-agents)
-   * [Creation of hz packages on Virtual Machine](https://github.com/rapp-project/rapp-robot-nao/wiki/Creation-of-hz-packages)
+## Preparation of Dynamic Agents
+   * [Download and compilation of Dynamic Agents on Virtual Machine](https://github.com/rapp-project/rapp-robot-nao/wiki/Download-and-compilation-of-dynamic-agents) - explains how to compile the code of dynamic agents.
+   * [Creation of hz packages on Virtual Machine](https://github.com/rapp-project/rapp-robot-nao/wiki/Creation-of-hz-packages) - explains how to pack the binaries of dynamic agents into hz files.
 
 ## Preparation of PC to work as a Repository
 _Required system: Ubuntu 14.04_
 
-The RApps (Dynamic Agents) can be downloaded from the RAPP store (`a_rep`) or from your own PC emulating the RAPP store. 
+The RApps (Dynamic Agents) can be downloaded from the RAPP store (`a_rep`) or from your own PC emulating the RAPP store. The following tutorials describe how to prepare your PC to work as RAPP repository.
+
    * [Preparation of repository agent on PC](https://github.com/rapp-project/rapp-robot-nao/wiki/Preparation-of-repository-agent)
    * [Running and configuration of repository agent on PC](https://github.com/rapp-project/rapp-robot-nao/wiki/Running-and-configuration-of-repository-agent)
    * [Sending hz packages from Virtual Machine to Repository](https://github.com/rapp-project/rapp-robot-nao/wiki/sending-hz-to-repository)
