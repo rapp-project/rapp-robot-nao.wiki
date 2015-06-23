@@ -3,6 +3,7 @@
 1. [General structure of RAPP system](https://github.com/rapp-project/rapp-robot-nao/wiki/General-structure-of-RAPP-system)
 
 2. Preparation of hardware for RAPP development
+
 [Structure of RAPP project repositories on github](https://github.com/rapp-project/rapp-robot-nao/wiki/Structure-of-RAPP-project-repository-on-github)
 
 Preparation of virtual machine
