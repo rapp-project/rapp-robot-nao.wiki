@@ -8,7 +8,9 @@
 ## Create account
    * Follow the instructions given by <a href="http://localhost:9999/hop">a hop server</a> 
 
-TK: jakie konto? konto hopowe? o co w ogóle chodzi? 
+After generating the HOP configuration file with the Wizard weblet,
+disable access restriction for the anonymous user. Go to the
+'~/.config/hop/' directory and edit the 'wizard.hop' file, so
+it now contains the following expression:
 
-Należy zmienić uprawnienia użytkownika anonymous tak by miał dostęp do wszystkich serwisów.
-``` wyedytować plik wizard.hop -> :services (quote*)```
+```(add-user! "anonymous" :directories (quote *) :services (quote *))```
