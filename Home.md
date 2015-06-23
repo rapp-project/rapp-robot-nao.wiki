@@ -49,7 +49,7 @@ As the RAPP system is a multi-agent distributed system, it is required to start 
 
 ## Preparation of dynamic agents
    * [Download and compilation of dynamic agents on Virtual Machine](https://github.com/rapp-project/rapp-robot-nao/wiki/Download-and-compilation-of-dynamic-agents)
-   * [Creation of hz packages on Virtual Machine](https://github.com/rapp-project/rapp-robot-nao/wiki/Creating-the-hz-package)
+   * [Creation of hz packages on Virtual Machine](https://github.com/rapp-project/rapp-robot-nao/wiki/Creation-of-hz-packages)
 
 ## Preparation of PC to work as a Repository
 _Required system: Ubuntu 14.04_
