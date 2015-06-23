@@ -1,9 +1,3 @@
-Base: [Nao tutorials](https://github.com/rapp-project/rapp-robot-nao/wiki/Nao-Tutorials)
-Prev: [Preparation of core agent](https://github.com/rapp-project/rapp-robot-nao/wiki/Preparation-of-core-agent)
-Next: [Running dynamic agent](https://github.com/rapp-project/rapp-robot-nao/wiki/Running-dynamic-agent)
-
-# Running core agent
-
 ## Running rapp_core_agent
 Call nao_launch_core_agent script to launch core agent on Nao robot. It also launches rosbridge node.
 
