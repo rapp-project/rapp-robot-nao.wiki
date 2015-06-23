@@ -1,0 +1,1 @@
+This tutorial explain methods and scripts for copying hz packages from Virtual Machine to PC-based RAPP repository emulator. ;)
