@@ -57,8 +57,8 @@ _Required system: Ubuntu 14.04_
 
 The RApps (Dynamic Agents) can be downloaded from the RAPP store (`a_rep`) or from your own PC emulating the RAPP store. The following tutorials describe how to prepare your PC to work as RAPP repository.
 
-   * [Preparation of repository agent on PC](https://github.com/rapp-project/rapp-robot-nao/wiki/Preparation-of-repository-agent)
-   * [Running and configuration of repository agent on PC](https://github.com/rapp-project/rapp-robot-nao/wiki/Running-and-configuration-of-repository-agent)
+   * [Installation of required libraries on PC](https://github.com/rapp-project/rapp-robot-nao/wiki/Installation-of-required-libraries) - describes the required libraries along with the procedure of their installation.
+   * [Running and configuration of repository agent on PC](https://github.com/rapp-project/rapp-robot-nao/wiki/Running-and-configuration-of-repository-agent) - 
    * [Sending hz packages from Virtual Machine to Repository](https://github.com/rapp-project/rapp-robot-nao/wiki/sending-hz-to-repository)
 
 ## Running RApps (dynamic agents)
