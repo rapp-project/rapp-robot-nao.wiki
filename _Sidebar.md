@@ -15,7 +15,7 @@ Preparation of virtual machine
 Preparation of NAO robot
 
    * [Structure of directories on Nao robot] (https://github.com/rapp-project/rapp-robot-nao/wiki/Structure-of-directories-on-Nao-robot)
-   * [Configuration and copying libraries on NAO robot](https://github.com/rapp-project/rapp-robot-nao/wiki/Configuration-and-copying-libraries-on-NAO-robot)
+   * [Configuration and copying of libraries to NAO robot](https://github.com/rapp-project/rapp-robot-nao/wiki/Configuration-and-copying-of-libraries-to-NAO-robot)
 
 ##3. Running the RAPP system
 
