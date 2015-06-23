@@ -41,7 +41,7 @@ Preparation of PC to work as a Repository
    * [Sending hz packages from Virtual Machine to Repository](https://github.com/rapp-project/rapp-robot-nao/wiki/sending-hz-to-repository)
 
 Running RApps (dynamic agents)
-  * [Running dynamic agents](https://github.com/rapp-project/rapp-robot-nao/wiki/Running-dynamic-agent)
+  * [Running dynamic agents](https://github.com/rapp-project/rapp-robot-nao/wiki/Running-dynamic-agents)
 
 
 ##4. Development of new RApps
