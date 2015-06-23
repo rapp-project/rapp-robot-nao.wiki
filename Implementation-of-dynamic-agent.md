@@ -1,9 +1,3 @@
-Base: [Nao tutorials](https://github.com/rapp-project/rapp-robot-nao/wiki/Nao-Tutorials)
-Prev: [Structure of RAPP project repository on github](https://github.com/rapp-project/rapp-robot-nao/wiki/Structure-of-RAPP-project-repository-on-github)
-Next: [Rapp API functions](https://github.com/rapp-project/rapp-robot-nao/wiki/Rapp-API-functions)
-
-# Implementation of dynamic agent
-
 ## Dynamic agent dependencies
 Dynamic agent includes the following libraries:
    * <a href="https://robotyka.ia.pw.edu.pl/twiki/bin/view/Robots/RAPPRappApiFunctions">rapp_api</a>/NaoCommunication - library that contains functions (textToSpeech, wordSpotting, captureAudio, sendEmail)
