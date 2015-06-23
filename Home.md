@@ -34,7 +34,7 @@ After preparation of the OpenNAO Virtual Machine you must perform analogous oper
 
    * [Structure of directories on Nao robot] (https://github.com/rapp-project/rapp-robot-nao/wiki/Structure-of-directories-on-Nao-robot) - description of the most important directories on NAO robot.
 
-   * [Configuration and copying libraries on NAO robot](https://github.com/rapp-project/rapp-robot-nao/wiki/Configuration-and-copying-libraries-on-NAO-robot) - contains list of the libraries that must be installed on NAO and explains how to configure and install them.
+   * [Configuration and copying of libraries to NAO robot](https://github.com/rapp-project/rapp-robot-nao/wiki/Configuration-and-copying-of-libraries-to-NAO-robot) - contains list of the libraries that must be installed on NAO and explains how to configure and install them.
 
 # 3. Running the RAPP system
 As the RAPP system is a multi-agent distributed system, it is required to start its subsystems/agents in a proper order. Please follow the tutorials below in order to compile, upload and run Core, prepare your PC to work as a local RApp rapository and, finally, how to execute dynamic agent (RApps).
