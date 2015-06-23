@@ -1,5 +1,3 @@
-# Structure of virtual machine
-Virtual machine
 The  /home/nao directory should contain the following subdirectories:
    * ws_ros - workspace containing ROS (Robot Operating System).
    * ws_ros_additional_packages - workspace containing additional libraries and ROS packages.
