@@ -1,4 +1,3 @@
-# Creation of hz packages
 During RAPP system operation dynamic agents are sent from repository to robots.
 For this reason their binaries should be previousle packed in hz files.
  
