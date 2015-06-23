@@ -5,9 +5,10 @@
 ```
    * Test if server is working, press <a href="http://localhost:9999/hop">here</a> to test it!
 
-## Create account
+## Create hop account
    * Follow the instructions given by <a href="http://localhost:9999/hop">a hop server</a> 
 
+### HOP configuration
 After generating the HOP configuration file with the Wizard weblet,
 disable access restriction for the anonymous user. Go to the
 '~/.config/hop/' directory and edit the 'wizard.hop' file, so
