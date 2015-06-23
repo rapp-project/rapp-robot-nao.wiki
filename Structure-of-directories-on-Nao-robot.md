@@ -3,6 +3,8 @@ The `/home/nao` directory on Nao robot should contain the following basic direct
    * ws_ros_additional_packages
    * ws_rapp_nao
    * ws_rapp_applications_nao
+   * scripts
+   * hz_packages
 
 ### ws_ros
 Workspace with compiled ROS core packages. In <b>~ws_ros/install_isolated</b> you can find compiled ROS core packages.
