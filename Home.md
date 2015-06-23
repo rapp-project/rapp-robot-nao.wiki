@@ -10,7 +10,7 @@ RApps are composed of a single dynamic agent `a_dyn` executed on a robot and mig
 More information of the general structure of RAPP system can be found in [here...](https://github.com/rapp-project/rapp-robot-nao/wiki/General-structure-of-RAPP-system)
 
 # 2. Preparation of hardware for RAPP development
-[[https://github.com/rapp-project/rapp-robot-nao/blob/wiki_images/rapp_files_flow.png|width=700px]]
+[[https://github.com/rapp-project/rapp-robot-nao/blob/wiki_images/rapp_files_flow.png|width=600px]]
 Figure 1: Files flow in RAPP system development
 
    * [Structure of RAPP project repositories on github](https://github.com/rapp-project/rapp-robot-nao/wiki/Structure-of-RAPP-project-repositories-on-github) - short explanation of the most important RAPP- and NAO-related repositories.
