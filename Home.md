@@ -36,7 +36,7 @@ After preparation of the OpenNAO Virtual Machine you must perform analogous oper
 
    * [Configuration and copying libraries on NAO robot](https://github.com/rapp-project/rapp-robot-nao/wiki/Configuration-and-copying-libraries-on-NAO-robot) - contains list of the libraries that must be installed on NAO and explains how to configure and install them.
 
-# 3. Running of the RAPP system
+# 3. Running the RAPP system
 As the RAPP system is a multi-agent distributed system, it is required to start its subsystems/agents in a proper order. Please follow the tutorials below in order to compile, upload and run Core, prepare your PC to work as a local RApp rapository and, finally, how to execute dynamic agent (RApps).
 
 ## Preparation of core agent
@@ -70,7 +70,7 @@ The RApps (Dynamic Agents) can be downloaded from the RAPP store (`a_rep`) or fr
 The dynamic agent is implemented with the use of API provided by RAPP core developers.
 
    * [Rapp API functions](https://github.com/rapp-project/rapp-robot-nao/wiki/Rapp-API-functions) - list of functions constituting the RAPP API.
-   * [Implementation of exemplary dynamic agent](https://github.com/rapp-project/rapp-robot-nao/wiki/Implementation-of-dynamic-agent) - a tutorial explaining how to implement your own dynamic agent
+   * [Implementation of exemplary dynamic agent](https://github.com/rapp-project/rapp-robot-nao/wiki/Implementation-of-dynamic-agent) - a tutorial explaining how to implement your own dynamic agent.
 
    * [Creation of hz packages on Virtual Machine](https://github.com/rapp-project/rapp-robot-nao/wiki/Creation-of-hz-packages) - explains how to pack the binaries of dynamic agents into hz files.
 
