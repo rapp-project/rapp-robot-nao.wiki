@@ -7,7 +7,6 @@ Rapp API functions are functions which can be used for implementation of dynamic
    * [DA Status Functions](#da-status-functions)
 
 -------
--------
 ### Communication Functions
 -------
 #### textToSpeech(std::string text);
