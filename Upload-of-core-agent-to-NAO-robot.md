@@ -1,1 +1,1 @@
-Proszę wypełnić to pole;)
+This tutorial explains how to upload the core agent-related binaries from Virtual Machine to NAO. ;)
