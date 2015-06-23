@@ -1,8 +1,8 @@
 [Home](https://github.com/rapp-project/rapp-robot-nao/wiki)
 
-1. [General structure of RAPP system](https://github.com/rapp-project/rapp-robot-nao/wiki/General-structure-of-RAPP-system)
+#1. [General structure of RAPP system](https://github.com/rapp-project/rapp-robot-nao/wiki/General-structure-of-RAPP-system)
 
-2. Preparation of hardware for RAPP development
+#2. Preparation of hardware for RAPP development
 
 [Structure of RAPP project repositories on github](https://github.com/rapp-project/rapp-robot-nao/wiki/Structure-of-RAPP-project-repository-on-github)
 
@@ -17,7 +17,7 @@ Preparation of NAO robot
    * [Structure of directories on Nao robot] (https://github.com/rapp-project/rapp-robot-nao/wiki/Structure-of-directories-on-Nao-robot)
    * [Configuration and copying libraries on NAO robot](https://github.com/rapp-project/rapp-robot-nao/wiki/Configuration-and-copying-libraries-on-NAO-robot)
 
-3. Running the RAPP system
+#3. Running the RAPP system
 
 Preparation of core agent
 
@@ -44,7 +44,7 @@ Running RApps (dynamic agents)
   * [Running dynamic agents](https://github.com/rapp-project/rapp-robot-nao/wiki/Running-dynamic-agent)
 
 
-4. Development of new RApps
+#4. Development of new RApps
 
    * [Rapp API functions](https://github.com/rapp-project/rapp-robot-nao/wiki/Rapp-API-functions)
    * [Implementation of exemplary dynamic agent](https://github.com/rapp-project/rapp-robot-nao/wiki/Implementation-of-dynamic-agent)
