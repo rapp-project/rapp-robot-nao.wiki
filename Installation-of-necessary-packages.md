@@ -1,5 +1,3 @@
-# Installation of necessary packages
-
 ## Logging into OpenNAO Virtual Machine
 After running the Oracle VM Virtual Box you must activate the OpenNAO Virtual Machine and login on the basic nao account:
 ```
