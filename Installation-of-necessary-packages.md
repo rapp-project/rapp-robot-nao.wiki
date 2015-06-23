@@ -10,7 +10,7 @@ You can use SSH to work on the virtual machine.
 The <a href="https://github.com/rapp-project/rapp-robot-nao/blob/master/scripts/vm_scripts/vm_preparation_to_build_packages.sh">`vm_preparation_to_build_packages`</a> script downloads the actual version of github repositories and prepares the required directory structure. 
 Remember to connect your virtual machine to the internet before you "execute" the following script.
 ```
-vm_preparation_to_build_packages.sh
+sudo vm_preparation_to_build_packages.sh
 ```
 Warning: Please be aware that you will be asked to enter your github login and password in order to clone two rapp repositories: rapp-applications and rapp-robot-nao.
 
