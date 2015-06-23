@@ -55,11 +55,11 @@ As the RAPP system is a multi-agent distributed system, it is required to start 
 ## Preparation of PC to work as a Repository
 _Required system: Ubuntu 14.04_
 
-The RApps (Dynamic Agents) can be downloaded from the RAPP store (`a_rep`) or from your own PC emulating the RAPP store. The following tutorials describe how to prepare your PC to work as RAPP repository.
+The RApps (Dynamic Agents) can be downloaded from the RAPP store (`a_rep`) or from your own PC emulating the RAPP store. In order to emulate the RAPP store you must install the several required libraries, set up the HOP server and copy generater eariler hz packages from virtual machine to the right directory on PC. The following tutorials describe how to prepare your PC to work as RAPP repository.
 
    * [Installation of required libraries on PC](https://github.com/rapp-project/rapp-robot-nao/wiki/Installation-of-required-libraries) - describes the required libraries along with the procedure of their installation.
-   * [Running and configuration of repository agent on PC](https://github.com/rapp-project/rapp-robot-nao/wiki/Running-and-configuration-of-repository-agent) - 
-   * [Sending hz packages from Virtual Machine to Repository](https://github.com/rapp-project/rapp-robot-nao/wiki/sending-hz-to-repository)
+   * [Running and configuration of HOP server on PC](https://github.com/rapp-project/rapp-robot-nao/wiki/Running-and-configuration-of-HOP-server) - explains how to configure the HOP server
+   * [Sending hz packages from Virtual Machine to Repository](https://github.com/rapp-project/rapp-robot-nao/wiki/sending-hz-to-repository) - explain methods and scripts for copying hz packages from Virtual Machine to PC-based RAPP repository emulator.
 
 ## Running RApps (dynamic agents)
   * [Running dynamic agents](https://github.com/rapp-project/rapp-robot-nao/wiki/Running-dynamic-agent)
