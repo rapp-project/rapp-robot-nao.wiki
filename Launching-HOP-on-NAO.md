@@ -1,9 +1,3 @@
-Base: [Nao tutorials](https://github.com/rapp-project/rapp-robot-nao/wiki/Nao-Tutorials)
-Prev: [Configuration and copying libraries on NAO robot](https://github.com/rapp-project/rapp-robot-nao/wiki/Configuration-and-copying-libraries-on-NAO-robot)
-Next: [Preparation of core agent](https://github.com/rapp-project/rapp-robot-nao/wiki/Preparation-of-core-agent)
-
-# Launching Hop server
-   
 ## Edit store_interaction.js file
 The store_interaction.js file should be in /home/nao/ws_rapp_applications_nao/rapp-applications/nao/hz_packages folder.
 
