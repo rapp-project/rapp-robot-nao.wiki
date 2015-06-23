@@ -1,13 +1,10 @@
-Base: [Nao tutorials](https://github.com/rapp-project/rapp-robot-nao/wiki/Nao-Tutorials)
-Prev: [Download and compilation of dynamic and core agent](https://github.com/rapp-project/rapp-robot-nao/wiki/Download-and-compilation-of-dynamic-and-core-agent)
-Next: [Folder structure of Nao robot] (https://github.com/rapp-project/rapp-robot-nao/wiki/Folder-structure-of-Nao-robot)
-
-# Creating the hz package
-If you have done a previous [tutorial](https://github.com/rapp-project/rapp-robot-nao/wiki/Download-and-compilation-of-dynamic-and-core-agent) then your dynamic agent package was downloaded and built. The file structure is in the correct order. Now you are ready to generate automatically - RApps - Rapp Applications.
+# Creation of hz packages
+During RAPP system operation dynamic agents are sent from repository to robots.
+For this reason their binaries should be previousle packed in hz files.
  
-## Generating Rapp Application from vm
-Invoke script that will generate hz package:
-   * usage: <b>bash ~/scripts/rapp_create_hz.sh PACKAGE_NAME FLAG</b>
+## Generation of Rapp Application on Virtual Machine
+Invoke script that generates hz package:
+   * usage: <b>rapp_create_hz.sh PACKAGE_NAME FLAG</b>
       * PACKAGE_NAME  - package name
       * FLAG
          * 0 - to generate hz without building ws_rapp_applications_nao workspace
