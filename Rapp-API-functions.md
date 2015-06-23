@@ -1,9 +1,3 @@
-Base: [Nao tutorials](https://github.com/rapp-project/rapp-robot-nao/wiki/Nao-Tutorials)
-Prev: [Implementation of dynamic agent](https://github.com/rapp-project/rapp-robot-nao/wiki/Implementation-of-dynamic-agent)
-Next: [Adding new task to NAO commands](https://github.com/rapp-project/rapp-robot-nao/wiki/Adding-new-task-to-NAO-commands)
-
-
-# Rapp API functions
 Rapp API functions are functions which can be used for implementation of dynamic agent. They deliver core agent services.
 
 ## List of RAPP API functions
