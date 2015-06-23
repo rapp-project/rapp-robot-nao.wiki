@@ -17,6 +17,7 @@ Restart your virtual machine. Script ```vm_preparation_to_build_packages.sh``` h
 ```
 exit
 ```
+Log in typing ```nao``` as login and ```nao``` as password. Your PATH variable was set properly and now virtual machine scripts are visible.
 
 Warning: Please be aware that you will be asked to enter your github login and password in order to clone two rapp repositories: rapp-applications and rapp-robot-nao.
 
