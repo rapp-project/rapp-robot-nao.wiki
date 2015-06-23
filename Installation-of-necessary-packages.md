@@ -13,7 +13,7 @@ Remember to connect your virtual machine to the internet before you "execute" th
 sudo bash vm_preparation_to_build_packages.sh
 ```
 
-Restart your virtual machine:
+Restart your virtual machine. Script ```vm_preparation_to_build_packages.sh``` has changed some local variables. They will be set, if you log in again to the virtual machine.
 ```
 exit
 ```
@@ -48,6 +48,5 @@ vm_compile_additional_packages.sh
 
 The script installs all required packages and dependencies into /home/nao/ws_ros_additional_packages/install_isolated/.
 Additionally, if ROS was not compiled previously the script also compiles the ROS core.
-
 
 
