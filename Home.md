@@ -45,7 +45,7 @@ As the RAPP system is a multi-agent distributed system, it is required to start 
    * [Upload of core agent from Virtual Machine to NAO](https://github.com/rapp-project/rapp-robot-nao/wiki/Upload-of-core-agent-to-NAO-robot) - explains how to upload the core agent-related binaries from Virtual Machine to NAO.
 
 ## Running core agent on NAO
-   * [Running ROS and HOP on NAO](https://github.com/rapp-project/rapp-robot-nao/wiki/Running-ROS-and-HOP-on-NAO) - Describes the method of running required libraries (including most important ROS and HOP) on NAO.
+   * [Launching ROS and HOP on NAO](https://github.com/rapp-project/rapp-robot-nao/wiki/Launching-HOP-on-NAO) - Describes the method of running required libraries (including most important ROS and HOP) on NAO.
    * [Running Core Agent](https://github.com/rapp-project/rapp-robot-nao/wiki/Running-core-agent) - explains how to start the Core Agent.
 
 ## Preparation of Dynamic Agents
