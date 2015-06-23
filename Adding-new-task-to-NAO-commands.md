@@ -1,11 +1,8 @@
-Base: [Nao tutorials](https://github.com/rapp-project/rapp-robot-nao/wiki/Nao-Tutorials)
-Prev: [Rapp API functions](https://github.com/rapp-project/rapp-robot-nao/wiki/Rapp-API-functions)
-
-# Adding new task to NAO commands
 The main task of <a href="https://github.com/rapp-project/rapp-robot-nao/tree/master/rapp_core_agent">rapp_core_agent</a> package is:
-   * control Nao robot
-   * obtain the information from user which application has to be downloaded 
-   * download and install RApps 
+   * control the Nao robot
+   * obtain the information from user which application should be downloaded 
+   * download, install and execute given RApp from repository
+
 
 ## Edit source code to obtain information from user 
 If you want to add a new task to Rapp Store, e.g voicemail then you should modify <a href="https://github.com/rapp-project/rapp-robot-nao/blob/master/rapp_core_agent/src/core_agent.cpp">source code</a>
