@@ -1,34 +1,53 @@
 [Home](https://github.com/rapp-project/rapp-robot-nao/wiki)
 
-[General structure of RAPP system](https://github.com/rapp-project/rapp-robot-nao/wiki/General-structure-of-RAPP-system)
+1. [General structure of RAPP system](https://github.com/rapp-project/rapp-robot-nao/wiki/General-structure-of-RAPP-system)
+
+2. Preparation of hardware for RAPP development
+[Structure of RAPP project repositories on github](https://github.com/rapp-project/rapp-robot-nao/wiki/Structure-of-RAPP-project-repository-on-github)
 
 Preparation of virtual machine
+
    * [Structure of virtual machine](https://github.com/rapp-project/rapp-robot-nao/wiki/Structure-of-virtual-machine)
    * [Installation of virtual machine](https://github.com/rapp-project/rapp-robot-nao/wiki/Installation-of-virtual-machine)
    * [Installation of necessary packages](https://github.com/rapp-project/rapp-robot-nao/wiki/Installation-of-necessary-packages)
 
-Working on virtual machine
-   * [Download and compilation of core agent](https://github.com/rapp-project/rapp-robot-nao/wiki/Download-and-compilation-of-core-agent)
-   * [Download and compilation of dynamic agents](https://github.com/rapp-project/rapp-robot-nao/wiki/Download-and-compilation-of-dynamic-agents)
-   * [Creation of hz packages](https://github.com/rapp-project/rapp-robot-nao/wiki/Creating-the-hz-package)
-
 Preparation of NAO robot
-   * [Folder structure of Nao robot] (https://github.com/rapp-project/rapp-robot-nao/wiki/Folder-structure-of-Nao-robot)
+
+   * [Structure of directories on Nao robot] (https://github.com/rapp-project/rapp-robot-nao/wiki/Structure-of-directories-on-Nao-robot)
    * [Configuration and copying libraries on NAO robot](https://github.com/rapp-project/rapp-robot-nao/wiki/Configuration-and-copying-libraries-on-NAO-robot)
-   * [Launching HOP on NAO](https://github.com/rapp-project/rapp-robot-nao/wiki/Launching-HOP-on-NAO)
-   * [Preparation of core agent](https://github.com/rapp-project/rapp-robot-nao/wiki/Preparation-of-core-agent)
-   * [Running core agent](https://github.com/rapp-project/rapp-robot-nao/wiki/Running-core-agent)
 
-Running dynamic agent
-   * [Running dynamic agent](https://github.com/rapp-project/rapp-robot-nao/wiki/Running-dynamic-agent)
+3. Running the RAPP system
 
-Writting dynamic agent 
-   * [Structure of RAPP project repository on github](https://github.com/rapp-project/rapp-robot-nao/wiki/Structure-of-RAPP-project-repository-on-github)
-   * [Implementation of dynamic agent](https://github.com/rapp-project/rapp-robot-nao/wiki/Implementation-of-dynamic-agent)
+Preparation of core agent
+
+   * [Download and compilation of core agent on Virtual Machine](https://github.com/rapp-project/rapp-robot-nao/wiki/Download-and-compilation-of-core-agent)
+   * [Upload of core agent from Virtual Machine to NAO](https://github.com/rapp-project/rapp-robot-nao/wiki/Upload-of-core-agent-to-NAO-robot)
+
+Running core agent on NAO
+
+   * [Running ROS and HOP on NAO](https://github.com/rapp-project/rapp-robot-nao/wiki/Running-ROS-and-HOP-on-NAO)
+   * [Running Core Agent](https://github.com/rapp-project/rapp-robot-nao/wiki/Running-core-agent)
+
+Preparation of Dynamic Agents
+
+   * [Download and compilation of Dynamic Agents on Virtual Machine](https://github.com/rapp-project/rapp-robot-nao/wiki/Download-and-compilation-of-dynamic-agents)
+   * [Creation of hz packages on Virtual Machine](https://github.com/rapp-project/rapp-robot-nao/wiki/Creation-of-hz-packages)
+
+Preparation of PC to work as a Repository
+
+   * [Installation of required libraries on PC](https://github.com/rapp-project/rapp-robot-nao/wiki/Installation-of-required-libraries)
+   * [Running and configuration of HOP server on PC](https://github.com/rapp-project/rapp-robot-nao/wiki/Running-and-configuration-of-HOP-server)
+   * [Sending hz packages from Virtual Machine to Repository](https://github.com/rapp-project/rapp-robot-nao/wiki/sending-hz-to-repository)
+
+Running RApps (dynamic agents)
+  * [Running dynamic agents](https://github.com/rapp-project/rapp-robot-nao/wiki/Running-dynamic-agent)
+
+
+4. Development of new RApps
+
    * [Rapp API functions](https://github.com/rapp-project/rapp-robot-nao/wiki/Rapp-API-functions)
-   * [Adding new task to NAO commands](https://github.com/rapp-project/rapp-robot-nao/wiki/Adding-new-task-to-NAO-commands)
-
-Preparation of PC to work as a repository:
-   * [Preparation of repository agent](https://github.com/rapp-project/rapp-robot-nao/wiki/Preparation-of-repository-agent)
-   * [Running and configuration of repository agent](https://github.com/rapp-project/rapp-robot-nao/wiki/Running-and-configuration-of-repository-agent)
-
+   * [Implementation of exemplary dynamic agent](https://github.com/rapp-project/rapp-robot-nao/wiki/Implementation-of-dynamic-agent)
+   * [Creation of hz packages on Virtual Machine](https://github.com/rapp-project/rapp-robot-nao/wiki/Creation-of-hz-packages)
+   * [Sending hz packages from Virtual Machine to Repository](https://github.com/rapp-project/rapp-robot-nao/wiki/sending-hz-to-repository)
+   * [Adding new RApp to NAO](https://github.com/rapp-project/rapp-robot-nao/wiki/Adding-new-task-to-NAO-commands)
+ 
