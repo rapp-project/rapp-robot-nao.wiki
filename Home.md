@@ -23,7 +23,7 @@ RApps source code is cloned from ```rapp-applications``` github repository to ``
 
 Square lines with arrows on Figure 2 represent installation process in each of workspaces. Libraries and ROS packages are installed in workspace's ```install_isolated``` folders.
 
-Each ```install_isolated``` folder from a given virtual machine workspace is copied to Nao corresponding workspace.
+Each ```install_isolated``` folder from a given virtual machine workspace is copied to the Nao corresponding workspace.
 
    * [Structure of RAPP project repositories on github](https://github.com/rapp-project/rapp-robot-nao/wiki/Structure-of-RAPP-project-repositories-on-github) - short explanation of the most important RAPP- and NAO-related repositories.
 
