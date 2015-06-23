@@ -1,9 +1,3 @@
-Base: [Nao tutorials](https://github.com/rapp-project/rapp-robot-nao/wiki/Nao-Tutorials)
-Prev: [Folder structure of Nao robot] (https://github.com/rapp-project/rapp-robot-nao/wiki/Folder-structure-of-Nao-robot)
-Next: [Launching HOP on NAO](https://github.com/rapp-project/rapp-robot-nao/wiki/Launching-HOP-on-NAO)
-
-# Configuration and copying libraries on NAO robot
-
 ## Preparation on virtual machine
 Run script <b>send_packages_nao.sh</b> to archive workspaces, send them to Nao robot, extract on Nao and prepare the needed file structure:
    * ws_ros
