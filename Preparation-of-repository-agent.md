@@ -19,7 +19,7 @@ make clean
 The HOP framework is used for downloading RApps, communication between dynamic agent and cloud agent and invoking services provided by the repository agent. HOP requires installation of Bigloo.
 
 Follow the instructions:
-   * Get latest version of HOP, <a href="ftp://ftp-sop.inria.fr/indes/rapp/hop/2015-05-07/hop-3.0.0-pre14.tar.gz">download</a>
+   * Get latest version of HOP, e.g. from <a href="ftp://ftp-sop.inria.fr/indes/rapp/hop/2015-05-07/hop-3.0.0-pre14.tar.gz">here</a>
    * Install HOP:
 
 ```
