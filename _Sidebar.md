@@ -4,7 +4,7 @@
 
 ##2. Preparation of hardware for RAPP development
 
-[Structure of RAPP project repositories on github](https://github.com/rapp-project/rapp-robot-nao/wiki/Structure-of-RAPP-project-repository-on-github)
+[Structure of RAPP project repositories on github](https://github.com/rapp-project/rapp-robot-nao/wiki/Structure-of-RAPP-project-repositories-on-github)
 
 Preparation of virtual machine
 
