@@ -1,4 +1,3 @@
-# Preparation of repository agent
 Probably you will need to install <a href="ftp://ftp.gnu.org/gnu/automake/automake-1.9.6.tar.gz">automake</a>.
 
 ## Install Bigloo
