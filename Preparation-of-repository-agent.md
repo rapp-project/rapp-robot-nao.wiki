@@ -4,7 +4,7 @@ Probably you will need to install <a href="ftp://ftp.gnu.org/gnu/automake/automa
 Bigloo is an implementation of the Scheme programming language.
 
 Follow the instructions:
-   * Get latest version of Bigloo, <a href="ftp://ftp-sop.inria.fr/indes/rapp/hop/2015-05-07/bigloo4.2a.tar.gz">download</a>
+   * Get the latest version of Bigloo, e.g. from <a href="ftp://ftp-sop.inria.fr/indes/rapp/hop/2015-05-07/bigloo4.2a.tar.gz">here</a>
    * Install Bigloo:
 
 ```
