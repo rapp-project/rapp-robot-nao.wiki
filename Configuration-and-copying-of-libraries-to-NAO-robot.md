@@ -10,5 +10,5 @@ Script sends all archived files to NAO robot with a given ip address. Files will
 
 ```
 # Invoke on VM
-bash /home/nao/scripts/vm_send_packages_nao.sh <NAO_IP_ADDRESS>
+vm_send_packages_nao.sh <NAO_IP_ADDRESS>
 ```
