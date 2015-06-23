@@ -1,8 +1,8 @@
 ## Preparation on virtual machine
-Run script <b>send_packages_nao.sh</b> to archive workspaces, send them to Nao robot, extract on Nao and prepare the needed file structure:
-   * ws_ros
-   * ws_ros_additional_packages
-   * ws_rapp_nao 
+Run script <b>send_packages_nao.sh</b> to send libraries to Nao robot. Script uses ```rsync``` mechanism. It creates on NAo the following structure:
+   * ws_ros/install_isolated - ROS core installed
+   * ws_ros_additional_packages/install_isolated - ROS dependent/independent packages and labraries installed
+   * scripts - scripts for Nao
 
 Additionally script archive scripts that are needed on Nao robot and data needed e.g for connecting with Rapp Store:
    * nao_scripts - is copied into /home/nao/scripts/ folder
