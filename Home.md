@@ -13,7 +13,7 @@ More information of the general structure of RAPP system can be found in [here..
 [[https://github.com/rapp-project/rapp-robot-nao/blob/wiki_images/rapp_files_flow.png|width=700px]]
 Figure 1: Files flow in RAPP system development
 
-   * [Structure of RAPP project repositories on github](https://github.com/rapp-project/rapp-robot-nao/wiki/Structure-of-RAPP-project-repository-on-github) - short explanation of the most important RAPP- and NAO-related repositories.
+   * [Structure of RAPP project repositories on github](https://github.com/rapp-project/rapp-robot-nao/wiki/Structure-of-RAPP-project-repositories-on-github) - short explanation of the most important RAPP- and NAO-related repositories.
 
 ## Preparation of virtual machine
 _Required system on virtual machine: Gentoo (the same as on Nao robot!)_
@@ -63,7 +63,7 @@ The RApps (Dynamic Agents) can be downloaded from the RAPP store (`a_rep`) or fr
    * [Sending hz packages from Virtual Machine to Repository](https://github.com/rapp-project/rapp-robot-nao/wiki/sending-hz-to-repository) - explain methods and scripts for copying hz packages from Virtual Machine to PC-based RAPP repository emulator.
 
 ## Running RApps (dynamic agents)
-  * [Running dynamic agents](https://github.com/rapp-project/rapp-robot-nao/wiki/Running-dynamic-agent) - this tutorial explains how to activate RApp (execute one of the hz packages uploaded to the repository).
+  * [Running dynamic agents](https://github.com/rapp-project/rapp-robot-nao/wiki/Running-dynamic-agents) - this tutorial explains how to activate RApp (execute one of the hz packages uploaded to the repository).
 
 
 
