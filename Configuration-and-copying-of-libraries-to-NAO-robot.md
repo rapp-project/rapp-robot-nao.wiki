@@ -1,4 +1,4 @@
-## Preparation on virtual machine
+## Send installed ros dependent and independent libraries
 Run script <b>send_packages_nao.sh</b> to send libraries to Nao robot. Script uses ```rsync``` mechanism. It creates on NAo the following structure:
    * ws_ros/install_isolated - ROS core installed
    * ws_ros_additional_packages/install_isolated - ROS dependent/independent packages and labraries installed
