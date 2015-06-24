@@ -207,7 +207,7 @@ struct QRcodeHazardDetection
    * <b>Input</b>:
       * x – velocity along X-axis. Use negative values for backward motion [m/s],
       * y – velocity along Y-axis. Use positive values to go to the left [m/s],
-      * theta – velocity around Z-axis. Use negative values to turn clockwise [rad].
+      * theta – velocity around Z-axis. Use negative values to turn clockwise [rad/s].
 
    * <b>Description</b>: Move to StandInit pose, then move with specified velocity. **This is a non blocking method.**
 
