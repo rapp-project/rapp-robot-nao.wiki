@@ -10,7 +10,7 @@ You can use SSH to work on the virtual machine.
 The <a href="https://github.com/rapp-project/rapp-robot-nao/blob/master/scripts/vm_scripts/vm_preparation_to_build_packages.sh">`vm_preparation_to_build_packages`</a> script downloads the actual version of github repositories and prepares the required directory structure. 
 Remember to connect your virtual machine to the internet before you "execute" the following script.
 ```
-sudo bash vm_preparation_to_build_packages.sh
+bash vm_preparation_to_build_packages.sh
 ```
 
 Restart your virtual machine. Script ```vm_preparation_to_build_packages.sh``` has changed some local variables. They will be set, if you log in again to the virtual machine.
