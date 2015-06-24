@@ -192,18 +192,18 @@ struct QRcodeHazardDetection
 -------
 -------
 ### Navigation Functions
-
+<!--
 -------
-#### MoveTo(float x, float y, float theta);
+#### moveTo(float x, float y, float theta);
    * <b>Input</b>:
       * x - x-element of the end position in reference to the start position [m]
       * y - y-element of the end position in reference to the start position [m]
       * theta - Angle of the end position in reference to the start position [rad]
 
    * <b>Description</b>: Move of an increment value.
-
+-->
 -------
-#### MoveVel(float x, float y, float theta);
+#### moveVel(float x, float y, float theta);
    * <b>Input</b>:
       * x – velocity along X-axis. Use negative values for backward motion [m/s],
       * y – velocity along Y-axis. Use positive values to go to the left [m/s],
@@ -212,7 +212,7 @@ struct QRcodeHazardDetection
    * <b>Description</b>: Start move with specified velocity.
 
 -------
-#### MoveHead(float yaw, float pitch);
+#### moveHead(float yaw, float pitch);
    * <b>Input</b>:
       * yaw - Head end position in yaw direction [rad]
       * pitch -Head end position in pitch direction [rad]
@@ -237,8 +237,93 @@ HeadYaw|HeadPitch Min|HeadPitch Max|HeadYaw|HeadPitch Min|HeadPitch Max
  119.52|-25.73|18.91| 2.086017|-0.449073|0.330041
 
 -------
-#### MoveStop();
+#### moveStop();
    * <b>Description</b>: Stop Nao move.
+
+-------
+#### moveJoint(string joint_name, float joint_angle);
+   * <b>Input</b>:
+      * joint_name - name of **joint**. Names are specified in **removeStiffness** section.<br>
+                     **Example**: LHipRoll, LShoulderRoll, RWristYaw
+      * joint_angle - desired angle [rad]
+      
+   * <b>Description</b>: Move Nao joint to specified angle.
+
+-------
+#### removeStiffness(string joint_name);
+   * <b>Input</b>:
+      * joint_name - name of **joint**, **chain** or whole **Body**. Names are specified below.<br>
+**Example**: LHipRoll, LShoulderRoll, Head(it's a chain of HeadYaw and HeadPitch), RArm, Body
+   * <b>Description</b>: Remove joint, chain of joints or whole body stiffness.
+   * <b>WORNING</b>: **Use method very carefully to prevent robot falling down**.
+
+<dl>
+<table border="1" class="docutils">
+<colgroup>
+<col width="13%" />
+<col width="9%" />
+<col width="18%" />
+<col width="21%" />
+<col width="21%" />
+<col width="18%" />
+</colgroup>
+<thead valign="bottom">
+<tr class="row-odd"><th class="head">Body is ...</th>
+<th class="head" colspan="5">Head + LArm + LLeg + RLeg + RArm</th>
+</tr>
+<tr class="row-even"><th class="head">The chain ...</th>
+<th class="head">Head</th>
+<th class="head">LArm</th>
+<th class="head">LLeg</th>
+<th class="head">RLeg</th>
+<th class="head">RArm</th>
+</tr>
+</thead>
+<tbody valign="top">
+<tr class="row-odd"><td rowspan="6"><p class="first">involves  the</p>
+<p class="last">joints ...</p>
+</td>
+<td>HeadYaw</td>
+<td>LShoulderPitch</td>
+<td>LHipYawPitch<sup>1</sup></td>
+<td>RHipYawPitch<sup>1</sup></td>
+<td>RShoulderPitch</td>
+</tr>
+<tr class="row-even"><td>HeadPitch</td>
+<td>LShoulderRoll</td>
+<td>LHipRoll</td>
+<td>RHipRoll</td>
+<td>RShoulderRoll</td>
+</tr>
+<tr class="row-odd"><td>&nbsp;</td>
+<td>LElbowYaw</td>
+<td>LHipPitch</td>
+<td>RHipPitch</td>
+<td>RElbowYaw</td>
+</tr>
+<tr class="row-even"><td>&nbsp;</td>
+<td>LElbowRoll</td>
+<td>LKneePitch</td>
+<td>RKneePitch</td>
+<td>RElbowRoll</td>
+</tr>
+<tr class="row-odd"><td>&nbsp;</td>
+<td>LWristYaw</td>
+<td>LAnklePitch</td>
+<td>RAnklePitch</td>
+<td>RWristYaw</td>
+</tr>
+<tr class="row-even"><td>&nbsp;</td>
+<td>LHand</td>
+<td>RAnkleRoll</td>
+<td>LAnkleRoll</td>
+<td>RHand</td>
+</tr>
+</tbody>
+</table>
+</dl>
+**IMPORTANT!**<br>
+<sup>**1**</sup> - LHipYawPitch and RHipYawPitch share the same motor so they move simultaneously and symmetrically. In case of conflicting orders, LHipYawPitch always takes the priority.
 
 -------
 -------
