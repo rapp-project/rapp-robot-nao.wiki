@@ -1,6 +1,6 @@
 [Home](https://github.com/rapp-project/rapp-robot-nao/wiki)
 
-##1. [https://github.com/rapp-project/rapp-robot-nao/wiki/General-structure-of-RAPP-system |''General structure of RAPP system'']
+##1. [General structure of RAPP system](https://github.com/rapp-project/rapp-robot-nao/wiki/General-structure-of-RAPP-system)
 
 ##2. Preparation of hardware for RAPP development
 
