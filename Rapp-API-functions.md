@@ -209,7 +209,7 @@ struct QRcodeHazardDetection
       * y – velocity along Y-axis. Use positive values to go to the left [m/s],
       * theta – velocity around Z-axis. Use negative values to turn clockwise [rad].
 
-   * <b>Description</b>: Start move with specified velocity.
+   * <b>Description</b>: Move to StandInit pose, then move with specified velocity. **This is a non blocking method.**
 
 -------
 #### moveHead(float yaw, float pitch);
@@ -217,7 +217,7 @@ struct QRcodeHazardDetection
       * yaw - Head end position in yaw direction [rad]
       * pitch -Head end position in pitch direction [rad]
 
-   * <b>Description</b>: Move Nao head to new position.
+   * <b>Description</b>: Move Nao head to new position. Stiffness of the Head chain is set automatically. **This is a blocking method.**
 
 HeadYaw|HeadPitch Min|HeadPitch Max|HeadYaw|HeadPitch Min|HeadPitch Max
 ---    | ---         | ---         |---    | ---         | ---      
@@ -247,7 +247,7 @@ HeadYaw|HeadPitch Min|HeadPitch Max|HeadYaw|HeadPitch Min|HeadPitch Max
                      **Example**: LHipRoll, LShoulderRoll, RWristYaw
       * joint_angle - desired angle [rad]
       
-   * <b>Description</b>: Move Nao joint to specified angle.
+   * <b>Description</b>: Move Nao joint to specified angle. Stiffness of the joint is set automatically. **This is a blocking method.**
 
 -------
 #### removeStiffness(string joint_name);
@@ -324,6 +324,67 @@ HeadYaw|HeadPitch Min|HeadPitch Max|HeadYaw|HeadPitch Min|HeadPitch Max
 </dl>
 **IMPORTANT!**<br>
 <sup>**1**</sup> - LHipYawPitch and RHipYawPitch share the same motor so they move simultaneously and symmetrically. In case of conflicting orders, LHipYawPitch always takes the priority.
+
+-------
+#### takePredefinedPosture(string posture);
+   * <b>Input</b>:
+      * posture - name of a predefined posture. List of programmed postures can be found below.
+   * <b>Description</b>: Move to a predefined posture. Stiffness of the whole body is set automatically. **This is a blocking method.**
+
+<table border="1" class="docutils">
+<colgroup>
+<col width="33%" />
+<col width="34%" />
+<col width="33%" />
+</colgroup>
+<thead valign="bottom">
+<tr class="row-odd"><th class="head">Stand</th>
+<th class="head">StandInit</th>
+<th class="head">StandZero</th>
+</tr>
+</thead>
+<tbody valign="top">
+<tr class="row-even"><td><img alt="posture_stand" class="img-inline" src="http://doc.aldebaran.com/1-14/_images/posture_stand.png" /></td>
+<td><img alt="posture_standinit" class="img-inline" src="http://doc.aldebaran.com/1-14/_images/posture_standinit.png" /></td>
+<td><img alt="posture_standzero" class="img-inline" src="http://doc.aldebaran.com/1-14/_images/posture_standzero.png" /></td>
+</tr>
+</tbody>
+</table>
+<table border="1" class="docutils">
+<colgroup>
+<col width="33%" />
+<col width="33%" />
+<col width="33%" />
+</colgroup>
+<thead valign="bottom">
+<tr class="row-odd"><th class="head">Crouch</th>
+<th class="head">Sit</th>
+<th class="head">SitRelax</th>
+</tr>
+</thead>
+<tbody valign="top">
+<tr class="row-even"><td><img alt="posture_crouch" class="img-inline" src="http://doc.aldebaran.com/1-14/_images/posture_crouch.png" /></td>
+<td><img alt="posture_sit" class="img-inline" src="http://doc.aldebaran.com/1-14/_images/posture_sit.png" /></td>
+<td><img alt="posture_sitrelax" class="img-inline" src="http://doc.aldebaran.com/1-14/_images/posture_sitrelax.png" /></td>
+</tr>
+</tbody>
+</table>
+<table border="1" class="docutils">
+<colgroup>
+<col width="50%" />
+<col width="50%" />
+</colgroup>
+<thead valign="bottom">
+<tr class="row-odd"><th class="head">LyingBelly</th>
+<th class="head">LyingBack</th>
+</tr>
+</thead>
+<tbody valign="top">
+<tr class="row-even"><td><img alt="posture_lyingbelly" class="img-inline" src="http://doc.aldebaran.com/1-14/_images/posture_lyingbelly.png" /></td>
+<td><img alt="posture_lyingback" class="img-inline" src="http://doc.aldebaran.com/1-14/_images/posture_lyingback.png" /></td>
+</tr>
+</tbody>
+</table>
 
 -------
 -------
