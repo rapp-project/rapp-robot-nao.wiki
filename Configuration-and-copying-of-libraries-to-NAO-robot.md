@@ -5,7 +5,7 @@ Run script <b>send_packages_nao.sh</b> to send libraries to Nao robot. Script us
    * scripts - scripts for Nao
 
 Script sends all archived files to NAO robot with a given ip address. Files will be copied to /home/nao/ folder.
-   * usage: <b>bash send_packages_nao.sh NAO_IP_ADDRESS</b>
+   * usage: <b>bash vm_send_ros_libraries_to_nao.sh NAO_IP_ADDRESS</b>
       * NAO_IP_ADDRESS - ip address of Nao robot
 
 ```
