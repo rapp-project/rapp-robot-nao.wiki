@@ -1,7 +1,7 @@
 ## Update of the current workspace
 Make sure you possess the up-to-date version of ws_rapp_applications_nao workspace:
 ```
-cd /home/nao/ws_rapp_applications/
+cd /home/nao/ws_rapp_applications/rapp-applications
 git pull origin master
 ```
 
