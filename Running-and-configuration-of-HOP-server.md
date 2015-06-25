@@ -1,7 +1,7 @@
 ## Running and testing server
    * Run HOP server:
 ```
-/PATH_TO_HOP/hop -p 9999
+/PATH_TO_SERVER_HOP/hop -v -g -p 9999
 ```
    * Test if server is working, press <a href="http://localhost:9999/hop">here</a> to test it!
 
