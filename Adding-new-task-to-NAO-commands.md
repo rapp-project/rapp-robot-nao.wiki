@@ -14,7 +14,7 @@ cd /home/nao/ws_rapp_nao/install_isolated/share/rapp_core_agent/cfg
 ```
 Edit file ```applications.yaml```. If you want to add hz package e.g: ```test-1.0.0.hz``` associated with a word ```test`` then inside a file append the line:
 ```
-test: test-1.0.0.hz
+test: test-1.0.0.hz,
 ```
 
 Add this before ```exit: exit```. The ```applications.yaml``` should look like the following:
@@ -22,7 +22,7 @@ Add this before ```exit: exit```. The ```applications.yaml``` should look like t
 applications: {
 hello: helloworld-1.0.0.hz,
 email: voicemail-1.0.0.hz,
-test: test-1.0.0.hz
+test: test-1.0.0.hz,
 exit: exit
 }
 ```
