@@ -26,8 +26,8 @@ Preparation of core agent
 
 Running core agent on NAO
 
-   * [Launching ROS and HOP on NAO](https://github.com/rapp-project/rapp-robot-nao/wiki/Launching-HOP-on-NAO)
    * [Running Core Agent](https://github.com/rapp-project/rapp-robot-nao/wiki/Running-core-agent)
+   * [Launching ROS and HOP on NAO](https://github.com/rapp-project/rapp-robot-nao/wiki/Launching-HOP-on-NAO)
 
 Preparation of Dynamic Agents
 
