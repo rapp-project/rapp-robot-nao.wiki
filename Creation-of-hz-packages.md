@@ -11,12 +11,12 @@ Invoke script that generates hz package:
 
 To compile ws_rapp_applications_nao workspace and then generate package (e.g. helloworld-1.0.0.hz from helloworld package) type:
 ```
-bash /home/nao/scripts/rapp_create_hz.sh helloworld 1
+rapp_create_hz.sh helloworld 1
 ```
 
 To generate package (e.g. voicemail-1.0.0.hz from voicemail package) without building again ws_rapp_applications_nao workspace type:
 ```
-bash /home/nao/scripts/rapp_create_hz.sh voicemail 0
+rapp_create_hz.sh voicemail 0
 ```
 
 You will find hz files (RApps) in the following folder:
