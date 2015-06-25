@@ -4,20 +4,24 @@ The main task of <a href="https://github.com/rapp-project/rapp-robot-nao/tree/ma
    * download, install and execute given RApp from repository
 
 
-## Edit source code to obtain information from user 
-If you want to add a new task to Rapp Store, e.g voicemail then you should modify <a href="https://github.com/rapp-project/rapp-robot-nao/blob/master/rapp_core_agent/src/core_agent.cpp">source code</a>
+## Edit config file in rapp_core_agent
+If you want to add a new task to Rapp Store, e.g test then you should modify <a href="https://github.com/rapp-project/rapp-robot-nao/blob/master/rapp_core_agent/cfg/applications.yaml">configuration file</a>. It is a yaml file which contain the list of hz packages associated with a words to be recognizes by NAO robot.
 
-### Add new command to a dictionary
-In a method <b>GetCommand</b> add the new command to a dictionary, e.g voicemail:
+### Add new command to a configuration file
+Being on NAO loged in, go to the rapp_core_agent shared files:
 ```
-std::string dictionary_ [3] ={"rapp", "exit", "voicemail};
+cd /home/nao/ws_rapp_nao/install_isolated/share/rapp_core_agent/cfg
+```
+Edit file ```applications.yaml```. If you want to add hz package e.g: ```test-1.0.0.hz``` associated with a word ```test`` then inside a file append the line:
+```
+test: test-1.0.0.hz
 ```
 
-### Obtain the name of hz package
-Add new else-if statement in the <b>sendRequest</b> method. Set the name of package that will be downloaded from Rapp Store:
+Add this before ```exit: exit```. The ```applications.yaml``` should look like the following:
 ```
-// some code
-else if(name == "voicemail")
-    name = "voicemail-1.0.0.hz";
-// some code
+applications: {
+hello: helloworld-1.0.0.hz,
+email: voicemail-1.0.0.hz,
+test: test-1.0.0.hz```
+exit: exit
 ```
