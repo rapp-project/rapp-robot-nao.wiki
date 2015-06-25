@@ -2,7 +2,7 @@
 ## Update of the current workspace
 Make sure you possess the up-to-date version of ws_rapp_nao workspace:
 ```
-cd /home/nao/ws_rapp_nao/src/rapp_robot_nao
+cd /home/nao/ws_rapp_nao/src/rapp-robot-nao
 git pull origin master
 ```
 ## Compilation of core agent
