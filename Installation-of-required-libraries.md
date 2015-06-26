@@ -2,7 +2,7 @@
 
 -----
 
-The simple repository agent (in fact it is an emulation of RAPP repository) depends on two main libraries: Bigloo and HOP. As they both use automake, you must previously download and install it.
+The simple repository agent (an emulation of RAPP repository) depends on two main libraries: Bigloo and HOP. As they both use automake, you must previously download and install it.
 You can download automake from <a href="ftp://ftp.gnu.org/gnu/automake/automake-1.9.6.tar.gz">here</a>.
 
 ## Install Bigloo
