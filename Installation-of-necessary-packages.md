@@ -1,3 +1,7 @@
+[Home](https://github.com/rapp-project/rapp-robot-nao/wiki) | [Previous](https://github.com/rapp-project/rapp-robot-nao/wiki/Installation-of-virtual-machine) | [Next] (https://github.com/rapp-project/rapp-robot-nao/wiki/Structure-of-directories-on-Nao-robot)
+
+-----
+
 ## Logging into OpenNAO Virtual Machine
 After running the Oracle VM Virtual Box you must activate the OpenNAO Virtual Machine and login on the basic nao account:
 ```
@@ -50,4 +54,5 @@ vm_compile_additional_packages.sh
 The script installs all required packages and dependencies into /home/nao/ws_ros_additional_packages/install_isolated/.
 Additionally, if ROS was not compiled previously the script also compiles the ROS core.
 
-
+-----
+[Home](https://github.com/rapp-project/rapp-robot-nao/wiki) | [Previous](https://github.com/rapp-project/rapp-robot-nao/wiki/Installation-of-virtual-machine) | [Next] (https://github.com/rapp-project/rapp-robot-nao/wiki/Structure-of-directories-on-Nao-robot)
