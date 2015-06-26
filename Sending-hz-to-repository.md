@@ -1,4 +1,4 @@
-[Home](https://github.com/rapp-project/rapp-robot-nao/wiki) | [Previous](https://github.com/rapp-project/rapp-robot-nao/wiki/Running-and-configuration-of-HOP-server) | [Next](https://github.com/rapp-project/rapp-robot-nao/wiki/Running-dynamic-agents)
+[Home](https://github.com/rapp-project/rapp-robot-nao/wiki) | [Previous](https://github.com/rapp-project/rapp-robot-nao/wiki/Running-and-configuration-of-HOP-server) | [Next - Running dynamic agent](https://github.com/rapp-project/rapp-robot-nao/wiki/Running-dynamic-agents) | [Next - Adding new task to NAO commands](https://github.com/rapp-project/rapp-robot-nao/wiki/Adding-new-task-to-NAO-commands)
 
 -----
 
@@ -40,4 +40,4 @@ ls
 ```
 
 -----
-[Home](https://github.com/rapp-project/rapp-robot-nao/wiki) | [Previous](https://github.com/rapp-project/rapp-robot-nao/wiki/Running-and-configuration-of-HOP-server) | [Next](https://github.com/rapp-project/rapp-robot-nao/wiki/Running-dynamic-agents)
+[Home](https://github.com/rapp-project/rapp-robot-nao/wiki) | [Previous](https://github.com/rapp-project/rapp-robot-nao/wiki/Running-and-configuration-of-HOP-server) | [Next - Running dynamic agent](https://github.com/rapp-project/rapp-robot-nao/wiki/Running-dynamic-agents) | [Next - Adding new task to NAO commands](https://github.com/rapp-project/rapp-robot-nao/wiki/Adding-new-task-to-NAO-commands)
