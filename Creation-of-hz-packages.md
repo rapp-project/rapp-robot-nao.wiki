@@ -1,3 +1,7 @@
+[Home](https://github.com/rapp-project/rapp-robot-nao/wiki) | [Previous](https://github.com/rapp-project/rapp-robot-nao/wiki/Download-and-compilation-of-dynamic-agents) | [Next](https://github.com/rapp-project/rapp-robot-nao/wiki/Installation-of-required-libraries)
+
+-----
+
 During RAPP system operation dynamic agents are sent from repository to robots.
 For this reason their binaries should be previousle packed in hz files.
  
@@ -26,3 +30,6 @@ ls
 # You will get:
 # helloworld-1.0.0.hz  voicemail-1.0.0.hz
 ```
+
+-----
+[Home](https://github.com/rapp-project/rapp-robot-nao/wiki) | [Previous](https://github.com/rapp-project/rapp-robot-nao/wiki/Download-and-compilation-of-dynamic-agents) | [Next](https://github.com/rapp-project/rapp-robot-nao/wiki/Installation-of-required-libraries)
