@@ -1,4 +1,6 @@
-[Home](https://github.com/rapp-project/rapp-robot-nao/wiki) [Structure of RAPP project repositories on github](https://github.com/rapp-project/rapp-robot-nao/wiki/Structure-of-RAPP-project-repositories-on-github)
+[Home](https://github.com/rapp-project/rapp-robot-nao/wiki) | [Structure of RAPP project repositories on github](https://github.com/rapp-project/rapp-robot-nao/wiki/Structure-of-RAPP-project-repositories-on-github)
+
+-----
 
 Figure 1 presents the general structure of the RAPP system, consisting of agents residing in the cloud and a robot.
 The cloud part of the system contains a repository agent `a_rep` and a cloud agent `a_cloud`
