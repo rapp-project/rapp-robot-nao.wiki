@@ -1,4 +1,4 @@
-[Home](https://github.com/rapp-project/rapp-robot-nao/wiki) | [Previous](https://github.com/rapp-project/rapp-robot-nao/wiki/Installation-of-necessary-packages) | [CNext](https://github.com/rapp-project/rapp-robot-nao/wiki/Configuration-and-copying-of-libraries-to-NAO-robot)
+[Home](https://github.com/rapp-project/rapp-robot-nao/wiki) | [Previous](https://github.com/rapp-project/rapp-robot-nao/wiki/Installation-of-necessary-packages) | [Next](https://github.com/rapp-project/rapp-robot-nao/wiki/Configuration-and-copying-of-libraries-to-NAO-robot)
 
 -----
 
@@ -25,4 +25,4 @@ Workspace where downloaded hz packages will be extracted. Compiled dynamic agent
 Contain useful scripts.
 
 -----
-[Home](https://github.com/rapp-project/rapp-robot-nao/wiki) | [Previous](https://github.com/rapp-project/rapp-robot-nao/wiki/Installation-of-necessary-packages) | [CNext](https://github.com/rapp-project/rapp-robot-nao/wiki/Configuration-and-copying-of-libraries-to-NAO-robot)
+[Home](https://github.com/rapp-project/rapp-robot-nao/wiki) | [Previous](https://github.com/rapp-project/rapp-robot-nao/wiki/Installation-of-necessary-packages) | [Next](https://github.com/rapp-project/rapp-robot-nao/wiki/Configuration-and-copying-of-libraries-to-NAO-robot)
