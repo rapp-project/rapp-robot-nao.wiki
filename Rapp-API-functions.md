@@ -1,3 +1,7 @@
+[Home](https://github.com/rapp-project/rapp-robot-nao/wiki) | [Previous](https://github.com/rapp-project/rapp-robot-nao/wiki/Running-dynamic-agents) | [Next](https://github.com/rapp-project/rapp-robot-nao/wiki/Implementation-of-dynamic-agent)
+
+-----
+
 Rapp API functions are functions which can be used for implementation of dynamic agent. They deliver core agent services.
 
 ## List of RAPP API functions
@@ -407,3 +411,6 @@ HeadYaw|HeadPitch Min|HeadPitch Max|HeadYaw|HeadPitch Min|HeadPitch Max
 
 #### getCAStatus ()
    * <b>Description</b>: Returns the value of core agent status field called ca_status.
+
+-----
+[Home](https://github.com/rapp-project/rapp-robot-nao/wiki) | [Previous](https://github.com/rapp-project/rapp-robot-nao/wiki/Running-dynamic-agents) | [Next](https://github.com/rapp-project/rapp-robot-nao/wiki/Implementation-of-dynamic-agent)
