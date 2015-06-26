@@ -1,3 +1,7 @@
+[Home](https://github.com/rapp-project/rapp-robot-nao/wiki) | [Previous](https://github.com/rapp-project/rapp-robot-nao/wiki/Installation-of-required-libraries) | [Next](https://github.com/rapp-project/rapp-robot-nao/wiki/sending-hz-to-repository)
+
+-----
+
 ## Running and testing server
    * Run HOP server:
 ```
@@ -15,3 +19,6 @@ disable access restriction for the anonymous user. Go to the
 it now contains the following expression:
 
 ```(add-user! "anonymous" :directories (quote *) :services (quote *))```
+
+-----
+[Home](https://github.com/rapp-project/rapp-robot-nao/wiki) | [Previous](https://github.com/rapp-project/rapp-robot-nao/wiki/Installation-of-required-libraries) | [Next](https://github.com/rapp-project/rapp-robot-nao/wiki/sending-hz-to-repository)
