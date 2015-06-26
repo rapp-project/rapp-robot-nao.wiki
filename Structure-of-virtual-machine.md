@@ -1,3 +1,7 @@
+[Home](https://github.com/rapp-project/rapp-robot-nao/wiki) | [Previous](https://github.com/rapp-project/rapp-robot-nao/wiki/Structure-of-RAPP-project-repositories-on-github) | [Next](https://github.com/rapp-project/rapp-robot-nao/wiki/Installation-of-virtual-machine)
+
+-----
+
 The  /home/nao directory should contain the following subdirectories:
    * ws_ros - workspace containing ROS (Robot Operating System).
    * ws_ros_additional_packages - workspace containing additional libraries and ROS packages.
@@ -39,3 +43,6 @@ Workspace which contains dynamic agent packages. There were copied from ws_rapp_
 
 ### hz_packages
 Folder with hz packages ready to be sent to Rapp Store.
+
+-----
+[Home](https://github.com/rapp-project/rapp-robot-nao/wiki) | [Previous](https://github.com/rapp-project/rapp-robot-nao/wiki/Structure-of-RAPP-project-repositories-on-github) | [Next](https://github.com/rapp-project/rapp-robot-nao/wiki/Installation-of-virtual-machine)
