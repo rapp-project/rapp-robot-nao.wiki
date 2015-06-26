@@ -51,9 +51,3 @@ Running RApps (dynamic agents)
    * [Creation of hz packages on Virtual Machine](https://github.com/rapp-project/rapp-robot-nao/wiki/Creation-of-hz-packages)
    * [Sending hz packages from Virtual Machine to Repository](https://github.com/rapp-project/rapp-robot-nao/wiki/sending-hz-to-repository)
    * [Adding new RApp to NAO](https://github.com/rapp-project/rapp-robot-nao/wiki/Adding-new-task-to-NAO-commands)
- 
-
-<script src="http://code.jquery.com/jquery-1.4.2.min.js"></script>
-<script>
-document.write(5 + 6);
-</script>
