@@ -1,4 +1,4 @@
-[Home](https://github.com/rapp-project/rapp-robot-nao/wiki) | [Structure of RAPP project repositories on github](https://github.com/rapp-project/rapp-robot-nao/wiki/Structure-of-RAPP-project-repositories-on-github)
+[Home](https://github.com/rapp-project/rapp-robot-nao/wiki) | [Next](https://github.com/rapp-project/rapp-robot-nao/wiki/Structure-of-RAPP-project-repositories-on-github)
 
 -----
 
@@ -16,4 +16,4 @@ Figure 1: General structure of RAPP system
 When the computational capabilities of the robot are below requirements, the RAPP platform provides the extra computational power in the form of the necessary services. Simple services can be provided to the dynamic agent `a_dyn` and the core agent `a_core` by the repository agent `a_rep` directly or, if a composition of services is required to carry out the task, a cloud agent `a_cloud` is created. In the case when the cloud agent `a_cloud` is created the RAPP application is composed of two agents. The first one, as in the previous case, is formed as a dynamic agent `a_dyn`, which will perform its actions on the robot, and a second agent called the cloud agent `a_cloud`, which will provide the necessary computational services in the cloud. The dynamic agent `dyn` and the cloud agent `a_cloud` establish a communication link between themselves and from then on both preform the required RApp in conjunction. In this case a four agent structure appears.
 
 -----
-[Home](https://github.com/rapp-project/rapp-robot-nao/wiki) | [Structure of RAPP project repositories on github](https://github.com/rapp-project/rapp-robot-nao/wiki/Structure-of-RAPP-project-repositories-on-github)
+[Home](https://github.com/rapp-project/rapp-robot-nao/wiki) | [Next](https://github.com/rapp-project/rapp-robot-nao/wiki/Structure-of-RAPP-project-repositories-on-github)
