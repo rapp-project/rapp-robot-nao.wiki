@@ -1,3 +1,7 @@
+[Home](https://github.com/rapp-project/rapp-robot-nao/wiki) | [Previous](https://github.com/rapp-project/rapp-robot-nao/wiki/Creation-of-hz-packages) | [Next](https://github.com/rapp-project/rapp-robot-nao/wiki/Running-and-configuration-of-HOP-server)
+
+-----
+
 The simple repository agent (in fact it is an emulation of RAPP repository) depends on two main libraries: Bigloo and HOP. As they both use automake, you must previously download and install it.
 You can download automake from <a href="ftp://ftp.gnu.org/gnu/automake/automake-1.9.6.tar.gz">here</a>.
 
@@ -29,3 +33,6 @@ make
 sudo make install
 make clean 
 ```
+
+-----
+[Home](https://github.com/rapp-project/rapp-robot-nao/wiki) | [Previous](https://github.com/rapp-project/rapp-robot-nao/wiki/Creation-of-hz-packages) | [Next](https://github.com/rapp-project/rapp-robot-nao/wiki/Running-and-configuration-of-HOP-server)
