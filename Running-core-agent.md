@@ -1,3 +1,7 @@
+[Home](https://github.com/rapp-project/rapp-robot-nao/wiki) | [Previous](https://github.com/rapp-project/rapp-robot-nao/wiki/Upload-of-core-agent-to-NAO-robot) | [Next](https://github.com/rapp-project/rapp-robot-nao/wiki/Launching-HOP-on-NAO)
+
+-----
+
 ## Running rapp_core_agent
 Call nao_launch_core_agent script to launch core agent on Nao robot. It also launches rosbridge node.
 
