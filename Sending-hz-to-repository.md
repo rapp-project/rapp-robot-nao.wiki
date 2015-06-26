@@ -1,3 +1,7 @@
+[Home](https://github.com/rapp-project/rapp-robot-nao/wiki) | [Previous](https://github.com/rapp-project/rapp-robot-nao/wiki/Running-and-configuration-of-HOP-server) | [Next](https://github.com/rapp-project/rapp-robot-nao/wiki/Running-dynamic-agents)
+
+-----
+
 ## Copy hz package to Rapp Store
 Now you are ready to copy generated hz package to Rapp Store, e.g helloworld-1.0.0.hz:
 ```
@@ -34,3 +38,6 @@ ls
 # You will get:
 # voicemail-1.0.0.hz
 ```
+
+-----
+[Home](https://github.com/rapp-project/rapp-robot-nao/wiki) | [Previous](https://github.com/rapp-project/rapp-robot-nao/wiki/Running-and-configuration-of-HOP-server) | [Next](https://github.com/rapp-project/rapp-robot-nao/wiki/Running-dynamic-agents)
