@@ -1,3 +1,6 @@
+[Home](https://github.com/rapp-project/rapp-robot-nao/wiki) | [Previous](https://github.com/rapp-project/rapp-robot-nao/wiki/General-structure-of-RAPP-system) | [Next](https://github.com/rapp-project/rapp-robot-nao/wiki/Structure-of-virtual-machine)
+-----
+
 ## [rapp-robot-nao](https://github.com/rapp-project/rapp-robot-nao/tree/master)
 
    * rapp_api - packge that encapsulates rapp_ros_naoqi_wrappings services into functions. Creates libraries containing RAPP functions.
@@ -13,3 +16,6 @@
       * store_interaction.js - file needed by Nao robot to connect with the Rapp store
    * scripts - scripts needed to generate hz packages
    * src - dynamic agent packages
+
+-----
+[Home](https://github.com/rapp-project/rapp-robot-nao/wiki) | [Previous](https://github.com/rapp-project/rapp-robot-nao/wiki/General-structure-of-RAPP-system) | [Next](https://github.com/rapp-project/rapp-robot-nao/wiki/Structure-of-virtual-machine)
