@@ -1,4 +1,3 @@
------
 [Home](https://github.com/rapp-project/rapp-robot-nao/wiki) | [Previous](https://github.com/rapp-project/rapp-robot-nao/wiki/sending-hz-to-repository)
 
 -----
