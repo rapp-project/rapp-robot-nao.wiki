@@ -1,3 +1,7 @@
+[Home](https://github.com/rapp-project/rapp-robot-nao/wiki) | [Previous](https://github.com/rapp-project/rapp-robot-nao/wiki/Rapp-API-functions) | [Next](https://github.com/rapp-project/rapp-robot-nao/wiki/Creation-of-hz-packages)
+
+-----
+
 ## Dynamic agent dependencies
 Dynamic agent includes the following libraries:
    * <a href="https://robotyka.ia.pw.edu.pl/twiki/bin/view/Robots/RAPPRappApiFunctions">rapp_api</a>/NaoCommunication - library that contains functions (textToSpeech, wordSpotting, captureAudio, sendEmail)
@@ -199,3 +203,6 @@ main(int argc, char **argv)
 	return 0;
 }
 ```
+
+-----
+[Home](https://github.com/rapp-project/rapp-robot-nao/wiki) | [Previous](https://github.com/rapp-project/rapp-robot-nao/wiki/Rapp-API-functions) | [Next](https://github.com/rapp-project/rapp-robot-nao/wiki/Creation-of-hz-packages)
