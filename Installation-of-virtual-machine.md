@@ -1,3 +1,7 @@
+[Home](https://github.com/rapp-project/rapp-robot-nao/wiki) | [Previous](https://github.com/rapp-project/rapp-robot-nao/wiki/Structure-of-virtual-machine) | [Next](https://github.com/rapp-project/rapp-robot-nao/wiki/Installation-of-necessary-packages)
+
+-----
+
 Before you start working on RAPP system you need to download Oracle VM Virtual Box and then download virtual machine opennao-vm-2.1.0.19. It will be used to compile packages for NAO robot. 
 
 ## Download Oracle VM Virtual Box
@@ -17,3 +21,6 @@ The image files is stored in ova file. To import it please open the Oracle VM Vi
 
 
 File -> Import Appliance -> Choose downloaded file -> Next -> Import
+
+-----
+[Home](https://github.com/rapp-project/rapp-robot-nao/wiki) | [Previous](https://github.com/rapp-project/rapp-robot-nao/wiki/Structure-of-virtual-machine) | [Next](https://github.com/rapp-project/rapp-robot-nao/wiki/Installation-of-necessary-packages)
