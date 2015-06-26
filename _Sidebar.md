@@ -55,5 +55,5 @@ Running RApps (dynamic agents)
 
 <script src="http://code.jquery.com/jquery-1.4.2.min.js"></script>
 <script>
-...do stuff...
+document.write(5 + 6);
 </script>
