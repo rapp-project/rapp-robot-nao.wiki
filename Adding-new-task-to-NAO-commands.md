@@ -1,7 +1,5 @@
 -----
-
 [Home](https://github.com/rapp-project/rapp-robot-nao/wiki) | [Previous](https://github.com/rapp-project/rapp-robot-nao/wiki/sending-hz-to-repository)
-
 -----
 
 The main task of <a href="https://github.com/rapp-project/rapp-robot-nao/tree/master/rapp_core_agent">rapp_core_agent</a> package is:
