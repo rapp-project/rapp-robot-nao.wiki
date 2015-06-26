@@ -1,3 +1,8 @@
+[Home](https://github.com/rapp-project/rapp-robot-nao/wiki) | [Previous](https://github.com/rapp-project/rapp-robot-nao/wiki/Running-core-agent)
+ | [Next](https://github.com/rapp-project/rapp-robot-nao/wiki/Download-and-compilation-of-dynamic-agents)
+
+-----
+
 ## Edit store_interaction.js file
 The store_interaction.js file should be in /home/nao/ws_rapp_applications_nao/nao/hz_packages folder.
 
@@ -24,3 +29,7 @@ bash /home/nao/scripts/nao_scripts/nao_launch_hop_client.sh
 ## Configure hop
 If you haven't already configured hop server on Nao then open on your computer a web page:
 ```<NAO_IP_ADDRESS>:8080/hop``` and follow the instructions given by a hop server.
+
+-----
+[Home](https://github.com/rapp-project/rapp-robot-nao/wiki) | [Previous](https://github.com/rapp-project/rapp-robot-nao/wiki/Running-core-agent)
+ | [Next](https://github.com/rapp-project/rapp-robot-nao/wiki/Download-and-compilation-of-dynamic-agents)
