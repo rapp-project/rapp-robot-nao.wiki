@@ -14,7 +14,7 @@ RAPPStoreURL is a path to a hz packages stored in RAPP Store. Edit file store_in
       * RAPPStoreURL = "http://192.168.0.117:9999/home/max/rapp/hz_packages/hz/"
 
 Note: If RAPP store is not available you can configure your own PC to emulate RAPP store. 
-In order to do it please follow the (adequate tutorials)[https://github.com/rapp-project/rapp-robot-nao/wiki/Installation-of-required-libraries].
+In order to do it please follow the [adequate tutorials](https://github.com/rapp-project/rapp-robot-nao/wiki/Installation-of-required-libraries).
 
 ## Run hop server
 Clean weblets and hz/download folders in /home/nao/.config/hop folder:
