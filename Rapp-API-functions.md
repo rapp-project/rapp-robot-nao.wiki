@@ -24,7 +24,7 @@ Rapp API functions are functions which can be used for implementation of dynamic
 #### textToSpeech(std::string text, std::string language);
    * <b>Input</b>: string: text, string: language
 
-   * <b>Output</b>: success on speak request
+   * <b>Output</b>: Success on speak request.
 
    * <b>Description</b>: Given a text message with language flag, the robot says the specified string of characters while using speakers. Uses the given language.
 
@@ -37,8 +37,13 @@ Rapp API functions are functions which can be used for implementation of dynamic
       * double balance - Stereo panorama requested (-1.0 : left / 1.0 : right / 0.0 : center)
       * bool play_in_loop - true -- play file in loop; false -- play once from given position
 
-   * <b>Output</b>: success on play audio request
+   * <b>Output</b>: Success on play audio request.
    * <b>Description</b>: Method which calls ros service rapp_play_audio. It causes nao robot plays audio file.
+
+-------
+#### stopAudio()
+   * <b>Output</b>: success on stop audio request.
+   * <b>Description</b>: Method stops all files that are currently being played.
 
 -------
 #### wordSpotting(dictionary, size_of_dictionary)
