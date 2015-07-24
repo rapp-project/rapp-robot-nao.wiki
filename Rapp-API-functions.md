@@ -411,7 +411,7 @@ HeadYaw|HeadPitch Min|HeadPitch Max|HeadYaw|HeadPitch Min|HeadPitch Max
    * <b>Input</b>:
       * str – a information of an actual dynamic agent status
 
-   * <b>Description</b>: Sends to core agent an actual status of dynamic agent. It receives as a response to dynamic agent status a core agent status. It updates a class field called ca_status.
+   * <b>Description</b>: Sends to core agent an actual status of dynamic agent. Dynamic agent receives as a response a core agent status. It updates a class field called ca_status.
 
 
 #### getCAStatus ()
