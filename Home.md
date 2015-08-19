@@ -1,6 +1,5 @@
 # 1. General structure of RAPP system
 Figure 1 presents the general structure of the RAPP system, consisting of agents residing in the cloud and a robot.
-![](https://github.com/rapp-project/rapp-robot-nao/blob/wiki_images/rapp_structure.png)
 [[img/rapp_structure.png]]
 
 Figure 1: General structure of RAPP system
