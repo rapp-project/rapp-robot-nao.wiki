@@ -264,7 +264,7 @@ HeadYaw|HeadPitch Min|HeadPitch Max|HeadYaw|HeadPitch Min|HeadPitch Max
       * joint_name - name of **joint**, **chain** or whole **Body**. Names are specified below.<br>
 **Example**: LHipRoll, LShoulderRoll, Head(it's a chain of HeadYaw and HeadPitch), RArm, Body
    * <b>Description</b>: Remove joint, chain of joints or whole body stiffness.
-   * <b>WORNING</b>: **Use method very carefully to prevent robot falling down**.
+   * <b>WARNING</b>: **Use method very carefully to prevent robot falling down**.
 
 <dl>
 <table border="1" class="docutils">
