@@ -15,7 +15,7 @@ The  /home/nao directory should contain the following subdirectories:
 Workspace with core ROS packages. In ws_ros/src you can find source codes of ROS core packages.
 
 ### ws_ros_additional_packages
-Workspace with additional ROS packages and external libraries (yaml_cpp/hop/bigloo/etc). Contains:
+Workspace with additional ROS packages and external libraries (yaml_cpp/<!--hop/-->bigloo/etc). Contains:
    * programs - temporary folder where programs are downloaded.
 
 
