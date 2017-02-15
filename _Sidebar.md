@@ -29,10 +29,10 @@ Running core agent on NAO
    * [Running Core Agent](https://github.com/rapp-project/rapp-robot-nao/wiki/Running-core-agent)
    * [Launching HOP on NAO](https://github.com/rapp-project/rapp-robot-nao/wiki/Launching-HOP-on-NAO)
 
-Preparation of Dynamic Agents
+<!---Preparation of Dynamic Agents
 
    * [Download and compilation of Dynamic Agents on Virtual Machine](https://github.com/rapp-project/rapp-robot-nao/wiki/Download-and-compilation-of-dynamic-agents)
-   * [Creation of hz packages on Virtual Machine](https://github.com/rapp-project/rapp-robot-nao/wiki/Creation-of-hz-packages)
+   * [Creation of hz packages on Virtual Machine](https://github.com/rapp-project/rapp-robot-nao/wiki/Creation-of-hz-packages) -->
 
 Preparation of PC to work as a Repository
 
